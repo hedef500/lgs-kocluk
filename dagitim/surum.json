@@ -1,8 +1,16 @@
 {
- "surum": "3.42",
+ "surum": "3.43",
  "tarih": "2026-11-29",
- "notlar": "• Konu Takibi'nde çift tık: konuya ya da alt başlığa çift tıklayınca Tamamlandı olur, zaten Tamamlandı ise Çalışılıyor'a döner (konu satırı bütün alt başlıklarıyla). Konuyu açıp kapatmak soldaki üçgenle.\n• Yönetim ▾ → Alt Başlıklarım…: eklediğiniz bütün alt başlıklar ders ve konusuyla tek listede; buradan ekleme, yeniden adlandırma ve silme.\nYenilikler: Konu Takibi'nde çift tıkla Tamamlandı / Çalışılıyor; Yönetim ▾ → Alt Başlıklarım… penceresi (eklediğiniz alt başlıklar tek listede).",
+ "notlar": "• Öğrenci listesindeki sütun başlıkları (Sınıf, No, Son net, Plan, Rapor) her bilgisayarda tam görünür: genişlik o bilgisayarın yazı tipine ve ekran ölçeğine göre hesaplanır (sıralama oku da sığar).\n• Yeni kurulumda ilk açılışta gereksiz “Veriler güncelleniyor” penceresi açılmaz.\nYenilikler: Öğrenci listesindeki sütun başlıkları her bilgisayarda tam görünür; yeni kurulumda gereksiz güncelleme penceresi açılmaz.",
  "gecmis": [
+  {
+   "surum": "3.43",
+   "tarih": "2026-11-29",
+   "maddeler": [
+    "Öğrenci listesindeki sütun başlıkları (Sınıf, No, Son net, Plan, Rapor) her bilgisayarda tam görünür: genişlik o bilgisayarın yazı tipine ve ekran ölçeğine göre hesaplanır (sıralama oku da sığar).",
+    "Yeni kurulumda ilk açılışta gereksiz “Veriler güncelleniyor” penceresi açılmaz."
+   ]
+  },
   {
    "surum": "3.42",
    "tarih": "2026-11-29",
@@ -403,8 +411,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.42/Hedef500.exe",
- "sha256": "de7532666560e01bdb3ebbd9ccf35f600e5266ff555974d636de38d909a2d7e8",
- "boyut": 34658825,
- "imza": "0PZMLQbyaKW8o1dOUd5b8PmFuYG-jwoza4KAO9Qs6TSwT_wkC2pzj3NCvDnop8enR12ZmuaGxpC46oEnIA8gBQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.43/Hedef500.exe",
+ "sha256": "2900e61784370d038611bccd3f514afafffe64d6527eaac9b2fbb356268c7066",
+ "boyut": 34660185,
+ "imza": "J-rcUg8JY3Zc0hYK6MuFsWQMkUaVXJpZE2VHSauKOYvKZEP3iVoQ4DXGdU0vNFanYCnilAVVewBns8XGbSz3CQ=="
 }
