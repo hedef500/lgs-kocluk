@@ -1,8 +1,18 @@
 {
- "surum": "3.38",
- "tarih": "2026-11-26",
- "notlar": "• Gelişim raporundaki deneme tabloları artık en yeni deneme üstte olacak şekilde sıralanır (Deneme Sonuçları ve Ders Ders Deneme Değerlendirmesi; telefon ve A4). Veli son denemeyi aramadan görür; ekrandaki Denemeler sekmesiyle de aynı sıra.\n• Net gelişim grafiği ve sınıf raporundaki gidişat tablosu zaman sırasıyla (eskiden yeniye, soldan sağa) kalır.\nYenilikler: Gelişim raporundaki deneme tabloları en yeni deneme üstte olacak şekilde sıralanır; grafik zaman sırasıyla kalır.",
+ "surum": "3.39",
+ "tarih": "2026-11-29",
+ "notlar": "• Konu Takibi'nde alt başlıklar: her konunun altında MEB kazanımlarına göre hazırlanmış alt başlıklar var (ör. Kareköklü İfadeler → Tam kare sayılar ve karekök, a√b biçimi, Toplama-çıkarma…). Konunun solundaki üçgene tıklayınca açılır; öğrencinin anlamadığı bölümü ayrıca işaretleyebilirsiniz.\n• Konunun durumu alt başlıklarından hesaplanır (biri Tekrar Gerekli ise konu da Tekrar Gerekli; hepsi Tamamlandı ise Tamamlandı). Konu satırında kaç alt başlığın tamamlandığı yazar (ör. 3/8). Konuya durum verince bütün alt başlıkları o duruma geçer.\n• Kendi alt başlığınızı ekleyebilirsiniz: konuya sağ tıklayıp “Alt başlık ekle…”. Sizin eklediklerinizin yanında ✎ işareti olur; yeniden adlandırılıp silinebilir.\n• Mevcut konu durumlarınız aynen korunur: her konunun durumu bütün alt başlıklarına kopyalandı. Dışa Aktar (Excel/PDF) alt başlıkları da içerir.\nYenilikler: Konu Takibi'nde alt başlıklar — her konunun altında MEB kazanımlarına göre alt başlıklar; konu durumu alt başlıklardan hesaplanır; koç kendi alt başlığını ekleyebilir; mevcut konu durumları aynen korunur.",
  "gecmis": [
+  {
+   "surum": "3.39",
+   "tarih": "2026-11-29",
+   "maddeler": [
+    "Konu Takibi'nde alt başlıklar: her konunun altında MEB kazanımlarına göre hazırlanmış alt başlıklar var (ör. Kareköklü İfadeler → Tam kare sayılar ve karekök, a√b biçimi, Toplama-çıkarma…). Konunun solundaki üçgene tıklayınca açılır; öğrencinin anlamadığı bölümü ayrıca işaretleyebilirsiniz.",
+    "Konunun durumu alt başlıklarından hesaplanır (biri Tekrar Gerekli ise konu da Tekrar Gerekli; hepsi Tamamlandı ise Tamamlandı). Konu satırında kaç alt başlığın tamamlandığı yazar (ör. 3/8). Konuya durum verince bütün alt başlıkları o duruma geçer.",
+    "Kendi alt başlığınızı ekleyebilirsiniz: konuya sağ tıklayıp “Alt başlık ekle…”. Sizin eklediklerinizin yanında ✎ işareti olur; yeniden adlandırılıp silinebilir.",
+    "Mevcut konu durumlarınız aynen korunur: her konunun durumu bütün alt başlıklarına kopyalandı. Dışa Aktar (Excel/PDF) alt başlıkları da içerir."
+   ]
+  },
   {
    "surum": "3.38",
    "tarih": "2026-11-26",
@@ -364,8 +374,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.38/Hedef500.exe",
- "sha256": "901e5922bc19adfb5b21e6d8dd79505058a3a904a82c9056840d0e41a32b4e72",
- "boyut": 34596751,
- "imza": "VbGqWw2jnv_oMp5fMwllZLtOojLYWBYEFMLGKJqUQs6HHz7qZp5bCzRRop2ovVJzSrHpOx1E3gxep5KhY8MgCQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.39/Hedef500.exe",
+ "sha256": "3f49ee3a0ed5fcc59d8c18c6ea963809d002ad5d755d26e6b872a8ff290c73b9",
+ "boyut": 34626927,
+ "imza": "BbBphy6q03eE83rtf4lBzSQIlaa1UH0VDjyPcJBFbcG2tf7vCG17mP9SqO-Wlofqq-1Jtp8NYzz5C48MPTrwBQ=="
 }
