@@ -1,8 +1,19 @@
 {
- "surum": "3.40",
+ "surum": "3.41",
  "tarih": "2026-11-29",
- "notlar": "• Çalışma programında alt başlıklar: görev eklerken konunun yanındaki “Alt başlık: Tümü ▾” düğmesinden bir ya da birkaç alt başlık seçebilirsiniz; Görevi Düzenle penceresinde de değiştirilir. Programda, PDF'te, çizelgede ve WhatsApp'a giden programda “Kareköklü İfadeler › Toplama-çıkarma” gibi yazar.\n• Sürükle-bırak panosu: önerilen kartlar seçilen alt başlıklarla gelir; “Tüm konular”daki konu kartının ▶ düğmesi alt başlıkları açar, her biri tek tek panoya sürüklenebilir.\n• Otomatik program alt başlıklara bakar: alt başlıklar farklılaşmışsa bitmemiş olanlardan en çok 3'ünü yazar (önce Tekrar Gerekli, sonra Çalışılıyor, sonra Başlanmadı); hepsi aynı durumdaysa konunun tamamını verir.\n• Görev işaretleri artık yalnızca görevin alt başlıklarını tamamlar; konunun durumu alt başlıklarından hesaplanır. Geri Al, Geçen Haftayı Kopyala ve Başka Öğrenciye Kopyala alt başlıkları da taşır.\nYenilikler: Çalışma programında alt başlıklar — görev eklerken ve düzenlerken alt başlık seçimi, sürükle-bırak panosunda açılır konu kartı, otomatik program bitmemiş alt başlıkları seçer; PDF ve çizelgede Konu › alt başlık.",
+ "notlar": "• Denemelerden alt başlığa hata: kazanımın MEB kodu (ya da metni) hangi alt başlığa aitse hata oraya yazılır (ör. M.8.1.3.5 → Kareköklü İfadeler › Toplama-çıkarma); bağlanamayan kazanımların ve elle girilen denemelerin hataları konunun bütün alt başlıklarına. Konu Takibi'nde alt başlık satırlarının hata sütunları dolu gelir.\n• Otomatik durumlar alt başlık düzeyinde: yeniden hata çıkan alt başlık Tekrar Gerekli, denemede hatasız yapılan alt başlık Tamamlandı olur; bir alt başlıktaki hata diğerlerinin basamaklarını sıfırlamaz.\n• Otomatik program hatası en çok olan alt başlıkları öne alır; gerekçede “Toplama-çıkarma: son 3 denemede 2 hata” gibi yazar.\n• Gelişim raporunda konuların yanında “(2/7 alt başlık)” özeti ve öncelikli konuların en zayıf alt başlıkları; Görüşmeye Hazırlık özetinde de zayıf alt başlıklar.\n• İlk açılışta geçmiş denemeler bir kez yeniden hesaplanır (ilerleme penceresi görünür).\nYenilikler: Denemelerden alt başlığa hata — kazanımın MEB kodu ya da adı alt başlığa bağlanır; otomatik durumlar ve otomatik program alt başlık hatalarına göre; veli raporunda zayıf alt başlıklar.",
  "gecmis": [
+  {
+   "surum": "3.41",
+   "tarih": "2026-11-29",
+   "maddeler": [
+    "Denemelerden alt başlığa hata: kazanımın MEB kodu (ya da metni) hangi alt başlığa aitse hata oraya yazılır (ör. M.8.1.3.5 → Kareköklü İfadeler › Toplama-çıkarma); bağlanamayan kazanımların ve elle girilen denemelerin hataları konunun bütün alt başlıklarına. Konu Takibi'nde alt başlık satırlarının hata sütunları dolu gelir.",
+    "Otomatik durumlar alt başlık düzeyinde: yeniden hata çıkan alt başlık Tekrar Gerekli, denemede hatasız yapılan alt başlık Tamamlandı olur; bir alt başlıktaki hata diğerlerinin basamaklarını sıfırlamaz.",
+    "Otomatik program hatası en çok olan alt başlıkları öne alır; gerekçede “Toplama-çıkarma: son 3 denemede 2 hata” gibi yazar.",
+    "Gelişim raporunda konuların yanında “(2/7 alt başlık)” özeti ve öncelikli konuların en zayıf alt başlıkları; Görüşmeye Hazırlık özetinde de zayıf alt başlıklar.",
+    "İlk açılışta geçmiş denemeler bir kez yeniden hesaplanır (ilerleme penceresi görünür)."
+   ]
+  },
   {
    "surum": "3.40",
    "tarih": "2026-11-29",
@@ -384,8 +395,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.40/Hedef500.exe",
- "sha256": "56720ebc523dd1ff7ca02ad59169f7c1bb9a9cf240da4244337508f76d188fe4",
- "boyut": 34632711,
- "imza": "kTWZfICKWStx5h51_wa6Im6XNBvdR8F9fF1PsiaJ3OKJne4-4OmN0qMLcBogiU_r1JGpuoJKzDfL90hwdSXABQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.41/Hedef500.exe",
+ "sha256": "1580968aea30818da2b6c54f68ef748986b66b74d39c162d56374140f005ee41",
+ "boyut": 34653823,
+ "imza": "ZXrYbPYiQeLYklUxaP8_KPVUV07F7fftSh6yHXPOXZw8-IzgiROIDEVh5i587_l9cS26vsBknjRJwDebQg8JCQ=="
 }
