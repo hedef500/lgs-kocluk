@@ -1,8 +1,15 @@
 {
- "surum": "3.46",
+ "surum": "3.47",
  "tarih": "2026-11-30",
- "notlar": "• Gelişim raporu sadeleşti: Konu İlerlemesi (konu takibi) tablosu, Bu Haftanın Çalışma Programı ve Programa Uyum tablosu artık hiçbir öğrencinin raporunda yer almaz. Rapor deneme sonuçları, ders ders değerlendirme, kazanım analizi, öncelikli konular ve değerlendirmeden oluşur; programı olan öğrencide programa uyum değerlendirmede tek cümleyle yazılır. Haftalık program veliye ayrıca Çalışma Programı (PDF) olarak gönderilir.\n• Yeni: Çalışma Programı PDF'inin sonunda “Geçen Haftanın Sonucu” — bir önceki haftanın görevlerinden kaçının tamamlandığı ders ders ve toplamda (ör. 7 görevden 4 tanesi, %57). Yalnızca geçen haftanın programı varsa ve en az bir görevi tamamlandı olarak işaretlendiyse eklenir; yatay çizelge yine tek sayfadır.\nYenilikler: Gelişim raporu sadeleşti (konu takibi ve çalışma programı tabloları kaldırıldı); Çalışma Programı PDF'inde Geçen Haftanın Sonucu tablosu.",
+ "notlar": "• Düzeltme: hafta başı değiştirildiğinde programlı eski haftayla çakışan, boş görünen bir hafta açılıyordu (ör. 24–30 Kasım Salı haftasından sonra Çarşamba seçilince 25 Kasım – 1 Aralık). Artık haftalar çakışmaz: yeni hafta eski hafta bittikten sonraki ilk seçili günde başlar (bu örnekte 2–8 Aralık) ve ◀ ▶ bu iki hafta arasında geçer. Aradaki gün(ler) hiçbir haftaya girmez; Bu Hafta Bitince seçeneği bu günleri pencerede gösterir.\nDüzeltme: hafta başı değişince programlı haftayla çakışan boş hafta açılmaz; yeni hafta eski hafta bitince ilk seçili günde başlar.",
  "gecmis": [
+  {
+   "surum": "3.47",
+   "tarih": "2026-11-30",
+   "maddeler": [
+    "Düzeltme: hafta başı değiştirildiğinde programlı eski haftayla çakışan, boş görünen bir hafta açılıyordu (ör. 24–30 Kasım Salı haftasından sonra Çarşamba seçilince 25 Kasım – 1 Aralık). Artık haftalar çakışmaz: yeni hafta eski hafta bittikten sonraki ilk seçili günde başlar (bu örnekte 2–8 Aralık) ve ◀ ▶ bu iki hafta arasında geçer. Aradaki gün(ler) hiçbir haftaya girmez; Bu Hafta Bitince seçeneği bu günleri pencerede gösterir."
+   ]
+  },
   {
    "surum": "3.46",
    "tarih": "2026-11-30",
@@ -439,8 +446,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.46/Hedef500.exe",
- "sha256": "abb079bceb2d2b7cd1d4ddff5b0685fb5d2410323216773af429600cf2555758",
- "boyut": 34679859,
- "imza": "5eGlaNVINQ3CmK0uO1FLQZmaL4ePdqDTehQY4lpHeVrHR3RpBzzuc2iDl86pjTm7wutZhTOFXzl49_B_7muOBw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.47/Hedef500.exe",
+ "sha256": "a9f4b7221fd221b9acd765adf23032cda41e14ba0e489c6b614cf6961bf2f202",
+ "boyut": 34680908,
+ "imza": "OeA3bjwULPQ9-Q8UvDpux-l1jq8A2PMp6KF5p0K-cOugC7OJQ2cqqbpTznmBJuYueq2_aL1RUivj_j_xiFtWDQ=="
 }
