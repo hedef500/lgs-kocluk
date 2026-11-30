@@ -1,8 +1,15 @@
 {
- "surum": "3.48",
+ "surum": "3.49",
  "tarih": "2026-11-30",
- "notlar": "• Düzeltme: Çalışma Programı'nda ◀ ▶ ile hafta değiştirince, öğrenci listesinde Plan tiki ✓ olduğu hâlde program boş görünebiliyordu (öğrenciye yeniden tıklayınca geliyordu). Hafta başı birkaç kez değiştiyse ya da Şimdi Uygula kullanıldıysa oluşabilen çakışan haftalar artık oluşmaz; oklarla gelinen hafta her zaman Plan tikinin baktığı haftadır.\nDüzeltme: oklarla hafta değiştirince Plan tiki olduğu hâlde programın boş görünmesi giderildi.",
+ "notlar": "• Yatay haftalık çizelge (Çalışma Programı PDF'i) görev azken sayfanın altını boş bırakmaz: yazı büyür, ders satırları sayfanın altına kadar uzar ve kartların altında not alanı kalır. Görev çok olduğunda yazı küçülür; çok fazlaysa çizelge bütünüyle küçültülür — çizelge hiçbir zaman ikinci sayfaya taşmaz.\nYatay haftalık çizelge görev azken sayfayı doldurur, görev çokken hiçbir zaman ikinci sayfaya taşmaz.",
  "gecmis": [
+  {
+   "surum": "3.49",
+   "tarih": "2026-11-30",
+   "maddeler": [
+    "Yatay haftalık çizelge (Çalışma Programı PDF'i) görev azken sayfanın altını boş bırakmaz: yazı büyür, ders satırları sayfanın altına kadar uzar ve kartların altında not alanı kalır. Görev çok olduğunda yazı küçülür; çok fazlaysa çizelge bütünüyle küçültülür — çizelge hiçbir zaman ikinci sayfaya taşmaz."
+   ]
+  },
   {
    "surum": "3.48",
    "tarih": "2026-11-30",
@@ -453,8 +460,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.48/Hedef500.exe",
- "sha256": "e59fed2e68eb38eae301b0c91ef81af9f1a775dd8c7f34995e51d52a5758c852",
- "boyut": 34682787,
- "imza": "VvWMEvpj1z8PoIeCGME6jp0opxA7DNZ2Wi-faKTE7IYKLKc2hpgcPpc4al2O2FOq4s_4-Opxsj3Ea3LcCbDoDQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.49/Hedef500.exe",
+ "sha256": "99506920ade272109d7b2eccbe5996e20f6332a4b0cd4e3c1cb4ea46d47b3151",
+ "boyut": 34779994,
+ "imza": "jjGxBVw5Hi_XYsdKOszmPnQlBLBkao9H00nG82CEKOqloFgkS5Zdk2FuxU7aRaGcMU2QpT6MrFGW7rhoeFn_Aw=="
 }
