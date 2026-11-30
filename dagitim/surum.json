@@ -1,8 +1,17 @@
 {
- "surum": "3.44",
+ "surum": "3.45",
  "tarih": "2026-11-30",
- "notlar": "• Sürükle-bırak panosunda ↶ Geri Al (Ctrl+Z) yalnızca açık haftadaki son işlemi geri alır: kart ekleme, taşıma, silme, etkinlik değişikliği, düzenleme ya da Haftayı Temizle. Yanlışlıkla birkaç kez basmak daha eski işlemleri ya da geçen haftayı geri getirmez. Haftayı Temizle geri alınırken onay sorulur.\n• Panoda alttaki satırlara kart bırakınca pano ve havuz artık en üste kaymaz; kaydırdığınız yerde kalır.\n• Çalışma Programı sekmesindeki Geri Al da yalnızca gösterilen haftanın silinenlerini geri getirir (başka haftaya atlamaz).\n• Yeni: Çalışma Programı → ✓ Kontrol Tablosu…: haftanın görevleri dersler × günler tablosunda; tamamlananlar yeşil ✓, bekleyenler beyaz. Göreve tıklayarak tamamlandı işaretini koyup kaldırabilirsiniz; Konu Takibi hemen güncellenir.\n• Haftalık çizelgede (PDF ve WhatsApp) dersler artık Pazartesi'nin sırasına göre değil, LGS katsayısına göre her gün aynı sırada: Türkçe, Matematik, Fen, İnkılap, Din, İngilizce; Genel en altta.\nYenilikler: Sürükle-bırak panosunda Geri Al yalnızca açık haftadaki son işlemi geri alır, kaydırma korunur; Kontrol Tablosu; çizelgede dersler katsayı sırasıyla.",
+ "notlar": "• Sürükle-bırak panosunda kart eklerken / taşırken ve Kontrol Tablosu'nda görev işaretlerken pencere artık yanıp sönmez: tablo arka planda kurulup tek seferde gösterilir.\n• Çalışma Programı'ndaki ▲ ▼ düğmeleri kaldırıldı (çizelgede dersler artık sabit sırada). Gün içindeki sırayı gerekirse Alt+↑ / Alt+↓ ile ya da panoda kartı sürükleyerek değiştirebilirsiniz.\n• Hiç çalışma programı hazırlanmamış öğrencinin gelişim raporunda artık Konu İlerlemesi tablosu, çalışma programı ve programa uyum bölümleri yer almaz; rapor deneme sonuçları, kazanım analizi ve öncelikli konulardan oluşur. Program hazırlanan öğrencilerde rapor eskisi gibidir.\nYenilikler: Pano ve Kontrol Tablosu yanıp sönmez; ▲▼ düğmeleri kaldırıldı; programı olmayan öğrencinin gelişim raporunda Konu İlerlemesi ve çalışma bölümleri yer almaz.",
  "gecmis": [
+  {
+   "surum": "3.45",
+   "tarih": "2026-11-30",
+   "maddeler": [
+    "Sürükle-bırak panosunda kart eklerken / taşırken ve Kontrol Tablosu'nda görev işaretlerken pencere artık yanıp sönmez: tablo arka planda kurulup tek seferde gösterilir.",
+    "Çalışma Programı'ndaki ▲ ▼ düğmeleri kaldırıldı (çizelgede dersler artık sabit sırada). Gün içindeki sırayı gerekirse Alt+↑ / Alt+↓ ile ya da panoda kartı sürükleyerek değiştirebilirsiniz.",
+    "Hiç çalışma programı hazırlanmamış öğrencinin gelişim raporunda artık Konu İlerlemesi tablosu, çalışma programı ve programa uyum bölümleri yer almaz; rapor deneme sonuçları, kazanım analizi ve öncelikli konulardan oluşur. Program hazırlanan öğrencilerde rapor eskisi gibidir."
+   ]
+  },
   {
    "surum": "3.44",
    "tarih": "2026-11-30",
@@ -422,8 +431,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.44/Hedef500.exe",
- "sha256": "ffbbd6e899d711bbef3f6d14993085f0d298162a256b3c8ffb6ddac414a70ff2",
- "boyut": 34678767,
- "imza": "xf8_rXyvWi7lhVWjNwZuIr5SRoW-WUj3st9EcUTtxj-hxaeqbHTVfzChGP8VYhLuyZQ3vdwElFyxVKq4uyZUDg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.45/Hedef500.exe",
+ "sha256": "41d7577e564625bd2a88c8664800beaf737d5dfa22d2c31e90abdcacbdb38b7e",
+ "boyut": 34680728,
+ "imza": "MB4QMrovoGy-9nekuNoQQ2EFrEnQvlH9Eotvuon7Itj_m6tBPDqzsBpKfU69OYsYNQMdTmzXIVutRtAe1JiNDA=="
 }
