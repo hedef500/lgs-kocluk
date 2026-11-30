@@ -1,8 +1,16 @@
 {
- "surum": "3.45",
+ "surum": "3.46",
  "tarih": "2026-11-30",
- "notlar": "• Sürükle-bırak panosunda kart eklerken / taşırken ve Kontrol Tablosu'nda görev işaretlerken pencere artık yanıp sönmez: tablo arka planda kurulup tek seferde gösterilir.\n• Çalışma Programı'ndaki ▲ ▼ düğmeleri kaldırıldı (çizelgede dersler artık sabit sırada). Gün içindeki sırayı gerekirse Alt+↑ / Alt+↓ ile ya da panoda kartı sürükleyerek değiştirebilirsiniz.\n• Hiç çalışma programı hazırlanmamış öğrencinin gelişim raporunda artık Konu İlerlemesi tablosu, çalışma programı ve programa uyum bölümleri yer almaz; rapor deneme sonuçları, kazanım analizi ve öncelikli konulardan oluşur. Program hazırlanan öğrencilerde rapor eskisi gibidir.\nYenilikler: Pano ve Kontrol Tablosu yanıp sönmez; ▲▼ düğmeleri kaldırıldı; programı olmayan öğrencinin gelişim raporunda Konu İlerlemesi ve çalışma bölümleri yer almaz.",
+ "notlar": "• Gelişim raporu sadeleşti: Konu İlerlemesi (konu takibi) tablosu, Bu Haftanın Çalışma Programı ve Programa Uyum tablosu artık hiçbir öğrencinin raporunda yer almaz. Rapor deneme sonuçları, ders ders değerlendirme, kazanım analizi, öncelikli konular ve değerlendirmeden oluşur; programı olan öğrencide programa uyum değerlendirmede tek cümleyle yazılır. Haftalık program veliye ayrıca Çalışma Programı (PDF) olarak gönderilir.\n• Yeni: Çalışma Programı PDF'inin sonunda “Geçen Haftanın Sonucu” — bir önceki haftanın görevlerinden kaçının tamamlandığı ders ders ve toplamda (ör. 7 görevden 4 tanesi, %57). Yalnızca geçen haftanın programı varsa ve en az bir görevi tamamlandı olarak işaretlendiyse eklenir; yatay çizelge yine tek sayfadır.\nYenilikler: Gelişim raporu sadeleşti (konu takibi ve çalışma programı tabloları kaldırıldı); Çalışma Programı PDF'inde Geçen Haftanın Sonucu tablosu.",
  "gecmis": [
+  {
+   "surum": "3.46",
+   "tarih": "2026-11-30",
+   "maddeler": [
+    "Gelişim raporu sadeleşti: Konu İlerlemesi (konu takibi) tablosu, Bu Haftanın Çalışma Programı ve Programa Uyum tablosu artık hiçbir öğrencinin raporunda yer almaz. Rapor deneme sonuçları, ders ders değerlendirme, kazanım analizi, öncelikli konular ve değerlendirmeden oluşur; programı olan öğrencide programa uyum değerlendirmede tek cümleyle yazılır. Haftalık program veliye ayrıca Çalışma Programı (PDF) olarak gönderilir.",
+    "Yeni: Çalışma Programı PDF'inin sonunda “Geçen Haftanın Sonucu” — bir önceki haftanın görevlerinden kaçının tamamlandığı ders ders ve toplamda (ör. 7 görevden 4 tanesi, %57). Yalnızca geçen haftanın programı varsa ve en az bir görevi tamamlandı olarak işaretlendiyse eklenir; yatay çizelge yine tek sayfadır."
+   ]
+  },
   {
    "surum": "3.45",
    "tarih": "2026-11-30",
@@ -431,8 +439,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.45/Hedef500.exe",
- "sha256": "41d7577e564625bd2a88c8664800beaf737d5dfa22d2c31e90abdcacbdb38b7e",
- "boyut": 34680728,
- "imza": "MB4QMrovoGy-9nekuNoQQ2EFrEnQvlH9Eotvuon7Itj_m6tBPDqzsBpKfU69OYsYNQMdTmzXIVutRtAe1JiNDA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.46/Hedef500.exe",
+ "sha256": "abb079bceb2d2b7cd1d4ddff5b0685fb5d2410323216773af429600cf2555758",
+ "boyut": 34679859,
+ "imza": "5eGlaNVINQ3CmK0uO1FLQZmaL4ePdqDTehQY4lpHeVrHR3RpBzzuc2iDl86pjTm7wutZhTOFXzl49_B_7muOBw=="
 }
