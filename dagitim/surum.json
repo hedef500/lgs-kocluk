@@ -1,8 +1,17 @@
 {
- "surum": "3.50",
+ "surum": "3.51",
  "tarih": "2026-11-30",
- "notlar": "• Düzeltme: yatay haftalık çizelgede alttaki “Geçen Haftanın Sonucu” tablosu sayfanın alt çizgisine yapışıyor, tam sığmamış gibi görünüyordu; artık altında boşluk kalır.\nDüzeltme: yatay çizelgede Geçen Haftanın Sonucu tablosu artık sayfaya tam sığar.",
+ "notlar": "• Çalışma Programı sekmesindeki ↶ Geri Al artık Sürükle-Bırak panosundaki gibi çalışır: gösterilen haftadaki son işlemi (görev ekleme, düzenleme, silme, Haftayı Temizle, rutin, sıra, geçen haftayı kopyalama, otomatik program) tek adımda geri alır; ikinci basış bir şey yapmaz. Sonradan konan Tamamlandı işaretleri korunur. Düzeltme: üzerine yazılan ya da temizlenip yeniden doldurulan bir haftada Geri Al eski görevleri yeni programın üstüne ekleyebiliyordu; artık hafta işlemden önceki hâline döner.\n• Geri Al yalnızca program açıkken yapılan işlemler içindir; eski sürümlerin 30 gün sakladığı silinen görev kayıtları temizlendi (eski bir haftada düğmede “(42)” gibi sayılar görünmez).\n• Yatay çizelgede “Geçen Haftanın Sonucu” tablosu sayfa genişliğinden darsa sayfada ortalanır.\nÇalışma Programı Geri Al panodaki gibi son işlemi geri alır; Geçen Haftanın Sonucu tablosu ortalı.",
  "gecmis": [
+  {
+   "surum": "3.51",
+   "tarih": "2026-11-30",
+   "maddeler": [
+    "Çalışma Programı sekmesindeki ↶ Geri Al artık Sürükle-Bırak panosundaki gibi çalışır: gösterilen haftadaki son işlemi (görev ekleme, düzenleme, silme, Haftayı Temizle, rutin, sıra, geçen haftayı kopyalama, otomatik program) tek adımda geri alır; ikinci basış bir şey yapmaz. Sonradan konan Tamamlandı işaretleri korunur. Düzeltme: üzerine yazılan ya da temizlenip yeniden doldurulan bir haftada Geri Al eski görevleri yeni programın üstüne ekleyebiliyordu; artık hafta işlemden önceki hâline döner.",
+    "Geri Al yalnızca program açıkken yapılan işlemler içindir; eski sürümlerin 30 gün sakladığı silinen görev kayıtları temizlendi (eski bir haftada düğmede “(42)” gibi sayılar görünmez).",
+    "Yatay çizelgede “Geçen Haftanın Sonucu” tablosu sayfa genişliğinden darsa sayfada ortalanır."
+   ]
+  },
   {
    "surum": "3.50",
    "tarih": "2026-11-30",
@@ -467,8 +476,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.50/Hedef500.exe",
- "sha256": "bd23ffd43ae9c97f9287a4b255cf1284dbd63740df9648010ff2de22eb4ef9d8",
- "boyut": 34779652,
- "imza": "lC8i_JZcrOPKbsPLVAnYUWVJxFZ_lPMHfZCxZVus36MmT3wwiBops07eXPMVGtlXzCR8OgLB5UB3w-AED3mXDA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.51/Hedef500.exe",
+ "sha256": "a97744c00a4050ab484bafcb4db71d94ee55691277b03f72f2bae2b87cfaf46f",
+ "boyut": 34666881,
+ "imza": "OSA9uxH5LTR_Ji3TJW0-HPvDMyeI8pQrpeBcmkZzlPlv5xFU6f09VVq7JnFlTd2tRYpYhPpMeh2Ti3iaRJjcDA=="
 }
