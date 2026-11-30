@@ -1,8 +1,15 @@
 {
- "surum": "3.49",
+ "surum": "3.50",
  "tarih": "2026-11-30",
- "notlar": "• Yatay haftalık çizelge (Çalışma Programı PDF'i) görev azken sayfanın altını boş bırakmaz: yazı büyür, ders satırları sayfanın altına kadar uzar ve kartların altında not alanı kalır. Görev çok olduğunda yazı küçülür; çok fazlaysa çizelge bütünüyle küçültülür — çizelge hiçbir zaman ikinci sayfaya taşmaz.\nYatay haftalık çizelge görev azken sayfayı doldurur, görev çokken hiçbir zaman ikinci sayfaya taşmaz.",
+ "notlar": "• Düzeltme: yatay haftalık çizelgede alttaki “Geçen Haftanın Sonucu” tablosu sayfanın alt çizgisine yapışıyor, tam sığmamış gibi görünüyordu; artık altında boşluk kalır.\nDüzeltme: yatay çizelgede Geçen Haftanın Sonucu tablosu artık sayfaya tam sığar.",
  "gecmis": [
+  {
+   "surum": "3.50",
+   "tarih": "2026-11-30",
+   "maddeler": [
+    "Düzeltme: yatay haftalık çizelgede alttaki “Geçen Haftanın Sonucu” tablosu sayfanın alt çizgisine yapışıyor, tam sığmamış gibi görünüyordu; artık altında boşluk kalır."
+   ]
+  },
   {
    "surum": "3.49",
    "tarih": "2026-11-30",
@@ -460,8 +467,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.49/Hedef500.exe",
- "sha256": "99506920ade272109d7b2eccbe5996e20f6332a4b0cd4e3c1cb4ea46d47b3151",
- "boyut": 34779994,
- "imza": "jjGxBVw5Hi_XYsdKOszmPnQlBLBkao9H00nG82CEKOqloFgkS5Zdk2FuxU7aRaGcMU2QpT6MrFGW7rhoeFn_Aw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.50/Hedef500.exe",
+ "sha256": "bd23ffd43ae9c97f9287a4b255cf1284dbd63740df9648010ff2de22eb4ef9d8",
+ "boyut": 34779652,
+ "imza": "lC8i_JZcrOPKbsPLVAnYUWVJxFZ_lPMHfZCxZVus36MmT3wwiBops07eXPMVGtlXzCR8OgLB5UB3w-AED3mXDA=="
 }
