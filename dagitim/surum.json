@@ -1,8 +1,18 @@
 {
- "surum": "3.51",
- "tarih": "2026-11-30",
- "notlar": "• Çalışma Programı sekmesindeki ↶ Geri Al artık Sürükle-Bırak panosundaki gibi çalışır: gösterilen haftadaki son işlemi (görev ekleme, düzenleme, silme, Haftayı Temizle, rutin, sıra, geçen haftayı kopyalama, otomatik program) tek adımda geri alır; ikinci basış bir şey yapmaz. Sonradan konan Tamamlandı işaretleri korunur. Düzeltme: üzerine yazılan ya da temizlenip yeniden doldurulan bir haftada Geri Al eski görevleri yeni programın üstüne ekleyebiliyordu; artık hafta işlemden önceki hâline döner.\n• Geri Al yalnızca program açıkken yapılan işlemler içindir; eski sürümlerin 30 gün sakladığı silinen görev kayıtları temizlendi (eski bir haftada düğmede “(42)” gibi sayılar görünmez).\n• Yatay çizelgede “Geçen Haftanın Sonucu” tablosu sayfa genişliğinden darsa sayfada ortalanır.\nÇalışma Programı Geri Al panodaki gibi son işlemi geri alır; Geçen Haftanın Sonucu tablosu ortalı.",
+ "surum": "3.52",
+ "tarih": "2026-12-01",
+ "notlar": "• Öğrencinin görevleri telefonundan işaretlemesi: program PDF'lerinin köşesinde ve WhatsApp program mesajında her öğrenciye özel bir QR / bağlantı bulunur. Öğrenci bağlantıyı açıp o gün yaptığı görevleri işaretler; günü gelmemiş görevler kilitlidir, koç onaylayana kadar işaretini değiştirebilir. Soru hedefli görevde öğrenci çözdüğü soru sayısını da yazar; Kontrol Tablosu'nda “30/50 soru” görünür (hedefin altındaysa turuncu), Çalışma Programı'nda durum “Öğrenci: yaptım (30/50)” olur ve programın PDF'indeki “Geçen Haftanın Sonucu” tablosuna “Çözülen soru” satırı eklenir.\n• Gelen işaretler başlangıçta, Kontrol Tablosu açılınca ve “İşaretleri Al” düğmesiyle alınır. Onay bekleyen görevler sarı kartlarla görünür; tıklayınca ya da “Tümünü Onayla” ile onaylarsınız. Öğrenci listesinde adın önünde 🔔 çıkar (son 14 günün görevleri için); “Haftaya Git” en eski bekleyen haftayı açar. Ana Sayfa'da “Öğrencilerden gelenler” kartı var.\n• Ayarlar → Program'daki “Öğrenci işaretleme bağlantısı (QR)” kutusuyla özellik kapatılabilir; kapalıyken PDF ve mesajlara bağlantı eklenmez. Bağlantı öğrencinin adını, okulunu, telefonunu içermez; görevler yalnızca öğrencinin telefonunda görünür. Sunucuya yalnızca rastgele kod, görevin numarası ve günü, yapıldı / onaylandı durumu, çözülen soru sayısı ve işaret zamanı gider; kayıtlar son değişiklikten 60 gün sonra silinir. Hiçbir öğrenci bilgisi gönderilmez.\n• Çözülen soru sayısı: koç, Düzenle penceresinden ya da Kontrol Tablosu'nda sağ tıklayarak görevin çözülen sorusunu kendisi girebilir (koçun sayısı öğrencinin sayısından önce gelir; sunucuya gitmez). Sayılar Genel Bakış'ta “Çözülen soru (son 4 hafta)” olarak hafta hafta ve toplam, Konu Takibi'nde yeni “Çözülen soru” sütununda, velinin kısa aylık özetinde (“Son 30 günde … soru çözüldü”) ve gelişim raporunun Değerlendirme bölümünde (“Son 4 haftada … soru çözüldü”) görünür. Soru hedefli görev yoksa bunlar görünmez.",
  "gecmis": [
+  {
+   "surum": "3.52",
+   "tarih": "2026-12-01",
+   "maddeler": [
+    "Öğrencinin görevleri telefonundan işaretlemesi: program PDF'lerinin köşesinde ve WhatsApp program mesajında her öğrenciye özel bir QR / bağlantı bulunur. Öğrenci bağlantıyı açıp o gün yaptığı görevleri işaretler; günü gelmemiş görevler kilitlidir, koç onaylayana kadar işaretini değiştirebilir. Soru hedefli görevde öğrenci çözdüğü soru sayısını da yazar; Kontrol Tablosu'nda “30/50 soru” görünür (hedefin altındaysa turuncu), Çalışma Programı'nda durum “Öğrenci: yaptım (30/50)” olur ve programın PDF'indeki “Geçen Haftanın Sonucu” tablosuna “Çözülen soru” satırı eklenir.",
+    "Gelen işaretler başlangıçta, Kontrol Tablosu açılınca ve “İşaretleri Al” düğmesiyle alınır. Onay bekleyen görevler sarı kartlarla görünür; tıklayınca ya da “Tümünü Onayla” ile onaylarsınız. Öğrenci listesinde adın önünde 🔔 çıkar (son 14 günün görevleri için); “Haftaya Git” en eski bekleyen haftayı açar. Ana Sayfa'da “Öğrencilerden gelenler” kartı var.",
+    "Ayarlar → Program'daki “Öğrenci işaretleme bağlantısı (QR)” kutusuyla özellik kapatılabilir; kapalıyken PDF ve mesajlara bağlantı eklenmez. Bağlantı öğrencinin adını, okulunu, telefonunu içermez; görevler yalnızca öğrencinin telefonunda görünür. Sunucuya yalnızca rastgele kod, görevin numarası ve günü, yapıldı / onaylandı durumu, çözülen soru sayısı ve işaret zamanı gider; kayıtlar son değişiklikten 60 gün sonra silinir. Hiçbir öğrenci bilgisi gönderilmez.",
+    "Çözülen soru sayısı: koç, Düzenle penceresinden ya da Kontrol Tablosu'nda sağ tıklayarak görevin çözülen sorusunu kendisi girebilir (koçun sayısı öğrencinin sayısından önce gelir; sunucuya gitmez). Sayılar Genel Bakış'ta “Çözülen soru (son 4 hafta)” olarak hafta hafta ve toplam, Konu Takibi'nde yeni “Çözülen soru” sütununda, velinin kısa aylık özetinde (“Son 30 günde … soru çözüldü”) ve gelişim raporunun Değerlendirme bölümünde (“Son 4 haftada … soru çözüldü”) görünür. Soru hedefli görev yoksa bunlar görünmez."
+   ]
+  },
   {
    "surum": "3.51",
    "tarih": "2026-11-30",
@@ -476,8 +486,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.51/Hedef500.exe",
- "sha256": "a97744c00a4050ab484bafcb4db71d94ee55691277b03f72f2bae2b87cfaf46f",
- "boyut": 34666881,
- "imza": "OSA9uxH5LTR_Ji3TJW0-HPvDMyeI8pQrpeBcmkZzlPlv5xFU6f09VVq7JnFlTd2tRYpYhPpMeh2Ti3iaRJjcDA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.52/Hedef500.exe",
+ "sha256": "7e906aa08e79b1ddacbe11894a9bd926d8de663b1b13b8ae63fec6dcfd0ca549",
+ "boyut": 38977747,
+ "imza": "sEkcSrB4KEi04szLbcNzU6dkpBp5T2se0U7knvSfI_ZU2xAndbYzlXxpIrc46cNTF9YGiQIYBAidX2zWpqPbCA=="
 }
