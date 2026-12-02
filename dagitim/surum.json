@@ -1,8 +1,16 @@
 {
- "surum": "3.56",
- "tarih": "2026-12-02",
- "notlar": "• Öğrencinin koçuna günlük notu: öğrencinin QR sayfasında her günün altında “💬 Koçuma not” alanı çıkar (en çok 500 karakter; yalnızca bugüne ve geçmiş günlere yazılır, günü gelmemiş günde “Günü gelince yazabilirsin” yazar). Gönderilen not “gönderildi” görünür; siz okuyunca “Koçun okudu ✓” olur. Notlar eşitlemede ve program açıkken 10 dakikada bir gelir.\n• Yeni not geldiğinde öğrencinin adının yanında 🔔 ve sarı şerit (“N yeni not”) çıkar, Ana Sayfa'daki “Öğrencilerden gelenler” kartı notları da sayar. Kontrol Tablosu'nda, Sürükle-Bırak panosunun gün başlıklarında ve Çalışma Programı sekmesindeki şeritte notu olan günün yanında 💬 görünür (okunmamışsa turuncu ve kalın); tıklayınca not penceresi açılır ve notlar okundu olur. Hedef500 önde değilken görev çubuğu simgesi yanıp söner ve sağ altta kısa bir uyarı balonu çıkar (tıklayınca o öğrencinin haftası açılır); önde olsun olmasın uyarı sesi çalar — Ayarlar → Program → “Yeni öğrenci notunda uyarı sesi çal” ile kapatılabilir.\n• Gizlilik: öğrencinin notu telefonda şifrelenir; sunucu açık metni görmez ve Hedef500'e iletilince siler. Öğrenci bağlantısı tek bir bilgisayara bağlanır: bağlantı başka bir bilgisayara kilitliyse öğrencinin şeridinde “Bu öğrencinin bağlantısı başka bir bilgisayara kilitli görünüyor — hedef500.tr üzerinden bildirin.” yazar.\n• Çalışma Düzeni artık tek yerde: öğrenciye özel ayar yalnızca Seçili öğrenci kutusundaki “🗓 Çalışma Düzeni…” düğmesinden açılır (turuncu bant; “Genel ayara döndür” ile öğrencinin kendi ayarı silinir); Çalışma Programı'ndaki Diğer ▾ menüsünden kaldırıldı. Yönetim ▾ → “🌐 Genel Çalışma Düzeni…” (mavi bant) kendi ayarı olmayan bütün öğrencilere uygulanır; kendi ayarı olan öğrenciler orada listelenir, “Hepsini genel ayara döndür” ile hepsi genel ayara bağlanır. Öncelik: öğrencinin kendi ayarı, yoksa genel ayar, o da yoksa hiçbir gün kapalı değildir; kapalı çalışma günleri de bu sıraya göre belirlenir.\n• Otomatik Program (tek öğrenci ve sınıfa toplu) artık ayar kaydetmez: penceredeki seçimler yalnız o program içindir; kalıcı ayar için 🗓 Çalışma Düzeni kullanılır. Önceden Otomatik Program'ın en son kullandığınız seçimleri genel ayar olarak duruyordu; Yönetim ▾ → Genel Çalışma Düzeni'ni bir kez kontrol edin.\n• Program simgesi görev çubuğunda ve pencere başlıklarında artık net: ekranınızın ölçeğine göre (ör. %125) Windows'un istediği boyutta çiziliyor; 3.55'te büyük resim küçültüldüğü için silik görünüyordu.",
+ "surum": "3.57",
+ "tarih": "2026-12-03",
+ "notlar": "• PDF'den deneme aktarımı: kazanım tablosunun başlığında ders adı olmayan, dersi her satırın başında kısaltmayla veren karneler (ör. “Tür …”, “Sos/İnk …”, “Mat …”, “Fen …”) artık okunuyor; kazanımlar doğru derslere ayrılır.\n• Okunamayan belge bildiriminde harf harf aralıklı yazılmış öğrenci adları da gizlenir.",
  "gecmis": [
+  {
+   "surum": "3.57",
+   "tarih": "2026-12-03",
+   "maddeler": [
+    "PDF'den deneme aktarımı: kazanım tablosunun başlığında ders adı olmayan, dersi her satırın başında kısaltmayla veren karneler (ör. “Tür …”, “Sos/İnk …”, “Mat …”, “Fen …”) artık okunuyor; kazanımlar doğru derslere ayrılır.",
+    "Okunamayan belge bildiriminde harf harf aralıklı yazılmış öğrenci adları da gizlenir."
+   ]
+  },
   {
    "surum": "3.56",
    "tarih": "2026-12-02",
@@ -530,8 +538,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.56/Hedef500.exe",
- "sha256": "79eee9f1a1c239b8644d212275443bbed461ca2dc25c58f673dd215667f5c542",
- "boyut": 39062747,
- "imza": "C6QkYxIddvR1Hk8oMw6VlDt6qu_HgIgEwoQN4rwLW9E3TLJXfNatFvfA30Xzt2xRtohzgBGfMoqGx-KZbORMBw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.57/Hedef500.exe",
+ "sha256": "ae30399251d706d2a7245f35bb43cf75e8149e72c8680fb26b690f9443ca7d36",
+ "boyut": 39063739,
+ "imza": "hcvuU6tn7mBoV1i2XJ5G34Jzu-sEFskutkfuOUPJQxLT2gh3HuIQrKBK5mEYTlWoB12TiSTKExYjTk2AP4CKDg=="
 }
