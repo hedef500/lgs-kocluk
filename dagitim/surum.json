@@ -1,8 +1,18 @@
 {
- "surum": "3.54",
+ "surum": "3.55",
  "tarih": "2026-12-02",
- "notlar": "• “Program Ayarları” adı programın kendi Ayarlar'ıyla karışıyordu; öğrenciye özel ayarların adı artık “🗓 Çalışma Düzeni…” (Seçili öğrenci kutusu, Çalışma Programı'nda Diğer ▾ menüsü ve pano).\n• Genel Bakış'taki “Çözülen soru (son 4 hafta)” bilgisi artık tek satırda (haftalar yan yana); alttaki net grafiği sıkışmaz.\n• Öğrenci sayfası: koçun onayladığı görev yeşil rozet (“✓ Koçun onayladı”), yeşil şerit ve açık yeşil zeminle, öğrencinin işaretleyip onay beklediği görev “⏳ Koç onayı bekleniyor” yazısıyla ayrı görünür. Çözülen soru kutusu yalnızca rakam kabul eder (en çok 3 hane; yapıştırılan metindeki harfler atılır).\n• Sürükle-Bırak panosu: süre ve soru sayısı gösterimi artık “Kartlarda göster:” başlıklı, açık / kapalı olduğu belli düğmeler (Süre, Soru sayısı); üzerinde durunca açıklama çıkar.\n• Görev çubuğunda ve bütün pencerelerde programın kendi simgesi (Hedef500 logosu) görünür.",
+ "notlar": "• ↶ Geri Al artık adım adım: her basışta gösterilen haftadaki bir önceki işlem geri gelir; art arda basarak haftayı pencereyi (panoyu) açtığınız ya da öğrenciyi seçtiğiniz andaki hâline döndürebilirsiniz. Yalnızca gösterilen haftanın işlemleri geri alınır; pencere kapanınca / başka öğrenci seçilince kayıt silinir.\n• Çalışma Düzeni'nde işareti kaldırılan güne (ör. etüt günü) elle de görev eklenemez: panoda o gün gri ve “Çalışma günü değil” yazılı, Çalışma Programı'ndaki ekleme satırında o gün listede yok, rutin eklenmez. Geçen Haftayı Kopyala ve Başka Öğrenciye Kopyala da o güne görev koymaz; atlanan görevler uyarıyla bildirilir.\n• Dikey liste program PDF'inde QR artık başlık bandının sağında (ayrı satırda boşluk bırakmaz).\n• Program simgesi her boyutta keskin (Windows küçük simgeyi büyütüp bulanıklaştırmaz); panodaki “Çalışma Düzeni…” düğmesi kaldırıldı (Seçili öğrenci kutusundan ve Diğer ▾ menüsünden açılır).",
  "gecmis": [
+  {
+   "surum": "3.55",
+   "tarih": "2026-12-02",
+   "maddeler": [
+    "↶ Geri Al artık adım adım: her basışta gösterilen haftadaki bir önceki işlem geri gelir; art arda basarak haftayı pencereyi (panoyu) açtığınız ya da öğrenciyi seçtiğiniz andaki hâline döndürebilirsiniz. Yalnızca gösterilen haftanın işlemleri geri alınır; pencere kapanınca / başka öğrenci seçilince kayıt silinir.",
+    "Çalışma Düzeni'nde işareti kaldırılan güne (ör. etüt günü) elle de görev eklenemez: panoda o gün gri ve “Çalışma günü değil” yazılı, Çalışma Programı'ndaki ekleme satırında o gün listede yok, rutin eklenmez. Geçen Haftayı Kopyala ve Başka Öğrenciye Kopyala da o güne görev koymaz; atlanan görevler uyarıyla bildirilir.",
+    "Dikey liste program PDF'inde QR artık başlık bandının sağında (ayrı satırda boşluk bırakmaz).",
+    "Program simgesi her boyutta keskin (Windows küçük simgeyi büyütüp bulanıklaştırmaz); panodaki “Çalışma Düzeni…” düğmesi kaldırıldı (Seçili öğrenci kutusundan ve Diğer ▾ menüsünden açılır)."
+   ]
+  },
   {
    "surum": "3.54",
    "tarih": "2026-12-02",
@@ -508,8 +518,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.54/Hedef500.exe",
- "sha256": "80a0d8f881b5e9774ef314b5f528098a49ff5e769d986a3243d950a3ed46c928",
- "boyut": 39009307,
- "imza": "eWn0tLvwFmiMwY0rRnCXvKVipjgYDuhvP15yw6OSl89il5yQwyPNaPd3Qy5ypnjXLOpqLCTL08mihDhECaXWAA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.55/Hedef500.exe",
+ "sha256": "06ca7e5f656dcfcefa607338e34a9c17e7f26b68bd5f90f1fbf0ab9b0bb63151",
+ "boyut": 39016182,
+ "imza": "CxaCFPMLUWBHpEnbM2su-PqSPqasC6QBZo11WscKupk0a_Ec_w4F5tRxmVukfI8z8zIqekSefPcXKEoO7rZ7Cg=="
 }
