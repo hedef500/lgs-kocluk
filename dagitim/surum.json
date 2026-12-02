@@ -1,8 +1,19 @@
 {
- "surum": "3.52",
- "tarih": "2026-12-01",
- "notlar": "• Öğrencinin görevleri telefonundan işaretlemesi: program PDF'lerinin köşesinde ve WhatsApp program mesajında her öğrenciye özel bir QR / bağlantı bulunur. Öğrenci bağlantıyı açıp o gün yaptığı görevleri işaretler; günü gelmemiş görevler kilitlidir, koç onaylayana kadar işaretini değiştirebilir. Soru hedefli görevde öğrenci çözdüğü soru sayısını da yazar; Kontrol Tablosu'nda “30/50 soru” görünür (hedefin altındaysa turuncu), Çalışma Programı'nda durum “Öğrenci: yaptım (30/50)” olur ve programın PDF'indeki “Geçen Haftanın Sonucu” tablosuna “Çözülen soru” satırı eklenir.\n• Gelen işaretler başlangıçta, Kontrol Tablosu açılınca ve “İşaretleri Al” düğmesiyle alınır. Onay bekleyen görevler sarı kartlarla görünür; tıklayınca ya da “Tümünü Onayla” ile onaylarsınız. Öğrenci listesinde adın önünde 🔔 çıkar (son 14 günün görevleri için); “Haftaya Git” en eski bekleyen haftayı açar. Ana Sayfa'da “Öğrencilerden gelenler” kartı var.\n• Ayarlar → Program'daki “Öğrenci işaretleme bağlantısı (QR)” kutusuyla özellik kapatılabilir; kapalıyken PDF ve mesajlara bağlantı eklenmez. Bağlantı öğrencinin adını, okulunu, telefonunu içermez; görevler yalnızca öğrencinin telefonunda görünür. Sunucuya yalnızca rastgele kod, görevin numarası ve günü, yapıldı / onaylandı durumu, çözülen soru sayısı ve işaret zamanı gider; kayıtlar son değişiklikten 60 gün sonra silinir. Hiçbir öğrenci bilgisi gönderilmez.\n• Çözülen soru sayısı: koç, Düzenle penceresinden ya da Kontrol Tablosu'nda sağ tıklayarak görevin çözülen sorusunu kendisi girebilir (koçun sayısı öğrencinin sayısından önce gelir; sunucuya gitmez). Sayılar Genel Bakış'ta “Çözülen soru (son 4 hafta)” olarak hafta hafta ve toplam, Konu Takibi'nde yeni “Çözülen soru” sütununda, velinin kısa aylık özetinde (“Son 30 günde … soru çözüldü”) ve gelişim raporunun Değerlendirme bölümünde (“Son 4 haftada … soru çözüldü”) görünür. Soru hedefli görev yoksa bunlar görünmez.",
+ "surum": "3.53",
+ "tarih": "2026-12-02",
+ "notlar": "• Öğrenci notu program yaparken göz önünde: Öğrenci Düzenle'deki “Notlar” (ör. “Çarşamba etüde gidiyor, o gün yoğun”) Çalışma Programı sekmesinde ve Sürükle-Bırak panosunda sarı bir şeritte görünür; ✎ ile oradan düzenlenir. Not yoksa şerit görünmez.\n• Program Ayarları: öğrenciye özel ayarlar (çalışma günleri, günlük etüt sayıları, soru etüdündeki soru sayısı, video desteği, rutinler) artık program oluşturmadan da açılır — Seçili öğrenci kutusundaki “⚙ Program Ayarları…”, Çalışma Programı'nda Diğer ▾ menüsü ve panodaki “Program Ayarları…” düğmesiyle.\n• Toplu Hedef Puan artık üst çubuktaki Yönetim ▾ menüsünde de var; Ana Sayfa'daki Başlarken listesine “Hedef puanları belirleyin” adımı eklendi (hedef puanı olmayan öğrenci sayısını gösterir, düğmesi pencereyi açar).\n• Öğrenci işaretleme QR'si küçüldü ve basılı kağıttan kolayca okunur: QR artık yalnızca kısa bir kimlik ve anahtar taşır; haftanın görevleri sunucuda şifreli durur, şifreyi çözecek anahtar yalnızca QR kodunda/bağlantıdadır, sunucu okuyamaz. PDF hazırlanırken internet gerekir; bağlantı yoksa PDF QR'siz oluşur ve program uyarır. PDF basıldıktan sonra program değişirse aynı QR güncel programı gösterir. Eski QR'ler çalışmaya devam eder.\n• Tek öğrencinin Gelişim Raporu ve Çalışma Programı PDF'i hazırlanırken artık “PDF hazırlanıyor, lütfen bekleyin…” penceresi görünür (eskiden yalnızca fare imleci değişiyordu).",
  "gecmis": [
+  {
+   "surum": "3.53",
+   "tarih": "2026-12-02",
+   "maddeler": [
+    "Öğrenci notu program yaparken göz önünde: Öğrenci Düzenle'deki “Notlar” (ör. “Çarşamba etüde gidiyor, o gün yoğun”) Çalışma Programı sekmesinde ve Sürükle-Bırak panosunda sarı bir şeritte görünür; ✎ ile oradan düzenlenir. Not yoksa şerit görünmez.",
+    "Program Ayarları: öğrenciye özel ayarlar (çalışma günleri, günlük etüt sayıları, soru etüdündeki soru sayısı, video desteği, rutinler) artık program oluşturmadan da açılır — Seçili öğrenci kutusundaki “⚙ Program Ayarları…”, Çalışma Programı'nda Diğer ▾ menüsü ve panodaki “Program Ayarları…” düğmesiyle.",
+    "Toplu Hedef Puan artık üst çubuktaki Yönetim ▾ menüsünde de var; Ana Sayfa'daki Başlarken listesine “Hedef puanları belirleyin” adımı eklendi (hedef puanı olmayan öğrenci sayısını gösterir, düğmesi pencereyi açar).",
+    "Öğrenci işaretleme QR'si küçüldü ve basılı kağıttan kolayca okunur: QR artık yalnızca kısa bir kimlik ve anahtar taşır; haftanın görevleri sunucuda şifreli durur, şifreyi çözecek anahtar yalnızca QR kodunda/bağlantıdadır, sunucu okuyamaz. PDF hazırlanırken internet gerekir; bağlantı yoksa PDF QR'siz oluşur ve program uyarır. PDF basıldıktan sonra program değişirse aynı QR güncel programı gösterir. Eski QR'ler çalışmaya devam eder.",
+    "Tek öğrencinin Gelişim Raporu ve Çalışma Programı PDF'i hazırlanırken artık “PDF hazırlanıyor, lütfen bekleyin…” penceresi görünür (eskiden yalnızca fare imleci değişiyordu)."
+   ]
+  },
   {
    "surum": "3.52",
    "tarih": "2026-12-01",
@@ -486,8 +497,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.52/Hedef500.exe",
- "sha256": "7e906aa08e79b1ddacbe11894a9bd926d8de663b1b13b8ae63fec6dcfd0ca549",
- "boyut": 38977747,
- "imza": "sEkcSrB4KEi04szLbcNzU6dkpBp5T2se0U7knvSfI_ZU2xAndbYzlXxpIrc46cNTF9YGiQIYBAidX2zWpqPbCA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.53/Hedef500.exe",
+ "sha256": "2742ef4cc8f82fe16f69f4267042afe868b65aabcf191b822174d932a8830663",
+ "boyut": 38953879,
+ "imza": "yUjZT3YvKEGRYId4DAF4wnbcWfNSPCnx6cK9M9I-PmI9WSMamPyfRv6uZ4RkE_u9J3C5St7veN7EHYr6znnZDA=="
 }
