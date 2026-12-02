@@ -1,8 +1,19 @@
 {
- "surum": "3.53",
+ "surum": "3.54",
  "tarih": "2026-12-02",
- "notlar": "• Öğrenci notu program yaparken göz önünde: Öğrenci Düzenle'deki “Notlar” (ör. “Çarşamba etüde gidiyor, o gün yoğun”) Çalışma Programı sekmesinde ve Sürükle-Bırak panosunda sarı bir şeritte görünür; ✎ ile oradan düzenlenir. Not yoksa şerit görünmez.\n• Program Ayarları: öğrenciye özel ayarlar (çalışma günleri, günlük etüt sayıları, soru etüdündeki soru sayısı, video desteği, rutinler) artık program oluşturmadan da açılır — Seçili öğrenci kutusundaki “⚙ Program Ayarları…”, Çalışma Programı'nda Diğer ▾ menüsü ve panodaki “Program Ayarları…” düğmesiyle.\n• Toplu Hedef Puan artık üst çubuktaki Yönetim ▾ menüsünde de var; Ana Sayfa'daki Başlarken listesine “Hedef puanları belirleyin” adımı eklendi (hedef puanı olmayan öğrenci sayısını gösterir, düğmesi pencereyi açar).\n• Öğrenci işaretleme QR'si küçüldü ve basılı kağıttan kolayca okunur: QR artık yalnızca kısa bir kimlik ve anahtar taşır; haftanın görevleri sunucuda şifreli durur, şifreyi çözecek anahtar yalnızca QR kodunda/bağlantıdadır, sunucu okuyamaz. PDF hazırlanırken internet gerekir; bağlantı yoksa PDF QR'siz oluşur ve program uyarır. PDF basıldıktan sonra program değişirse aynı QR güncel programı gösterir. Eski QR'ler çalışmaya devam eder.\n• Tek öğrencinin Gelişim Raporu ve Çalışma Programı PDF'i hazırlanırken artık “PDF hazırlanıyor, lütfen bekleyin…” penceresi görünür (eskiden yalnızca fare imleci değişiyordu).",
+ "notlar": "• “Program Ayarları” adı programın kendi Ayarlar'ıyla karışıyordu; öğrenciye özel ayarların adı artık “🗓 Çalışma Düzeni…” (Seçili öğrenci kutusu, Çalışma Programı'nda Diğer ▾ menüsü ve pano).\n• Genel Bakış'taki “Çözülen soru (son 4 hafta)” bilgisi artık tek satırda (haftalar yan yana); alttaki net grafiği sıkışmaz.\n• Öğrenci sayfası: koçun onayladığı görev yeşil rozet (“✓ Koçun onayladı”), yeşil şerit ve açık yeşil zeminle, öğrencinin işaretleyip onay beklediği görev “⏳ Koç onayı bekleniyor” yazısıyla ayrı görünür. Çözülen soru kutusu yalnızca rakam kabul eder (en çok 3 hane; yapıştırılan metindeki harfler atılır).\n• Sürükle-Bırak panosu: süre ve soru sayısı gösterimi artık “Kartlarda göster:” başlıklı, açık / kapalı olduğu belli düğmeler (Süre, Soru sayısı); üzerinde durunca açıklama çıkar.\n• Görev çubuğunda ve bütün pencerelerde programın kendi simgesi (Hedef500 logosu) görünür.",
  "gecmis": [
+  {
+   "surum": "3.54",
+   "tarih": "2026-12-02",
+   "maddeler": [
+    "“Program Ayarları” adı programın kendi Ayarlar'ıyla karışıyordu; öğrenciye özel ayarların adı artık “🗓 Çalışma Düzeni…” (Seçili öğrenci kutusu, Çalışma Programı'nda Diğer ▾ menüsü ve pano).",
+    "Genel Bakış'taki “Çözülen soru (son 4 hafta)” bilgisi artık tek satırda (haftalar yan yana); alttaki net grafiği sıkışmaz.",
+    "Öğrenci sayfası: koçun onayladığı görev yeşil rozet (“✓ Koçun onayladı”), yeşil şerit ve açık yeşil zeminle, öğrencinin işaretleyip onay beklediği görev “⏳ Koç onayı bekleniyor” yazısıyla ayrı görünür. Çözülen soru kutusu yalnızca rakam kabul eder (en çok 3 hane; yapıştırılan metindeki harfler atılır).",
+    "Sürükle-Bırak panosu: süre ve soru sayısı gösterimi artık “Kartlarda göster:” başlıklı, açık / kapalı olduğu belli düğmeler (Süre, Soru sayısı); üzerinde durunca açıklama çıkar.",
+    "Görev çubuğunda ve bütün pencerelerde programın kendi simgesi (Hedef500 logosu) görünür."
+   ]
+  },
   {
    "surum": "3.53",
    "tarih": "2026-12-02",
@@ -497,8 +508,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.53/Hedef500.exe",
- "sha256": "2742ef4cc8f82fe16f69f4267042afe868b65aabcf191b822174d932a8830663",
- "boyut": 38953879,
- "imza": "yUjZT3YvKEGRYId4DAF4wnbcWfNSPCnx6cK9M9I-PmI9WSMamPyfRv6uZ4RkE_u9J3C5St7veN7EHYr6znnZDA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.54/Hedef500.exe",
+ "sha256": "80a0d8f881b5e9774ef314b5f528098a49ff5e769d986a3243d950a3ed46c928",
+ "boyut": 39009307,
+ "imza": "eWn0tLvwFmiMwY0rRnCXvKVipjgYDuhvP15yw6OSl89il5yQwyPNaPd3Qy5ypnjXLOpqLCTL08mihDhECaXWAA=="
 }
