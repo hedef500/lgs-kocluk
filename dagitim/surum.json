@@ -1,8 +1,20 @@
 {
- "surum": "3.55",
+ "surum": "3.56",
  "tarih": "2026-12-02",
- "notlar": "• ↶ Geri Al artık adım adım: her basışta gösterilen haftadaki bir önceki işlem geri gelir; art arda basarak haftayı pencereyi (panoyu) açtığınız ya da öğrenciyi seçtiğiniz andaki hâline döndürebilirsiniz. Yalnızca gösterilen haftanın işlemleri geri alınır; pencere kapanınca / başka öğrenci seçilince kayıt silinir.\n• Çalışma Düzeni'nde işareti kaldırılan güne (ör. etüt günü) elle de görev eklenemez: panoda o gün gri ve “Çalışma günü değil” yazılı, Çalışma Programı'ndaki ekleme satırında o gün listede yok, rutin eklenmez. Geçen Haftayı Kopyala ve Başka Öğrenciye Kopyala da o güne görev koymaz; atlanan görevler uyarıyla bildirilir.\n• Dikey liste program PDF'inde QR artık başlık bandının sağında (ayrı satırda boşluk bırakmaz).\n• Program simgesi her boyutta keskin (Windows küçük simgeyi büyütüp bulanıklaştırmaz); panodaki “Çalışma Düzeni…” düğmesi kaldırıldı (Seçili öğrenci kutusundan ve Diğer ▾ menüsünden açılır).",
+ "notlar": "• Öğrencinin koçuna günlük notu: öğrencinin QR sayfasında her günün altında “💬 Koçuma not” alanı çıkar (en çok 500 karakter; yalnızca bugüne ve geçmiş günlere yazılır, günü gelmemiş günde “Günü gelince yazabilirsin” yazar). Gönderilen not “gönderildi” görünür; siz okuyunca “Koçun okudu ✓” olur. Notlar eşitlemede ve program açıkken 10 dakikada bir gelir.\n• Yeni not geldiğinde öğrencinin adının yanında 🔔 ve sarı şerit (“N yeni not”) çıkar, Ana Sayfa'daki “Öğrencilerden gelenler” kartı notları da sayar. Kontrol Tablosu'nda, Sürükle-Bırak panosunun gün başlıklarında ve Çalışma Programı sekmesindeki şeritte notu olan günün yanında 💬 görünür (okunmamışsa turuncu ve kalın); tıklayınca not penceresi açılır ve notlar okundu olur. Hedef500 önde değilken görev çubuğu simgesi yanıp söner ve sağ altta kısa bir uyarı balonu çıkar (tıklayınca o öğrencinin haftası açılır); önde olsun olmasın uyarı sesi çalar — Ayarlar → Program → “Yeni öğrenci notunda uyarı sesi çal” ile kapatılabilir.\n• Gizlilik: öğrencinin notu telefonda şifrelenir; sunucu açık metni görmez ve Hedef500'e iletilince siler. Öğrenci bağlantısı tek bir bilgisayara bağlanır: bağlantı başka bir bilgisayara kilitliyse öğrencinin şeridinde “Bu öğrencinin bağlantısı başka bir bilgisayara kilitli görünüyor — hedef500.tr üzerinden bildirin.” yazar.\n• Çalışma Düzeni artık tek yerde: öğrenciye özel ayar yalnızca Seçili öğrenci kutusundaki “🗓 Çalışma Düzeni…” düğmesinden açılır (turuncu bant; “Genel ayara döndür” ile öğrencinin kendi ayarı silinir); Çalışma Programı'ndaki Diğer ▾ menüsünden kaldırıldı. Yönetim ▾ → “🌐 Genel Çalışma Düzeni…” (mavi bant) kendi ayarı olmayan bütün öğrencilere uygulanır; kendi ayarı olan öğrenciler orada listelenir, “Hepsini genel ayara döndür” ile hepsi genel ayara bağlanır. Öncelik: öğrencinin kendi ayarı, yoksa genel ayar, o da yoksa hiçbir gün kapalı değildir; kapalı çalışma günleri de bu sıraya göre belirlenir.\n• Otomatik Program (tek öğrenci ve sınıfa toplu) artık ayar kaydetmez: penceredeki seçimler yalnız o program içindir; kalıcı ayar için 🗓 Çalışma Düzeni kullanılır. Önceden Otomatik Program'ın en son kullandığınız seçimleri genel ayar olarak duruyordu; Yönetim ▾ → Genel Çalışma Düzeni'ni bir kez kontrol edin.\n• Program simgesi görev çubuğunda ve pencere başlıklarında artık net: ekranınızın ölçeğine göre (ör. %125) Windows'un istediği boyutta çiziliyor; 3.55'te büyük resim küçültüldüğü için silik görünüyordu.",
  "gecmis": [
+  {
+   "surum": "3.56",
+   "tarih": "2026-12-02",
+   "maddeler": [
+    "Öğrencinin koçuna günlük notu: öğrencinin QR sayfasında her günün altında “💬 Koçuma not” alanı çıkar (en çok 500 karakter; yalnızca bugüne ve geçmiş günlere yazılır, günü gelmemiş günde “Günü gelince yazabilirsin” yazar). Gönderilen not “gönderildi” görünür; siz okuyunca “Koçun okudu ✓” olur. Notlar eşitlemede ve program açıkken 10 dakikada bir gelir.",
+    "Yeni not geldiğinde öğrencinin adının yanında 🔔 ve sarı şerit (“N yeni not”) çıkar, Ana Sayfa'daki “Öğrencilerden gelenler” kartı notları da sayar. Kontrol Tablosu'nda, Sürükle-Bırak panosunun gün başlıklarında ve Çalışma Programı sekmesindeki şeritte notu olan günün yanında 💬 görünür (okunmamışsa turuncu ve kalın); tıklayınca not penceresi açılır ve notlar okundu olur. Hedef500 önde değilken görev çubuğu simgesi yanıp söner ve sağ altta kısa bir uyarı balonu çıkar (tıklayınca o öğrencinin haftası açılır); önde olsun olmasın uyarı sesi çalar — Ayarlar → Program → “Yeni öğrenci notunda uyarı sesi çal” ile kapatılabilir.",
+    "Gizlilik: öğrencinin notu telefonda şifrelenir; sunucu açık metni görmez ve Hedef500'e iletilince siler. Öğrenci bağlantısı tek bir bilgisayara bağlanır: bağlantı başka bir bilgisayara kilitliyse öğrencinin şeridinde “Bu öğrencinin bağlantısı başka bir bilgisayara kilitli görünüyor — hedef500.tr üzerinden bildirin.” yazar.",
+    "Çalışma Düzeni artık tek yerde: öğrenciye özel ayar yalnızca Seçili öğrenci kutusundaki “🗓 Çalışma Düzeni…” düğmesinden açılır (turuncu bant; “Genel ayara döndür” ile öğrencinin kendi ayarı silinir); Çalışma Programı'ndaki Diğer ▾ menüsünden kaldırıldı. Yönetim ▾ → “🌐 Genel Çalışma Düzeni…” (mavi bant) kendi ayarı olmayan bütün öğrencilere uygulanır; kendi ayarı olan öğrenciler orada listelenir, “Hepsini genel ayara döndür” ile hepsi genel ayara bağlanır. Öncelik: öğrencinin kendi ayarı, yoksa genel ayar, o da yoksa hiçbir gün kapalı değildir; kapalı çalışma günleri de bu sıraya göre belirlenir.",
+    "Otomatik Program (tek öğrenci ve sınıfa toplu) artık ayar kaydetmez: penceredeki seçimler yalnız o program içindir; kalıcı ayar için 🗓 Çalışma Düzeni kullanılır. Önceden Otomatik Program'ın en son kullandığınız seçimleri genel ayar olarak duruyordu; Yönetim ▾ → Genel Çalışma Düzeni'ni bir kez kontrol edin.",
+    "Program simgesi görev çubuğunda ve pencere başlıklarında artık net: ekranınızın ölçeğine göre (ör. %125) Windows'un istediği boyutta çiziliyor; 3.55'te büyük resim küçültüldüğü için silik görünüyordu."
+   ]
+  },
   {
    "surum": "3.55",
    "tarih": "2026-12-02",
@@ -518,8 +530,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.55/Hedef500.exe",
- "sha256": "06ca7e5f656dcfcefa607338e34a9c17e7f26b68bd5f90f1fbf0ab9b0bb63151",
- "boyut": 39016182,
- "imza": "CxaCFPMLUWBHpEnbM2su-PqSPqasC6QBZo11WscKupk0a_Ec_w4F5tRxmVukfI8z8zIqekSefPcXKEoO7rZ7Cg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.56/Hedef500.exe",
+ "sha256": "79eee9f1a1c239b8644d212275443bbed461ca2dc25c58f673dd215667f5c542",
+ "boyut": 39062747,
+ "imza": "C6QkYxIddvR1Hk8oMw6VlDt6qu_HgIgEwoQN4rwLW9E3TLJXfNatFvfA30Xzt2xRtohzgBGfMoqGx-KZbORMBw=="
 }
