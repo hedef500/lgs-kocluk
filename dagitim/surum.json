@@ -1,8 +1,18 @@
 {
- "surum": "3.59",
+ "surum": "3.60",
  "tarih": "2026-12-03",
- "notlar": "• Okunamayan belge bildirimi daha işe yarar: gönderilen metnin başında programın belgeyi nasıl okuduğunun yalnızca sayılardan oluşan bir özeti yer alır (kaç sayfada ders sonucu, kazanım ve öğrenci adı bulundu; hangi sayfalar karne sayılmadı). Örnek sayfalar belgenin farklı görünen bölümlerinden seçilir; ders kısaltmaları (Tür, Mat, Fen, İng, Sos/İnk…) artık gizlenmez. Böylece yayının okunması için PDF'i göndermeniz gerekmez.\n• Öğrenci notu artık gözden kaçmaz: öğrenciyi seçince sekmelerin üstünde, her sekmede görünen iri turuncu şerit (“💬 2 okunmamış öğrenci notu — Salı …”) çıkar; ilk görünüşte üç kez yanıp söner, “Notu Oku” en eski okunmamış notu açar. Çalışma Programı sekmesindeki not satırı da turuncu zeminli ve büyük yazılı.\n• Genel Bakış'taki “Ders bazlı durum” tablosu yandaki yeni “Ders Durumu” sekmesine taşındı; küçük ekranlarda net grafiği artık sığıyor.\n• Ana Sayfa'nın sağ üstünde “⟳ İşaretleri Al” düğmesi: bütün öğrencilerin işaretlerini ve notlarını hemen alır.\n• Çalışma Programı küçük ekranda daha ferah: not ve onay şeritleri tek satırda yan yana; görev ekleme satırı “+ Görev Ekle ▾” ile açılıp kapanır (son durumu hatırlanır); seçili görevin açıklaması yalnız görev seçiliyken görünür. Görev tablosunda haftanın bütün günleri görünür.\n• Sürükle-Bırak panosu tam ekran açılır; pencerenin büyütme / küçültme düğmeleri de kullanılabilir.",
+ "notlar": "• Daha sade, göz yormayan renkler: her bölümde yalnız asıl işin düğmesi dolu renkli (logodaki nane tonu), diğer düğmeler beyaz ve çerçeveli. Lacivert yalnız başlıklarda ve üst çubukta.\n• Silme düğmeleri (öğrenci, görev, Haftayı Temizle) artık sakin görünür; üzerine gelince kırmızılaşır, asıl uyarı silmeden önceki onay sorusunda.\n• Konu Takibi'ndeki durum düğmeleri, üst çubuktaki DEMO / lisans yazısı ve okunmamış öğrenci notu şeridi daha sakin: notlar açık amber zeminde, solda belirgin çizgiyle (ilk görünüşte yine yanıp söner).\n• Yazılardaki süs simgeleri kaldırıldı; renkler programın tamamında aynı anlama gelir: yeşil tamamlanan, amber dikkat isteyen, kırmızı yalnız uyarı.",
  "gecmis": [
+  {
+   "surum": "3.60",
+   "tarih": "2026-12-03",
+   "maddeler": [
+    "Daha sade, göz yormayan renkler: her bölümde yalnız asıl işin düğmesi dolu renkli (logodaki nane tonu), diğer düğmeler beyaz ve çerçeveli. Lacivert yalnız başlıklarda ve üst çubukta.",
+    "Silme düğmeleri (öğrenci, görev, Haftayı Temizle) artık sakin görünür; üzerine gelince kırmızılaşır, asıl uyarı silmeden önceki onay sorusunda.",
+    "Konu Takibi'ndeki durum düğmeleri, üst çubuktaki DEMO / lisans yazısı ve okunmamış öğrenci notu şeridi daha sakin: notlar açık amber zeminde, solda belirgin çizgiyle (ilk görünüşte yine yanıp söner).",
+    "Yazılardaki süs simgeleri kaldırıldı; renkler programın tamamında aynı anlama gelir: yeşil tamamlanan, amber dikkat isteyen, kırmızı yalnız uyarı."
+   ]
+  },
   {
    "surum": "3.59",
    "tarih": "2026-12-03",
@@ -557,8 +567,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.59/Hedef500.exe",
- "sha256": "3c41444150e50bdde9d0b4cc88f16cb4ce606542631999bb987ada3002674c2b",
- "boyut": 39077583,
- "imza": "6T1GdS4o5nwUM9-NJiNCZu2ItBvHYf8GeI9sHFSUwIvfSRqrFpmIDu7VWSXXmWtQMINqdEjUEH0GOq_8-CHjBQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.60/Hedef500.exe",
+ "sha256": "548d5c791126e53d3cdff6c4793fe65817f97650edff11ca334289c4b1f3f187",
+ "boyut": 39099605,
+ "imza": "HVGYfKowGWVDQ_cdEYX25Hof9yHf8tUM9VXPuIptRqNMdRw-g9AlBhK-hBXRmLoTv7jLfBkDvtXckenuLu7rCQ=="
 }
