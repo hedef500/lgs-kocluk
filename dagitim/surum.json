@@ -1,8 +1,15 @@
 {
- "surum": "3.57",
+ "surum": "3.58",
  "tarih": "2026-12-03",
- "notlar": "• PDF'den deneme aktarımı: kazanım tablosunun başlığında ders adı olmayan, dersi her satırın başında kısaltmayla veren karneler (ör. “Tür …”, “Sos/İnk …”, “Mat …”, “Fen …”) artık okunuyor; kazanımlar doğru derslere ayrılır.\n• Okunamayan belge bildiriminde harf harf aralıklı yazılmış öğrenci adları da gizlenir.",
+ "notlar": "• PDF'den deneme aktarımı: öğrenci adı etiketsiz ve sayfanın en altında, ad ile soyadı ayrı satırlarda yazan karneler (ör. Mobese) artık okunuyor; öğrencinin adı, sınıfı, sınav adı, ders sonuçları ve kazanımları birlikte alınır.",
  "gecmis": [
+  {
+   "surum": "3.58",
+   "tarih": "2026-12-03",
+   "maddeler": [
+    "PDF'den deneme aktarımı: öğrenci adı etiketsiz ve sayfanın en altında, ad ile soyadı ayrı satırlarda yazan karneler (ör. Mobese) artık okunuyor; öğrencinin adı, sınıfı, sınav adı, ders sonuçları ve kazanımları birlikte alınır."
+   ]
+  },
   {
    "surum": "3.57",
    "tarih": "2026-12-03",
@@ -538,8 +545,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.57/Hedef500.exe",
- "sha256": "ae30399251d706d2a7245f35bb43cf75e8149e72c8680fb26b690f9443ca7d36",
- "boyut": 39063739,
- "imza": "hcvuU6tn7mBoV1i2XJ5G34Jzu-sEFskutkfuOUPJQxLT2gh3HuIQrKBK5mEYTlWoB12TiSTKExYjTk2AP4CKDg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.58/Hedef500.exe",
+ "sha256": "d080883b95d5baa736332753309c1c2a513a1e0b717d98d98500159165562791",
+ "boyut": 39064242,
+ "imza": "WYfsYvwA7AeVTThTA9xihW-7bKi-yrD0wCX8pzWfJuAwP8BTFtPC5fkLZPlRBfw0gysNUxINS7U85Ac_UmNQDQ=="
 }
