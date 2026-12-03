@@ -1,8 +1,17 @@
 {
- "surum": "3.64",
+ "surum": "3.65",
  "tarih": "2026-12-03",
- "notlar": "• Mükerrer Kayıtları Bul penceresinde yanlışlıkla “Farklı Öğrenciler” dediğiniz çifti geri alabilirsiniz: “Farklı Dediklerim (n)…” düğmesi bu çiftleri listeler; çifti seçip “Seçilenleri Geri Al” deyince yeniden önerilir ve birleştirebilirsiniz. Pencerenin altında kaç çiftin bu yüzden gösterilmediği de yazar.\n• Yeni: Toplu İşlemler ▾ → Kayıtları Elle Birleştir…. Öğrenci kodlamayı yanlış yaptığı için sözel ve sayısal karnesi ayrı kayıtlara düştüyse ve çift Mükerrer listesinde çıkmıyorsa, soldan öğrenciyi seçip öteki kaydı kendiniz seçebilirsiniz (öteki yarıyı taşıyan ve ada en çok benzeyen kayıtlar en üstte; “Ortak deneme” sütunu birbirini tamamlayan yarıları gösterir). Aynı ad ve tarihli denemenin iki yarısı tek denemede birleşir.",
+ "notlar": "• Düzeltme: Bir güne çok sayıda görev eklenince (telefon biçiminde 16'dan, A4 listede yaklaşık 40'tan fazla) çalışma programı PDF'i “PDF oluşturulamadı” hatası veriyordu. Kalabalık gün artık sayfalara bölünür; devam eden sayfada gün adının altında “(devam)” yazar.\n• Düzeltme: Telefon biçimindeki programda Cumartesi de “Cum” yazıyordu; artık “Cmt”.\n• PDF üretilirken beklenmeyen bir hata olursa ayrıntısı kaydedilir ve hatayı bildirmeniz önerilir.",
  "gecmis": [
+  {
+   "surum": "3.65",
+   "tarih": "2026-12-04",
+   "maddeler": [
+    "Düzeltme: Bir güne çok sayıda görev eklenince (telefon biçiminde 16'dan, A4 listede yaklaşık 40'tan fazla) çalışma programı PDF'i “PDF oluşturulamadı” hatası veriyordu. Kalabalık gün artık sayfalara bölünür; devam eden sayfada gün adının altında “(devam)” yazar.",
+    "Düzeltme: Telefon biçimindeki programda Cumartesi de “Cum” yazıyordu; artık “Cmt”.",
+    "PDF üretilirken beklenmeyen bir hata olursa ayrıntısı kaydedilir ve hatayı bildirmeniz önerilir."
+   ]
+  },
   {
    "surum": "3.64",
    "tarih": "2026-12-03",
@@ -597,8 +606,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.64/Hedef500.exe",
- "sha256": "05534d4d21844ee8780cea7e594af0a75790ced2014b3c728268fb99ffef4d52",
- "boyut": 39139596,
- "imza": "p_n8SWWXMqfekpWio_731dVar_B5-7PKNNuBjs900esDHkwMBQcoxIYWAJVlOolgu1_0UtlVIcQcD6wv3PrHDQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.65/Hedef500.exe",
+ "sha256": "948e919bf2870ecd153beabeeba8dd63b1bd0a5a94f7243ccf51da05da94d182",
+ "boyut": 39139573,
+ "imza": "F4mUHr9XHecd4uD8eBdLDvqTN17H8G4jm6Ijwiu40OB1X3JDZHvtqiS2sefFsoYKcr92yuEMqmvkOUrBKRY7Ag=="
 }
