@@ -1,8 +1,15 @@
 {
- "surum": "3.65",
+ "surum": "3.66",
  "tarih": "2026-12-03",
- "notlar": "• Düzeltme: Bir güne çok sayıda görev eklenince (telefon biçiminde 16'dan, A4 listede yaklaşık 40'tan fazla) çalışma programı PDF'i “PDF oluşturulamadı” hatası veriyordu. Kalabalık gün artık sayfalara bölünür; devam eden sayfada gün adının altında “(devam)” yazar.\n• Düzeltme: Telefon biçimindeki programda Cumartesi de “Cum” yazıyordu; artık “Cmt”.\n• PDF üretilirken beklenmeyen bir hata olursa ayrıntısı kaydedilir ve hatayı bildirmeniz önerilir.",
+ "notlar": "• Düzeltme: Soru soru konu analizi veren karnelerde iptal edilen bir soru (“9 İPTAL”) tabloyu yarıda kesiyordu; o dersin sonraki sorularının kazanımları okunmuyordu. İptal satırı artık tanınır, hiçbir kazanıma yazılmaz ve sonraki sorular okunur.\nYenilikler: karnelerde iptal edilen soru satırı artık kazanım tablosunu kesmiyor",
  "gecmis": [
+  {
+   "surum": "3.66",
+   "tarih": "2026-12-04",
+   "maddeler": [
+    "Düzeltme: Soru soru konu analizi veren karnelerde iptal edilen bir soru (“9 İPTAL”) tabloyu yarıda kesiyordu; o dersin sonraki sorularının kazanımları okunmuyordu. İptal satırı artık tanınır, hiçbir kazanıma yazılmaz ve sonraki sorular okunur."
+   ]
+  },
   {
    "surum": "3.65",
    "tarih": "2026-12-04",
@@ -606,8 +613,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.65/Hedef500.exe",
- "sha256": "948e919bf2870ecd153beabeeba8dd63b1bd0a5a94f7243ccf51da05da94d182",
- "boyut": 39139573,
- "imza": "F4mUHr9XHecd4uD8eBdLDvqTN17H8G4jm6Ijwiu40OB1X3JDZHvtqiS2sefFsoYKcr92yuEMqmvkOUrBKRY7Ag=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.66/Hedef500.exe",
+ "sha256": "bd30186605408263f2222d2092e28908af7f82fb020441f677c8f0553ac7a587",
+ "boyut": 39138348,
+ "imza": "bpytTorU6Rfg3TPyfgUS4v-B4Hf0oSmfVNCcQ7gIfDWxB3nL4_wQlYCw0lfoy0JFqDovonyvX-QJpOGjkOr0Bw=="
 }
