@@ -1,8 +1,16 @@
 {
- "surum": "3.63",
+ "surum": "3.64",
  "tarih": "2026-12-03",
- "notlar": "• Birden çok öğrenciyi birlikte silebilirsiniz: Toplu İşlemler ▾ → Öğrencileri Sil…. Sınıf seçin, silinecek öğrencilerin kutusunu işaretleyin (ya da “Listedekilerin Hepsini Seç”) ve “Seçilenleri Sil…” düğmesine basın. Onay sorusunda öğrencilerin adları ve silinecek deneme sayısı yazar; silmeden önce o günün yedeği alınır.",
+ "notlar": "• Mükerrer Kayıtları Bul penceresinde yanlışlıkla “Farklı Öğrenciler” dediğiniz çifti geri alabilirsiniz: “Farklı Dediklerim (n)…” düğmesi bu çiftleri listeler; çifti seçip “Seçilenleri Geri Al” deyince yeniden önerilir ve birleştirebilirsiniz. Pencerenin altında kaç çiftin bu yüzden gösterilmediği de yazar.\n• Yeni: Toplu İşlemler ▾ → Kayıtları Elle Birleştir…. Öğrenci kodlamayı yanlış yaptığı için sözel ve sayısal karnesi ayrı kayıtlara düştüyse ve çift Mükerrer listesinde çıkmıyorsa, soldan öğrenciyi seçip öteki kaydı kendiniz seçebilirsiniz (öteki yarıyı taşıyan ve ada en çok benzeyen kayıtlar en üstte; “Ortak deneme” sütunu birbirini tamamlayan yarıları gösterir). Aynı ad ve tarihli denemenin iki yarısı tek denemede birleşir.",
  "gecmis": [
+  {
+   "surum": "3.64",
+   "tarih": "2026-12-03",
+   "maddeler": [
+    "Mükerrer Kayıtları Bul penceresinde yanlışlıkla “Farklı Öğrenciler” dediğiniz çifti geri alabilirsiniz: “Farklı Dediklerim (n)…” düğmesi bu çiftleri listeler; çifti seçip “Seçilenleri Geri Al” deyince yeniden önerilir ve birleştirebilirsiniz. Pencerenin altında kaç çiftin bu yüzden gösterilmediği de yazar.",
+    "Yeni: Toplu İşlemler ▾ → Kayıtları Elle Birleştir…. Öğrenci kodlamayı yanlış yaptığı için sözel ve sayısal karnesi ayrı kayıtlara düştüyse ve çift Mükerrer listesinde çıkmıyorsa, soldan öğrenciyi seçip öteki kaydı kendiniz seçebilirsiniz (öteki yarıyı taşıyan ve ada en çok benzeyen kayıtlar en üstte; “Ortak deneme” sütunu birbirini tamamlayan yarıları gösterir). Aynı ad ve tarihli denemenin iki yarısı tek denemede birleşir."
+   ]
+  },
   {
    "surum": "3.63",
    "tarih": "2026-12-03",
@@ -589,8 +597,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.63/Hedef500.exe",
- "sha256": "780b09235ac2d13b67273ba14026ed7565f9f1e6e5ea1cd17444f6c56a3d51a8",
- "boyut": 39125491,
- "imza": "Cg-97Cn3tOkvkInghr-LnQUy3ezDwmcXSu5-0Xscl9E4IrRBmLOL46hvDJJyGZw98AsFn_gD5fphftv8XOkLCQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.64/Hedef500.exe",
+ "sha256": "05534d4d21844ee8780cea7e594af0a75790ced2014b3c728268fb99ffef4d52",
+ "boyut": 39139596,
+ "imza": "p_n8SWWXMqfekpWio_731dVar_B5-7PKNNuBjs900esDHkwMBQcoxIYWAJVlOolgu1_0UtlVIcQcD6wv3PrHDQ=="
 }
