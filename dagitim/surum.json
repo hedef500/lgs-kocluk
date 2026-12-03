@@ -1,8 +1,16 @@
 {
- "surum": "3.60",
+ "surum": "3.61",
  "tarih": "2026-12-03",
- "notlar": "• Daha sade, göz yormayan renkler: her bölümde yalnız asıl işin düğmesi dolu renkli (logodaki nane tonu), diğer düğmeler beyaz ve çerçeveli. Lacivert yalnız başlıklarda ve üst çubukta.\n• Silme düğmeleri (öğrenci, görev, Haftayı Temizle) artık sakin görünür; üzerine gelince kırmızılaşır, asıl uyarı silmeden önceki onay sorusunda.\n• Konu Takibi'ndeki durum düğmeleri, üst çubuktaki DEMO / lisans yazısı ve okunmamış öğrenci notu şeridi daha sakin: notlar açık amber zeminde, solda belirgin çizgiyle (ilk görünüşte yine yanıp söner).\n• Yazılardaki süs simgeleri kaldırıldı; renkler programın tamamında aynı anlama gelir: yeşil tamamlanan, amber dikkat isteyen, kırmızı yalnız uyarı.",
+ "notlar": "• Kişisel verilerin korunması (KVKK): Lisans talebi, Sorun Bildir ve okunamayan belge bildirimi pencerelerinde ayrı bir açık rıza kutusu var. Bu bilgiler Google Formlar aracılığıyla (yurt dışındaki sunuculara) gönderildiği için kutu işaretlenmeden “Gönder” düğmesi açılmaz. Rıza vermek istemezseniz bilgileri dosya olarak kaydedip kendiniz iletebilirsiniz.\n• Kutunun altındaki bağlantılarla Aydınlatma Metni ve Açık Rıza Metni tarayıcıda açılır. Yardım ▾ menüsüne de “Gizlilik ve KVKK” eklendi (hedef500.tr/gizlilik).",
  "gecmis": [
+  {
+   "surum": "3.61",
+   "tarih": "2026-12-03",
+   "maddeler": [
+    "Kişisel verilerin korunması (KVKK): Lisans talebi, Sorun Bildir ve okunamayan belge bildirimi pencerelerinde ayrı bir açık rıza kutusu var. Bu bilgiler Google Formlar aracılığıyla (yurt dışındaki sunuculara) gönderildiği için kutu işaretlenmeden “Gönder” düğmesi açılmaz. Rıza vermek istemezseniz bilgileri dosya olarak kaydedip kendiniz iletebilirsiniz.",
+    "Kutunun altındaki bağlantılarla Aydınlatma Metni ve Açık Rıza Metni tarayıcıda açılır. Yardım ▾ menüsüne de “Gizlilik ve KVKK” eklendi (hedef500.tr/gizlilik)."
+   ]
+  },
   {
    "surum": "3.60",
    "tarih": "2026-12-03",
@@ -567,8 +575,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.60/Hedef500.exe",
- "sha256": "548d5c791126e53d3cdff6c4793fe65817f97650edff11ca334289c4b1f3f187",
- "boyut": 39099605,
- "imza": "HVGYfKowGWVDQ_cdEYX25Hof9yHf8tUM9VXPuIptRqNMdRw-g9AlBhK-hBXRmLoTv7jLfBkDvtXckenuLu7rCQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.61/Hedef500.exe",
+ "sha256": "64aa00682b4c7f1aea3c86672fa08bd7d0971aa04a7a4dbb6e9918657cfc4f03",
+ "boyut": 39109974,
+ "imza": "2-in8x9XFAOuunj9p5IqIG_faHa3YeSbNB7wzzx1iZ3jLCbphz0M3cZFaQcYn_1Sn3ORSq7JqQyK4wCL6iqEDQ=="
 }
