@@ -1,8 +1,15 @@
 {
- "surum": "3.62",
+ "surum": "3.63",
  "tarih": "2026-12-03",
- "notlar": "• Ders Durumu sekmesinde tablonun altındaki boş yere her ders için küçük bir net gelişimi grafiği eklendi: son 10 denemedeki net, kesik çizgiyle ortalama, sağ üstte son net ve bir önceki denemeye göre değişim (▲ artış, ▼ düşüş). Toplam net yükselirken düşen dersi artık tek bakışta görebilirsiniz.",
+ "notlar": "• Birden çok öğrenciyi birlikte silebilirsiniz: Toplu İşlemler ▾ → Öğrencileri Sil…. Sınıf seçin, silinecek öğrencilerin kutusunu işaretleyin (ya da “Listedekilerin Hepsini Seç”) ve “Seçilenleri Sil…” düğmesine basın. Onay sorusunda öğrencilerin adları ve silinecek deneme sayısı yazar; silmeden önce o günün yedeği alınır.",
  "gecmis": [
+  {
+   "surum": "3.63",
+   "tarih": "2026-12-03",
+   "maddeler": [
+    "Birden çok öğrenciyi birlikte silebilirsiniz: Toplu İşlemler ▾ → Öğrencileri Sil…. Sınıf seçin, silinecek öğrencilerin kutusunu işaretleyin (ya da “Listedekilerin Hepsini Seç”) ve “Seçilenleri Sil…” düğmesine basın. Onay sorusunda öğrencilerin adları ve silinecek deneme sayısı yazar; silmeden önce o günün yedeği alınır."
+   ]
+  },
   {
    "surum": "3.62",
    "tarih": "2026-12-03",
@@ -582,8 +589,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.62/Hedef500.exe",
- "sha256": "2c69fb52c16bcfd14ab6d53a705e458dabe00f698cd4c6caf9955ae025c6683d",
- "boyut": 39114454,
- "imza": "2TcgMmdkn2nb5Cq-Z4KRSQaw5kfHxEPP5AMqYmDi4XdDBMgIGWkFbnFAMfcxZoA0FXbwmkIcpWOOHIkZbfs7Ag=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.63/Hedef500.exe",
+ "sha256": "780b09235ac2d13b67273ba14026ed7565f9f1e6e5ea1cd17444f6c56a3d51a8",
+ "boyut": 39125491,
+ "imza": "Cg-97Cn3tOkvkInghr-LnQUy3ezDwmcXSu5-0Xscl9E4IrRBmLOL46hvDJJyGZw98AsFn_gD5fphftv8XOkLCQ=="
 }
