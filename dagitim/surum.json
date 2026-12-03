@@ -1,8 +1,15 @@
 {
- "surum": "3.61",
+ "surum": "3.62",
  "tarih": "2026-12-03",
- "notlar": "• Kişisel verilerin korunması (KVKK): Lisans talebi, Sorun Bildir ve okunamayan belge bildirimi pencerelerinde ayrı bir açık rıza kutusu var. Bu bilgiler Google Formlar aracılığıyla (yurt dışındaki sunuculara) gönderildiği için kutu işaretlenmeden “Gönder” düğmesi açılmaz. Rıza vermek istemezseniz bilgileri dosya olarak kaydedip kendiniz iletebilirsiniz.\n• Kutunun altındaki bağlantılarla Aydınlatma Metni ve Açık Rıza Metni tarayıcıda açılır. Yardım ▾ menüsüne de “Gizlilik ve KVKK” eklendi (hedef500.tr/gizlilik).",
+ "notlar": "• Ders Durumu sekmesinde tablonun altındaki boş yere her ders için küçük bir net gelişimi grafiği eklendi: son 10 denemedeki net, kesik çizgiyle ortalama, sağ üstte son net ve bir önceki denemeye göre değişim (▲ artış, ▼ düşüş). Toplam net yükselirken düşen dersi artık tek bakışta görebilirsiniz.",
  "gecmis": [
+  {
+   "surum": "3.62",
+   "tarih": "2026-12-03",
+   "maddeler": [
+    "Ders Durumu sekmesinde tablonun altındaki boş yere her ders için küçük bir net gelişimi grafiği eklendi: son 10 denemedeki net, kesik çizgiyle ortalama, sağ üstte son net ve bir önceki denemeye göre değişim (▲ artış, ▼ düşüş). Toplam net yükselirken düşen dersi artık tek bakışta görebilirsiniz."
+   ]
+  },
   {
    "surum": "3.61",
    "tarih": "2026-12-03",
@@ -575,8 +582,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.61/Hedef500.exe",
- "sha256": "64aa00682b4c7f1aea3c86672fa08bd7d0971aa04a7a4dbb6e9918657cfc4f03",
- "boyut": 39109974,
- "imza": "2-in8x9XFAOuunj9p5IqIG_faHa3YeSbNB7wzzx1iZ3jLCbphz0M3cZFaQcYn_1Sn3ORSq7JqQyK4wCL6iqEDQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.62/Hedef500.exe",
+ "sha256": "2c69fb52c16bcfd14ab6d53a705e458dabe00f698cd4c6caf9955ae025c6683d",
+ "boyut": 39114454,
+ "imza": "2TcgMmdkn2nb5Cq-Z4KRSQaw5kfHxEPP5AMqYmDi4XdDBMgIGWkFbnFAMfcxZoA0FXbwmkIcpWOOHIkZbfs7Ag=="
 }
