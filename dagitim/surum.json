@@ -1,8 +1,21 @@
 {
- "surum": "3.68",
+ "surum": "3.69",
  "tarih": "2026-12-04",
- "notlar": "• Sınıf Net Listesi: ortalama artık son 2 ile 20 deneme arasında ya da öğrencinin bütün denemeleri üzerinden alınabilir. Rapor açılırken sıralamayı da seçersiniz (ortalama net, son net, ortalama puan, son puan, net değişimi, ad, okul no); soldaki öğrenci listesinin sırası değişmez. Seçimleriniz hatırlanır.\n• Sınıf Net Listesi'nde son deneme sonuçları ile ortalamalar ayrı bölümlerde: “Son deneme” lacivert, “Son N denemenin ortalaması” yeşil başlıklı ve açık yeşil zeminli; ikisinin arasında kalın bir çizgi var.",
+ "notlar": "• WhatsApp ile Veliye Gönder penceresi sadeleşti: Kime, Gönderilecek, Dosya biçimi ve A4 sayfası seçenekleri yan yana ayrı kutularda, başlık üstte ve seçenekler alt alta durur; seçili olan açık mavi zeminli, solunda lacivert çizgili ve kalın yazılıdır. Seçenek adları kısaldı; dosya biçimi ve A4 sayfasında seçtiğinizin ne olduğu kutunun altında kısaca yazar. O an işe yaramayan kutular (ör. aylık özette dosya biçimi) gizlenir.\n• WhatsApp ile Veliye Gönder penceresi büyütülebilir ve tam ekran yapılabilir; öğrenci listesi pencereyle birlikte büyür. Pencere, içeriğin sığdığı boyuttan daha küçüğe küçültülemez.\n• WhatsApp penceresinin altındaki mavi şerit neyin, hangi haftanın, hangi biçimde ve kime gideceğini tek satırda gösterir; düğmenin adı da seçime göre değişir (Programı Hazırla, Raporu Hazırla, Özeti Hazırla).\n• Seçili öğrencinin o haftada programı yoksa bu, Hazırla'ya basmadan önce turuncu bir uyarıyla görünür ve Hazırla kapanır; uyarıdaki düğmeyle öğrencinin programı olan en yakın haftaya geçebilirsiniz.\n• Dosya WhatsApp'a kendiliğinden eklenir: WhatsApp açılınca program Ctrl+V'ye sizin yerinize basar, siz yalnızca adı kontrol edip Gönder'e basarsınız. Program yalnızca öndeki pencere WhatsApp iken yapıştırır; başka bir pencereye geçerseniz ya da WhatsApp açılmazsa yapıştırmaz ve elle eklemenizi söyler. Pencerenin üstündeki kutuyla kapatılabilir.\n• WhatsApp penceresinde sıra belli: düğmeler adımlarla aynı numarayı taşır (1 Hazırla, 3 Gönderildi); o an basılacak düğme dolu yeşildir, Gönderildi bir şey hazırlanmadan basılamaz. Nasıl çalışır? kutusunda o anki adım vurgulanır.\n• Telefon çalışma programı PDF'inde QR yerine yeşil “Görevlerimi işaretle” düğmesi var: telefon kendi ekranındaki QR'ı okuyamaz, düğmeye dokunmak yeterlidir. A4 PDF'lerde QR kalır.",
  "gecmis": [
+  {
+   "surum": "3.69",
+   "tarih": "2026-12-04",
+   "maddeler": [
+    "WhatsApp ile Veliye Gönder penceresi sadeleşti: Kime, Gönderilecek, Dosya biçimi ve A4 sayfası seçenekleri yan yana ayrı kutularda, başlık üstte ve seçenekler alt alta durur; seçili olan açık mavi zeminli, solunda lacivert çizgili ve kalın yazılıdır. Seçenek adları kısaldı; dosya biçimi ve A4 sayfasında seçtiğinizin ne olduğu kutunun altında kısaca yazar. O an işe yaramayan kutular (ör. aylık özette dosya biçimi) gizlenir.",
+    "WhatsApp ile Veliye Gönder penceresi büyütülebilir ve tam ekran yapılabilir; öğrenci listesi pencereyle birlikte büyür. Pencere, içeriğin sığdığı boyuttan daha küçüğe küçültülemez.",
+    "WhatsApp penceresinin altındaki mavi şerit neyin, hangi haftanın, hangi biçimde ve kime gideceğini tek satırda gösterir; düğmenin adı da seçime göre değişir (Programı Hazırla, Raporu Hazırla, Özeti Hazırla).",
+    "Seçili öğrencinin o haftada programı yoksa bu, Hazırla'ya basmadan önce turuncu bir uyarıyla görünür ve Hazırla kapanır; uyarıdaki düğmeyle öğrencinin programı olan en yakın haftaya geçebilirsiniz.",
+    "Dosya WhatsApp'a kendiliğinden eklenir: WhatsApp açılınca program Ctrl+V'ye sizin yerinize basar, siz yalnızca adı kontrol edip Gönder'e basarsınız. Program yalnızca öndeki pencere WhatsApp iken yapıştırır; başka bir pencereye geçerseniz ya da WhatsApp açılmazsa yapıştırmaz ve elle eklemenizi söyler. Pencerenin üstündeki kutuyla kapatılabilir.",
+    "WhatsApp penceresinde sıra belli: düğmeler adımlarla aynı numarayı taşır (1 Hazırla, 3 Gönderildi); o an basılacak düğme dolu yeşildir, Gönderildi bir şey hazırlanmadan basılamaz. Nasıl çalışır? kutusunda o anki adım vurgulanır.",
+    "Telefon çalışma programı PDF'inde QR yerine yeşil “Görevlerimi işaretle” düğmesi var: telefon kendi ekranındaki QR'ı okuyamaz, düğmeye dokunmak yeterlidir. A4 PDF'lerde QR kalır."
+   ]
+  },
   {
    "surum": "3.68",
    "tarih": "2026-12-04",
@@ -633,8 +646,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.68/Hedef500.exe",
- "sha256": "70056d9f32809d6ab7100f20e52b83246f5fd8e547348ff8483fdf953016fd25",
- "boyut": 39134724,
- "imza": "CK-vlkM76w-Y6woi4AmlwNqhFuq69JQX0zHmR8YJXsbRLkrnfOGKJed0e4Q6gnaemnkwzeST_D9rY81rx5z1Dw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.69/Hedef500.exe",
+ "sha256": "ba3a03b39676ea34d777b26e62f6bf6f725964ce52645070b3e2b46b7c333b27",
+ "boyut": 39167639,
+ "imza": "UBnIOGCPkCYdrn2mwckajg4-JOsQPgRK918QMFvPwYLyVFKntb9j_swkvXM_dgtH4FjInriw60k7AHD7jE9bDQ=="
 }
