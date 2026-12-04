@@ -1,8 +1,20 @@
 {
- "surum": "3.66",
- "tarih": "2026-12-03",
- "notlar": "• Düzeltme: Soru soru konu analizi veren karnelerde iptal edilen bir soru (“9 İPTAL”) tabloyu yarıda kesiyordu; o dersin sonraki sorularının kazanımları okunmuyordu. İptal satırı artık tanınır, hiçbir kazanıma yazılmaz ve sonraki sorular okunur.\nYenilikler: karnelerde iptal edilen soru satırı artık kazanım tablosunu kesmiyor",
+ "surum": "3.67",
+ "tarih": "2026-12-04",
+ "notlar": "• Yeni logo: optik formdaki dört cevap yuvarlağından biri kodlanmış. Üst çubukta, görev çubuğunda ve PDF raporlarda görünür.\n• Ana Sayfa yenilendi: “Bu hafta” bölümünde her satırın solunda konusu, ortasında sayısı kalın yazılmış tek cümle (ör. “14 / 24 öğrencinin bu haftaki programı hazır”) ve altında açıklama var; dikkat isteyen satırların solunda turuncu çizgi bulunur. Başlarken adımları yuvarlaklarla gösterilir (dolu: tamamlandı). İlk kurulum bitince Başlarken alta iner, Bu hafta en üstte durur.\n• Öğrenci listesi: arama kutusu ile sınıf seçimi aynı satırda; listede daha çok öğrenci görünür. Seçili öğrenci kutusu (Düzenle, Sınıf Değiştir, Sil, Çalışma Düzeni) yalnız bir öğrenci seçiliyken açılır. Plan sütununda programı hazır olan öğrenci ⬤, olmayan ◯ ile gösterilir; Rapor sütunu ✓ / — olarak kalır.\n• Genel Bakış: yedi kutu yerine okunaklı satırlar (Net, Puan, Programa uyum, Çözülen soru, LGS); küçük ekranda yazılar artık kesilmez.\n• Kontrol Tablosu: öğrencinin “yaptım” dediği görevler “Ö” yerine ● ile gösterilir.\n• Sınıf Net Listesi: son deneme neti ve puanının yanında, seçtiğiniz son 2–6 denemenin ortalama neti ve puanı da yazar (seçim hatırlanır). O kadar denemeye girmemiş öğrencide girdiği denemelerin ortalaması alınır ve * ile işaretlenir. Yer açmak için ayrı “Önceki net” sütunu kaldırıldı; net değişimi yerinde duruyor.",
  "gecmis": [
+  {
+   "surum": "3.67",
+   "tarih": "2026-12-04",
+   "maddeler": [
+    "Yeni logo: optik formdaki dört cevap yuvarlağından biri kodlanmış. Üst çubukta, görev çubuğunda ve PDF raporlarda görünür.",
+    "Ana Sayfa yenilendi: “Bu hafta” bölümünde her satırın solunda konusu, ortasında sayısı kalın yazılmış tek cümle (ör. “14 / 24 öğrencinin bu haftaki programı hazır”) ve altında açıklama var; dikkat isteyen satırların solunda turuncu çizgi bulunur. Başlarken adımları yuvarlaklarla gösterilir (dolu: tamamlandı). İlk kurulum bitince Başlarken alta iner, Bu hafta en üstte durur.",
+    "Öğrenci listesi: arama kutusu ile sınıf seçimi aynı satırda; listede daha çok öğrenci görünür. Seçili öğrenci kutusu (Düzenle, Sınıf Değiştir, Sil, Çalışma Düzeni) yalnız bir öğrenci seçiliyken açılır. Plan sütununda programı hazır olan öğrenci ⬤, olmayan ◯ ile gösterilir; Rapor sütunu ✓ / — olarak kalır.",
+    "Genel Bakış: yedi kutu yerine okunaklı satırlar (Net, Puan, Programa uyum, Çözülen soru, LGS); küçük ekranda yazılar artık kesilmez.",
+    "Kontrol Tablosu: öğrencinin “yaptım” dediği görevler “Ö” yerine ● ile gösterilir.",
+    "Sınıf Net Listesi: son deneme neti ve puanının yanında, seçtiğiniz son 2–6 denemenin ortalama neti ve puanı da yazar (seçim hatırlanır). O kadar denemeye girmemiş öğrencide girdiği denemelerin ortalaması alınır ve * ile işaretlenir. Yer açmak için ayrı “Önceki net” sütunu kaldırıldı; net değişimi yerinde duruyor."
+   ]
+  },
   {
    "surum": "3.66",
    "tarih": "2026-12-04",
@@ -613,8 +625,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.66/Hedef500.exe",
- "sha256": "bd30186605408263f2222d2092e28908af7f82fb020441f677c8f0553ac7a587",
- "boyut": 39138348,
- "imza": "bpytTorU6Rfg3TPyfgUS4v-B4Hf0oSmfVNCcQ7gIfDWxB3nL4_wQlYCw0lfoy0JFqDovonyvX-QJpOGjkOr0Bw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.67/Hedef500.exe",
+ "sha256": "edd76bfc1cdbc00dca0e8f6ab1f46f5525d7956c87213efbb43c5e7e543d73fc",
+ "boyut": 39131115,
+ "imza": "DotJT3KXffNIsdZxX6uZrbPdWis4AnHC8XgyW0sLGlyqnXHtu2cKIvULJKq8uFeOLsHhQqAEjxZzklZ1ChxXAA=="
 }
