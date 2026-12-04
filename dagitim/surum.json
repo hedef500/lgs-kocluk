@@ -1,8 +1,16 @@
 {
- "surum": "3.67",
+ "surum": "3.68",
  "tarih": "2026-12-04",
- "notlar": "• Yeni logo: optik formdaki dört cevap yuvarlağından biri kodlanmış. Üst çubukta, görev çubuğunda ve PDF raporlarda görünür.\n• Ana Sayfa yenilendi: “Bu hafta” bölümünde her satırın solunda konusu, ortasında sayısı kalın yazılmış tek cümle (ör. “14 / 24 öğrencinin bu haftaki programı hazır”) ve altında açıklama var; dikkat isteyen satırların solunda turuncu çizgi bulunur. Başlarken adımları yuvarlaklarla gösterilir (dolu: tamamlandı). İlk kurulum bitince Başlarken alta iner, Bu hafta en üstte durur.\n• Öğrenci listesi: arama kutusu ile sınıf seçimi aynı satırda; listede daha çok öğrenci görünür. Seçili öğrenci kutusu (Düzenle, Sınıf Değiştir, Sil, Çalışma Düzeni) yalnız bir öğrenci seçiliyken açılır. Plan sütununda programı hazır olan öğrenci ⬤, olmayan ◯ ile gösterilir; Rapor sütunu ✓ / — olarak kalır.\n• Genel Bakış: yedi kutu yerine okunaklı satırlar (Net, Puan, Programa uyum, Çözülen soru, LGS); küçük ekranda yazılar artık kesilmez.\n• Kontrol Tablosu: öğrencinin “yaptım” dediği görevler “Ö” yerine ● ile gösterilir.\n• Sınıf Net Listesi: son deneme neti ve puanının yanında, seçtiğiniz son 2–6 denemenin ortalama neti ve puanı da yazar (seçim hatırlanır). O kadar denemeye girmemiş öğrencide girdiği denemelerin ortalaması alınır ve * ile işaretlenir. Yer açmak için ayrı “Önceki net” sütunu kaldırıldı; net değişimi yerinde duruyor.",
+ "notlar": "• Sınıf Net Listesi: ortalama artık son 2 ile 20 deneme arasında ya da öğrencinin bütün denemeleri üzerinden alınabilir. Rapor açılırken sıralamayı da seçersiniz (ortalama net, son net, ortalama puan, son puan, net değişimi, ad, okul no); soldaki öğrenci listesinin sırası değişmez. Seçimleriniz hatırlanır.\n• Sınıf Net Listesi'nde son deneme sonuçları ile ortalamalar ayrı bölümlerde: “Son deneme” lacivert, “Son N denemenin ortalaması” yeşil başlıklı ve açık yeşil zeminli; ikisinin arasında kalın bir çizgi var.",
  "gecmis": [
+  {
+   "surum": "3.68",
+   "tarih": "2026-12-04",
+   "maddeler": [
+    "Sınıf Net Listesi: ortalama artık son 2 ile 20 deneme arasında ya da öğrencinin bütün denemeleri üzerinden alınabilir. Rapor açılırken sıralamayı da seçersiniz (ortalama net, son net, ortalama puan, son puan, net değişimi, ad, okul no); soldaki öğrenci listesinin sırası değişmez. Seçimleriniz hatırlanır.",
+    "Sınıf Net Listesi'nde son deneme sonuçları ile ortalamalar ayrı bölümlerde: “Son deneme” lacivert, “Son N denemenin ortalaması” yeşil başlıklı ve açık yeşil zeminli; ikisinin arasında kalın bir çizgi var."
+   ]
+  },
   {
    "surum": "3.67",
    "tarih": "2026-12-04",
@@ -625,8 +633,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.67/Hedef500.exe",
- "sha256": "edd76bfc1cdbc00dca0e8f6ab1f46f5525d7956c87213efbb43c5e7e543d73fc",
- "boyut": 39131115,
- "imza": "DotJT3KXffNIsdZxX6uZrbPdWis4AnHC8XgyW0sLGlyqnXHtu2cKIvULJKq8uFeOLsHhQqAEjxZzklZ1ChxXAA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.68/Hedef500.exe",
+ "sha256": "70056d9f32809d6ab7100f20e52b83246f5fd8e547348ff8483fdf953016fd25",
+ "boyut": 39134724,
+ "imza": "CK-vlkM76w-Y6woi4AmlwNqhFuq69JQX0zHmR8YJXsbRLkrnfOGKJed0e4Q6gnaemnkwzeST_D9rY81rx5z1Dw=="
 }
