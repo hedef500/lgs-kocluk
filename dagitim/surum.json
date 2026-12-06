@@ -1,8 +1,15 @@
 {
- "surum": "3.73",
+ "surum": "3.74",
  "tarih": "2026-12-06",
- "notlar": "• Gelişim raporunda “Ders Ders Deneme Değerlendirmesi” başlığı ilk dersle (Türkçe) aynı sayfada başlar; deneme sayısı artınca başlığın bir sayfanın altında tek başına kalması giderildi.\n• Gelişim raporunda Kazanım Analizi her zaman yeni bir sayfadan başlar.",
+ "notlar": "• Fareyle üzerine gelince çıkan açıklamalar (ders grafikleri, ders gelişim penceresi, öğrenci listesi, program panosu) artık ekranın dışına taşmaz: sağa sığmazsa farenin soluna, alta sığmazsa üstüne açılır.",
  "gecmis": [
+  {
+   "surum": "3.74",
+   "tarih": "2026-12-06",
+   "maddeler": [
+    "Fareyle üzerine gelince çıkan açıklamalar (ders grafikleri, ders gelişim penceresi, öğrenci listesi, program panosu) artık ekranın dışına taşmaz: sağa sığmazsa farenin soluna, alta sığmazsa üstüne açılır."
+   ]
+  },
   {
    "surum": "3.73",
    "tarih": "2026-12-06",
@@ -681,8 +688,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.73/Hedef500.exe",
- "sha256": "43bc05aac0655c793c102a060b31f239ffa2b84485dc4c21107c5e842b356717",
- "boyut": 39326037,
- "imza": "v-ML60R6NIXaPkgdL-V03yvkqYoZYeNkCyquUiP4DuMsFaB8YEpKEhdiGZsSfaQ1ZO9OURagppZIkKy-AdI9Dg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.74/Hedef500.exe",
+ "sha256": "da9f659b2d98872d03343700b098f01a076c06f623374a11919ca599ab87c1e0",
+ "boyut": 39327356,
+ "imza": "0X6P7aueqtrFqHoNHBe0oZd-72_uUJWruXosYSo0hWgWpvuCMWw2lLlXzuOwNFJ4ygvLYqWryMvgCKR3PlNQCw=="
 }
