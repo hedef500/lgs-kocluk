@@ -1,8 +1,18 @@
 {
- "surum": "3.74",
+ "surum": "3.75",
  "tarih": "2026-12-06",
- "notlar": "• Fareyle üzerine gelince çıkan açıklamalar (ders grafikleri, ders gelişim penceresi, öğrenci listesi, program panosu) artık ekranın dışına taşmaz: sağa sığmazsa farenin soluna, alta sığmazsa üstüne açılır.",
+ "notlar": "• Öğrenci kendi sayfasında çözdüğü soru sayısını 0 yazarsa görevi işaretleyemez; 0 soru ile gelen işaretler de “yaptım” sayılmaz.\n• Öğrencinin geç gönderdiği işaretler ayrı renkte: Kontrol Tablosu'nda kart açık kırmızı ve gönderme zamanı yazar, Çalışma Programı'nda satır kırmızı ve “• geç”. Görev gününden sonraki günün sonuna kadar yapılan işaret zamanında sayılır (gece geç saate kadar çalışan öğrenci geç görünmez).\n• Sonradan eklenen öğrenci için eski deneme PDF'ini yeniden aktarırken program belgenin hangi kayıtlı deneme olduğunu tanır: ad, tarih ve yayın o denemeden dolar; listede kimde kayıtlı olduğu yazar ve “Eksik Öğrencileri Seç” yalnız eksikleri seçer. Böylece öğrenci aynı denemeye girer, ayrı bir deneme açılmaz.\n• Aynı belgenin farklı adla ikinci kez aktarılması uyarısı artık 1–2 öğrencili koçlarda da çalışır.",
  "gecmis": [
+  {
+   "surum": "3.75",
+   "tarih": "2026-12-06",
+   "maddeler": [
+    "Öğrenci kendi sayfasında çözdüğü soru sayısını 0 yazarsa görevi işaretleyemez; 0 soru ile gelen işaretler de “yaptım” sayılmaz.",
+    "Öğrencinin geç gönderdiği işaretler ayrı renkte: Kontrol Tablosu'nda kart açık kırmızı ve gönderme zamanı yazar, Çalışma Programı'nda satır kırmızı ve “• geç”. Görev gününden sonraki günün sonuna kadar yapılan işaret zamanında sayılır (gece geç saate kadar çalışan öğrenci geç görünmez).",
+    "Sonradan eklenen öğrenci için eski deneme PDF'ini yeniden aktarırken program belgenin hangi kayıtlı deneme olduğunu tanır: ad, tarih ve yayın o denemeden dolar; listede kimde kayıtlı olduğu yazar ve “Eksik Öğrencileri Seç” yalnız eksikleri seçer. Böylece öğrenci aynı denemeye girer, ayrı bir deneme açılmaz.",
+    "Aynı belgenin farklı adla ikinci kez aktarılması uyarısı artık 1–2 öğrencili koçlarda da çalışır."
+   ]
+  },
   {
    "surum": "3.74",
    "tarih": "2026-12-06",
@@ -688,8 +698,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.74/Hedef500.exe",
- "sha256": "da9f659b2d98872d03343700b098f01a076c06f623374a11919ca599ab87c1e0",
- "boyut": 39327356,
- "imza": "0X6P7aueqtrFqHoNHBe0oZd-72_uUJWruXosYSo0hWgWpvuCMWw2lLlXzuOwNFJ4ygvLYqWryMvgCKR3PlNQCw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.75/Hedef500.exe",
+ "sha256": "8c1bedad98060d1ef91c2e40a29cbb8dc1f179c44e459fc38aee797ae9ed8e08",
+ "boyut": 39347860,
+ "imza": "il-8OlARpZsEpcw4C7FQrgP3pm-OtKlNo0QGlNdgqDBLKk3ee7GW23keB_-bCbf28R00dej7OSPYgGQSCc9JAw=="
 }
