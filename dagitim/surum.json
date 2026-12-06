@@ -1,8 +1,16 @@
 {
- "surum": "3.72",
+ "surum": "3.73",
  "tarih": "2026-12-06",
- "notlar": "• PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - Selen Atabey.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - Selen Atabey.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.\n• Gelişim raporundaki ders grafiklerinde en yüksek noktanın net yazısı grafiğin üstündeki açıklama satırına binmiyor.\nTarihle başlayan PDF adları, ders grafiğinde yazı çakışması giderildi",
+ "notlar": "• Gelişim raporunda “Ders Ders Deneme Değerlendirmesi” başlığı ilk dersle (Türkçe) aynı sayfada başlar; deneme sayısı artınca başlığın bir sayfanın altında tek başına kalması giderildi.\n• Gelişim raporunda Kazanım Analizi her zaman yeni bir sayfadan başlar.",
  "gecmis": [
+  {
+   "surum": "3.73",
+   "tarih": "2026-12-06",
+   "maddeler": [
+    "Gelişim raporunda “Ders Ders Deneme Değerlendirmesi” başlığı ilk dersle (Türkçe) aynı sayfada başlar; deneme sayısı artınca başlığın bir sayfanın altında tek başına kalması giderildi.",
+    "Gelişim raporunda Kazanım Analizi her zaman yeni bir sayfadan başlar."
+   ]
+  },
   {
    "surum": "3.72",
    "tarih": "2026-12-06",
@@ -673,8 +681,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.72/Hedef500.exe",
- "sha256": "d9629c23e0419e3c8acfa6d852b1008e9b0625de767a22feec7b3df505837c70",
- "boyut": 39325399,
- "imza": "jn0zqKswHH3FqYJJ9cFfuZ--nF4k9L2Xd5PGaoFcdhTLTBbxEieEIsF5qJaWQjj4jcj2F1f-S81n0t63u92NCQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.73/Hedef500.exe",
+ "sha256": "43bc05aac0655c793c102a060b31f239ffa2b84485dc4c21107c5e842b356717",
+ "boyut": 39326037,
+ "imza": "v-ML60R6NIXaPkgdL-V03yvkqYoZYeNkCyquUiP4DuMsFaB8YEpKEhdiGZsSfaQ1ZO9OURagppZIkKy-AdI9Dg=="
 }
