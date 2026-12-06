@@ -1,8 +1,16 @@
 {
- "surum": "3.71",
+ "surum": "3.72",
  "tarih": "2026-12-06",
- "notlar": "• Ders Durumu sekmesindeki ders grafiklerinde bir noktanın üzerine gelince o denemenin adı, tarihi ve o dersteki neti görünür.\n• Bir dersin grafiğine tıklayınca o dersin gelişim değerlendirmesi açılır: son net, ortalama, en yüksek net ve önceki denemeye göre değişim; büyük net grafiği (noktanın üzerine gelince deneme adı), denemelerin doğru / yanlış / boş / net tablosu ve gelişim raporundaki gibi o derse özel değerlendirme. PDF Olarak Kaydet ile aynı sayfa tek sayfalık PDF olur.\n• Gelişim raporunun Ders Ders Deneme Değerlendirmesi bölümünde her dersin net grafiği de var. Her ders bir sayfaya sığar; deneme sayısı arttıkça ikinci sayfaya taşmaz (grafik son 12, tablo son 8 denemeyi gösterir; telefonda 7 ve 6).\n• Eski PDF'ler kendiliğinden silinir: bir öğrencinin (ya da sınıfın) rapor klasöründe en çok 20 PDF kalır ve her rapor türünden en yeni 3 tarih tutulur. Temizlik PDF üretilince hemen yapılır; Google Drive klasörüne kopyalanan PDF'ler de aynı kurala göre silinir (Drive çöp kutusunda 30 gün durur). Programın üretmediği dosyalara dokunulmaz.\nDers grafiklerinde deneme adı, ders gelişim değerlendirmesi, raporda ders grafikleri, eski PDF temizliği, Son PDF'ler",
+ "notlar": "• PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - Selen Atabey.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - Selen Atabey.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.\n• Gelişim raporundaki ders grafiklerinde en yüksek noktanın net yazısı grafiğin üstündeki açıklama satırına binmiyor.\nTarihle başlayan PDF adları, ders grafiğinde yazı çakışması giderildi",
  "gecmis": [
+  {
+   "surum": "3.72",
+   "tarih": "2026-12-06",
+   "maddeler": [
+    "PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - Selen Atabey.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - Selen Atabey.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.",
+    "Gelişim raporundaki ders grafiklerinde en yüksek noktanın net yazısı grafiğin üstündeki açıklama satırına binmiyor."
+   ]
+  },
   {
    "surum": "3.71",
    "tarih": "2026-12-06",
@@ -665,8 +673,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.71/Hedef500.exe",
- "sha256": "8a2062aea3d4a35d2dc153404738d77bc739648ecbe71c9a098bbcaf42015b71",
- "boyut": 39324393,
- "imza": "dVgvcvjRua-VB-Vbnm_IoHuRrDSrCgtp_vfKCwd6BYt3ENbCn2fhuMy7IfjUW0kzziU_CN30DqNVy4a20UuwCQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.72/Hedef500.exe",
+ "sha256": "d9629c23e0419e3c8acfa6d852b1008e9b0625de767a22feec7b3df505837c70",
+ "boyut": 39325399,
+ "imza": "jn0zqKswHH3FqYJJ9cFfuZ--nF4k9L2Xd5PGaoFcdhTLTBbxEieEIsF5qJaWQjj4jcj2F1f-S81n0t63u92NCQ=="
 }
