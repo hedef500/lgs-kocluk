@@ -1,8 +1,20 @@
 {
- "surum": "3.75",
- "tarih": "2026-12-06",
- "notlar": "• Öğrenci kendi sayfasında çözdüğü soru sayısını 0 yazarsa görevi işaretleyemez; 0 soru ile gelen işaretler de “yaptım” sayılmaz.\n• Öğrencinin geç gönderdiği işaretler ayrı renkte: Kontrol Tablosu'nda kart açık kırmızı ve gönderme zamanı yazar, Çalışma Programı'nda satır kırmızı ve “• geç”. Görev gününden sonraki günün sonuna kadar yapılan işaret zamanında sayılır (gece geç saate kadar çalışan öğrenci geç görünmez).\n• Sonradan eklenen öğrenci için eski deneme PDF'ini yeniden aktarırken program belgenin hangi kayıtlı deneme olduğunu tanır: ad, tarih ve yayın o denemeden dolar; listede kimde kayıtlı olduğu yazar ve “Eksik Öğrencileri Seç” yalnız eksikleri seçer. Böylece öğrenci aynı denemeye girer, ayrı bir deneme açılmaz.\n• Aynı belgenin farklı adla ikinci kez aktarılması uyarısı artık 1–2 öğrencili koçlarda da çalışır.",
+ "surum": "3.76",
+ "tarih": "2026-12-07",
+ "notlar": "• Genel Bakış'taki toplam net grafiğinde bir noktanın üzerine gelince düzenli bir bilgi kutusu açılır: deneme adı, yayını ve tarihi; büyük yazıyla toplam net ve puan; ders ders netler ve bir önceki denemeye göre değişim (artış yeşil ▲, düşüş turuncu ▼).\n• Ders Durumu grafiklerinde ve dersin değerlendirme penceresinde de noktanın bilgisi aynı düzenle gösterilir: dersteki net ve değişimi, doğru, yanlış, boş ve başarı.\n• Denemeleri Yönet'te denemenin yayın / kurum yazısı da değiştirilebilir (Adı / Tarihi / Yayını Değiştir…); değişiklik o denemeye giren bütün öğrencilerde birden yapılır.\n• Sınıf Net Listesi'nde her satırda öğrencinin son denemesinin tarihi yazar (öğrenciler farklı denemelere girebilir). İsterseniz pencerede “Seçtiğim deneme” ile bir denemeyi seçip sınıfı aynı sınav üzerinden karşılaştırabilirsiniz: girmeyenler sonda gri “girmedi” yazar ve ortalamaya katılmaz.\n• Sınıf Raporu'nda son netin yanında o denemenin tarihi yazar.\n• PDF aktarmada şube ortalamaları, şube / kurum karnesi, ilçe sıralı liste ve birleştirilmiş karne gibi öğrenci sonucu içermeyen belgeler artık nedeni yazılarak reddedilir (okul adları öğrenci sanılmaz).",
  "gecmis": [
+  {
+   "surum": "3.76",
+   "tarih": "2026-12-07",
+   "maddeler": [
+    "Genel Bakış'taki toplam net grafiğinde bir noktanın üzerine gelince düzenli bir bilgi kutusu açılır: deneme adı, yayını ve tarihi; büyük yazıyla toplam net ve puan; ders ders netler ve bir önceki denemeye göre değişim (artış yeşil ▲, düşüş turuncu ▼).",
+    "Ders Durumu grafiklerinde ve dersin değerlendirme penceresinde de noktanın bilgisi aynı düzenle gösterilir: dersteki net ve değişimi, doğru, yanlış, boş ve başarı.",
+    "Denemeleri Yönet'te denemenin yayın / kurum yazısı da değiştirilebilir (Adı / Tarihi / Yayını Değiştir…); değişiklik o denemeye giren bütün öğrencilerde birden yapılır.",
+    "Sınıf Net Listesi'nde her satırda öğrencinin son denemesinin tarihi yazar (öğrenciler farklı denemelere girebilir). İsterseniz pencerede “Seçtiğim deneme” ile bir denemeyi seçip sınıfı aynı sınav üzerinden karşılaştırabilirsiniz: girmeyenler sonda gri “girmedi” yazar ve ortalamaya katılmaz.",
+    "Sınıf Raporu'nda son netin yanında o denemenin tarihi yazar.",
+    "PDF aktarmada şube ortalamaları, şube / kurum karnesi, ilçe sıralı liste ve birleştirilmiş karne gibi öğrenci sonucu içermeyen belgeler artık nedeni yazılarak reddedilir (okul adları öğrenci sanılmaz)."
+   ]
+  },
   {
    "surum": "3.75",
    "tarih": "2026-12-06",
@@ -698,8 +710,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.75/Hedef500.exe",
- "sha256": "8c1bedad98060d1ef91c2e40a29cbb8dc1f179c44e459fc38aee797ae9ed8e08",
- "boyut": 39347860,
- "imza": "il-8OlARpZsEpcw4C7FQrgP3pm-OtKlNo0QGlNdgqDBLKk3ee7GW23keB_-bCbf28R00dej7OSPYgGQSCc9JAw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.76/Hedef500.exe",
+ "sha256": "23e5b5cea0645fa45938ae46bca415800764335c587e93f086289550eced227d",
+ "boyut": 39363410,
+ "imza": "jzJLB3gvdwCR8Siu5Zs062ccIbz-WxcWwPdsyQoYWSZBob5NqfDX4xUtCKubwWWSQiEsAKgYHAtRfEIRwfdFAw=="
 }
