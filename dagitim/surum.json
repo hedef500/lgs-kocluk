@@ -1,8 +1,18 @@
 {
- "surum": "3.76",
- "tarih": "2026-12-07",
- "notlar": "• Genel Bakış'taki toplam net grafiğinde bir noktanın üzerine gelince düzenli bir bilgi kutusu açılır: deneme adı, yayını ve tarihi; büyük yazıyla toplam net ve puan; ders ders netler ve bir önceki denemeye göre değişim (artış yeşil ▲, düşüş turuncu ▼).\n• Ders Durumu grafiklerinde ve dersin değerlendirme penceresinde de noktanın bilgisi aynı düzenle gösterilir: dersteki net ve değişimi, doğru, yanlış, boş ve başarı.\n• Denemeleri Yönet'te denemenin yayın / kurum yazısı da değiştirilebilir (Adı / Tarihi / Yayını Değiştir…); değişiklik o denemeye giren bütün öğrencilerde birden yapılır.\n• Sınıf Net Listesi'nde her satırda öğrencinin son denemesinin tarihi yazar (öğrenciler farklı denemelere girebilir). İsterseniz pencerede “Seçtiğim deneme” ile bir denemeyi seçip sınıfı aynı sınav üzerinden karşılaştırabilirsiniz: girmeyenler sonda gri “girmedi” yazar ve ortalamaya katılmaz.\n• Sınıf Raporu'nda son netin yanında o denemenin tarihi yazar.\n• PDF aktarmada şube ortalamaları, şube / kurum karnesi, ilçe sıralı liste ve birleştirilmiş karne gibi öğrenci sonucu içermeyen belgeler artık nedeni yazılarak reddedilir (okul adları öğrenci sanılmaz).",
+ "surum": "3.77",
+ "tarih": "2026-12-09",
+ "notlar": "• Grafik noktalarının bilgi kutusu beyaz grafik zemininden kolayca ayırt edilir: üstte lacivert başlık bandı (deneme adı, yayın, tarih), altında açık renkli zemin ve belirgin çerçeve.\n• Öğrenciye gönderilmiş hafta (WhatsApp ile gönderilen ya da QR'lı PDF'i oluşturulan) yanlışlıkla değiştirilmesin diye ayrı görünür: Çalışma Programı tablosu ve Sürükle-Bırak panosunun günler bölümü açık şeftali rengine döner, üstte ne zaman gönderildiğini yazan turuncu şerit ve “Hazırlanacak haftaya geç ▶” düğmesi çıkar.\n• Gönderilmiş haftada ilk değişiklikte program bir kez sorar: hazırlanacak haftaya geçin, bu haftayı değiştirin ya da vazgeçin.\n• Hafta tarihinin yanında haftanın yeri yazar: Bu hafta, Gelecek hafta, Geçen hafta…",
  "gecmis": [
+  {
+   "surum": "3.77",
+   "tarih": "2026-12-08",
+   "maddeler": [
+    "Grafik noktalarının bilgi kutusu beyaz grafik zemininden kolayca ayırt edilir: üstte lacivert başlık bandı (deneme adı, yayın, tarih), altında açık renkli zemin ve belirgin çerçeve.",
+    "Öğrenciye gönderilmiş hafta (WhatsApp ile gönderilen ya da QR'lı PDF'i oluşturulan) yanlışlıkla değiştirilmesin diye ayrı görünür: Çalışma Programı tablosu ve Sürükle-Bırak panosunun günler bölümü açık şeftali rengine döner, üstte ne zaman gönderildiğini yazan turuncu şerit ve “Hazırlanacak haftaya geç ▶” düğmesi çıkar.",
+    "Gönderilmiş haftada ilk değişiklikte program bir kez sorar: hazırlanacak haftaya geçin, bu haftayı değiştirin ya da vazgeçin.",
+    "Hafta tarihinin yanında haftanın yeri yazar: Bu hafta, Gelecek hafta, Geçen hafta…"
+   ]
+  },
   {
    "surum": "3.76",
    "tarih": "2026-12-07",
@@ -710,8 +720,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.76/Hedef500.exe",
- "sha256": "23e5b5cea0645fa45938ae46bca415800764335c587e93f086289550eced227d",
- "boyut": 39363410,
- "imza": "jzJLB3gvdwCR8Siu5Zs062ccIbz-WxcWwPdsyQoYWSZBob5NqfDX4xUtCKubwWWSQiEsAKgYHAtRfEIRwfdFAw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.77/Hedef500.exe",
+ "sha256": "73f72ab623cb8fb8440887fa90d788dc3f764f4aea8f0ebe2b52252e93e96bd5",
+ "boyut": 39374126,
+ "imza": "JtiT7Lqie96-5SCX5TAuldg917zRZTfjhCeBXLEfituYW0cSffCgr8xFXUg6CnNzHn7HLvHyOrZwPgUvY0cIAw=="
 }
