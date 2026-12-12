@@ -1,8 +1,17 @@
 {
- "surum": "3.79",
+ "surum": "3.80",
  "tarih": "2026-12-12",
- "notlar": "• QR bağlantısını yenileme: öğrencinin QR kodu ya da bağlantısı başkasının eline geçtiyse Çalışma Programı → Diğer ▾ → “QR Bağlantısı…” penceresinden eskisini kapatabilirsiniz. Eski QR'ı açan kişi programı göremez, görev ya da not gönderemez. Öğrenciye programı yeniden göndermeniz gerekir.\n• Cihaz sayısı uyarısı: bir öğrencinin görevleri son 7 günde 3 ya da daha çok ayrı telefon ve bilgisayardan gönderildiyse öğrenciyi seçince sarı şeritte yazar. Olağansa “Sorun Yok, Uyarma” ile kapatabilirsiniz.\n• Küçük ekranlarda öğrencinin adının altındaki bilgiler ve turuncu şeritlerin yazısı artık düğmelerin altında kalmıyor.\n• Öğrenci sayfası: daha önce açılmış program internet yokken de açılır.",
+ "notlar": "• Tek QR ile son haftalar: öğrenci hangi haftanın QR kodunu açarsa açsın, son 8 haftada QR'lı gönderdiğiniz bütün programlar sayfasının altında “Haftalarım” listesinde çıkar. Telefon değişince ya da tarayıcı verileri silinince de tek QR yeter. Henüz başlamamış hafta, günü gelene kadar listede görünmez.\n• QR bağlantısını yeniledikten sonra yalnızca bu haftanın programını göndermeniz yeterlidir; eski haftaların PDF'ini yeniden oluşturmanız gerekmez.\n• Öğrenci sayfası: aynı telefonda birden çok öğrencinin programı açılıyorsa sayfa “Bu program kimin?” diye sorar ve yazılan adı üstte gösterir. Bu ad yalnızca o telefonda kalır.",
  "gecmis": [
+  {
+   "surum": "3.80",
+   "tarih": "2026-12-12",
+   "maddeler": [
+    "Tek QR ile son haftalar: öğrenci hangi haftanın QR kodunu açarsa açsın, son 8 haftada QR'lı gönderdiğiniz bütün programlar sayfasının altında “Haftalarım” listesinde çıkar. Telefon değişince ya da tarayıcı verileri silinince de tek QR yeter. Henüz başlamamış hafta, günü gelene kadar listede görünmez.",
+    "QR bağlantısını yeniledikten sonra yalnızca bu haftanın programını göndermeniz yeterlidir; eski haftaların PDF'ini yeniden oluşturmanız gerekmez.",
+    "Öğrenci sayfası: aynı telefonda birden çok öğrencinin programı açılıyorsa sayfa “Bu program kimin?” diye sorar ve yazılan adı üstte gösterir. Bu ad yalnızca o telefonda kalır."
+   ]
+  },
   {
    "surum": "3.79",
    "tarih": "2026-12-12",
@@ -741,8 +750,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.79/Hedef500.exe",
- "sha256": "c9dc6344a5a2c0c1d728e26078b5bf2d829ef840130e20875ccd3b48347b157c",
- "boyut": 39394536,
- "imza": "jFWWrX2oF9OpqFMHhtAYZmoX9N8yv31rYeWukbp7FqFt3nBQ0i6rclKmHVRJtWnFzItrgY0RlPzFd7P28N5QDQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.80/Hedef500.exe",
+ "sha256": "cae8754ffe615b523543ec87a3a802a6e8cda75807d557dc4dda5f64cb4d1bfd",
+ "boyut": 39402328,
+ "imza": "5PeOTAPuGEgPX15GhpDfYEbjeU39jtOc9RCVqIqMNP8E1AbLaNC0C8g2kXfz6pqhievlV7MLg3jKtYHKhgibBg=="
 }
