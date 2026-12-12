@@ -1,8 +1,18 @@
 {
- "surum": "3.78",
+ "surum": "3.79",
  "tarih": "2026-12-12",
- "notlar": "• Öğrencinin gönderdiği görevleri artık reddedebilirsiniz: Kontrol Tablosu'nda bekleyen her kartta “Onayla” ve “Reddet” düğmeleri var. Reddedilen görev kırmızı görünür, tamamlanmış sayılmaz; kararınızı geri alabilir ya da doğrudan onaylayabilirsiniz. Öğrenci düzeltip yeniden gönderirse görev size tekrar gelir.\n• Öğrencinin yazdığı soru sayısı, siz onaylamadan hiçbir toplama ve rapora girmez. Bu kural geçmiş haftalar için de geçerlidir: onaylamadığınız eski görevlerin soruları toplamdan düşer, onaylayınca geri gelir.\n• Öğrenci hiç soru çözmediyse 0 yazıp gönderebilir. Görev gri görünür; “Yapılmadı” düğmesiyle kapatınca beklemeden çıkar ama tamamlanmış sayılmaz.\n• Geç gönderilen görevler turuncu oldu (kırmızı artık reddedilen görevler için). “Tümünü Onayla” 0 soru gönderilenleri atlar.\n• Geri Al, sonradan verdiğiniz onay ve ret kararlarını silmez.",
+ "notlar": "• QR bağlantısını yenileme: öğrencinin QR kodu ya da bağlantısı başkasının eline geçtiyse Çalışma Programı → Diğer ▾ → “QR Bağlantısı…” penceresinden eskisini kapatabilirsiniz. Eski QR'ı açan kişi programı göremez, görev ya da not gönderemez. Öğrenciye programı yeniden göndermeniz gerekir.\n• Cihaz sayısı uyarısı: bir öğrencinin görevleri son 7 günde 3 ya da daha çok ayrı telefon ve bilgisayardan gönderildiyse öğrenciyi seçince sarı şeritte yazar. Olağansa “Sorun Yok, Uyarma” ile kapatabilirsiniz.\n• Küçük ekranlarda öğrencinin adının altındaki bilgiler ve turuncu şeritlerin yazısı artık düğmelerin altında kalmıyor.\n• Öğrenci sayfası: daha önce açılmış program internet yokken de açılır.",
  "gecmis": [
+  {
+   "surum": "3.79",
+   "tarih": "2026-12-12",
+   "maddeler": [
+    "QR bağlantısını yenileme: öğrencinin QR kodu ya da bağlantısı başkasının eline geçtiyse Çalışma Programı → Diğer ▾ → “QR Bağlantısı…” penceresinden eskisini kapatabilirsiniz. Eski QR'ı açan kişi programı göremez, görev ya da not gönderemez. Öğrenciye programı yeniden göndermeniz gerekir.",
+    "Cihaz sayısı uyarısı: bir öğrencinin görevleri son 7 günde 3 ya da daha çok ayrı telefon ve bilgisayardan gönderildiyse öğrenciyi seçince sarı şeritte yazar. Olağansa “Sorun Yok, Uyarma” ile kapatabilirsiniz.",
+    "Küçük ekranlarda öğrencinin adının altındaki bilgiler ve turuncu şeritlerin yazısı artık düğmelerin altında kalmıyor.",
+    "Öğrenci sayfası: daha önce açılmış program internet yokken de açılır."
+   ]
+  },
   {
    "surum": "3.78",
    "tarih": "2026-12-12",
@@ -65,7 +75,7 @@
    "surum": "3.72",
    "tarih": "2026-12-06",
    "maddeler": [
-    "PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - Ayşe Yılmaz.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - Ayşe Yılmaz.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.",
+    "PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - LGS Öğrencisi.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - LGS Öğrencisi.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.",
     "Gelişim raporundaki ders grafiklerinde en yüksek noktanın net yazısı grafiğin üstündeki açıklama satırına binmiyor."
    ]
   },
@@ -731,8 +741,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.78/Hedef500.exe",
- "sha256": "2ebea309028dfdb38f5c1f781d1df2c4b7e39772728fd78c6d4e925b6b4f6187",
- "boyut": 39377525,
- "imza": "EAPxhIqmnXiuw_jnMHNiFtY0O3ZdwedNJ8TSzQPTY87c4nJajT90ssWtMpBs3ZnIyd-uGFOJo6FLWRk4M9f_Dw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.79/Hedef500.exe",
+ "sha256": "c9dc6344a5a2c0c1d728e26078b5bf2d829ef840130e20875ccd3b48347b157c",
+ "boyut": 39394536,
+ "imza": "jFWWrX2oF9OpqFMHhtAYZmoX9N8yv31rYeWukbp7FqFt3nBQ0i6rclKmHVRJtWnFzItrgY0RlPzFd7P28N5QDQ=="
 }
