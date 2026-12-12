@@ -1,8 +1,19 @@
 {
- "surum": "3.77",
- "tarih": "2026-12-09",
- "notlar": "• Grafik noktalarının bilgi kutusu beyaz grafik zemininden kolayca ayırt edilir: üstte lacivert başlık bandı (deneme adı, yayın, tarih), altında açık renkli zemin ve belirgin çerçeve.\n• Öğrenciye gönderilmiş hafta (WhatsApp ile gönderilen ya da QR'lı PDF'i oluşturulan) yanlışlıkla değiştirilmesin diye ayrı görünür: Çalışma Programı tablosu ve Sürükle-Bırak panosunun günler bölümü açık şeftali rengine döner, üstte ne zaman gönderildiğini yazan turuncu şerit ve “Hazırlanacak haftaya geç ▶” düğmesi çıkar.\n• Gönderilmiş haftada ilk değişiklikte program bir kez sorar: hazırlanacak haftaya geçin, bu haftayı değiştirin ya da vazgeçin.\n• Hafta tarihinin yanında haftanın yeri yazar: Bu hafta, Gelecek hafta, Geçen hafta…",
+ "surum": "3.78",
+ "tarih": "2026-12-12",
+ "notlar": "• Öğrencinin gönderdiği görevleri artık reddedebilirsiniz: Kontrol Tablosu'nda bekleyen her kartta “Onayla” ve “Reddet” düğmeleri var. Reddedilen görev kırmızı görünür, tamamlanmış sayılmaz; kararınızı geri alabilir ya da doğrudan onaylayabilirsiniz. Öğrenci düzeltip yeniden gönderirse görev size tekrar gelir.\n• Öğrencinin yazdığı soru sayısı, siz onaylamadan hiçbir toplama ve rapora girmez. Bu kural geçmiş haftalar için de geçerlidir: onaylamadığınız eski görevlerin soruları toplamdan düşer, onaylayınca geri gelir.\n• Öğrenci hiç soru çözmediyse 0 yazıp gönderebilir. Görev gri görünür; “Yapılmadı” düğmesiyle kapatınca beklemeden çıkar ama tamamlanmış sayılmaz.\n• Geç gönderilen görevler turuncu oldu (kırmızı artık reddedilen görevler için). “Tümünü Onayla” 0 soru gönderilenleri atlar.\n• Geri Al, sonradan verdiğiniz onay ve ret kararlarını silmez.",
  "gecmis": [
+  {
+   "surum": "3.78",
+   "tarih": "2026-12-12",
+   "maddeler": [
+    "Öğrencinin gönderdiği görevleri artık reddedebilirsiniz: Kontrol Tablosu'nda bekleyen her kartta “Onayla” ve “Reddet” düğmeleri var. Reddedilen görev kırmızı görünür, tamamlanmış sayılmaz; kararınızı geri alabilir ya da doğrudan onaylayabilirsiniz. Öğrenci düzeltip yeniden gönderirse görev size tekrar gelir.",
+    "Öğrencinin yazdığı soru sayısı, siz onaylamadan hiçbir toplama ve rapora girmez. Bu kural geçmiş haftalar için de geçerlidir: onaylamadığınız eski görevlerin soruları toplamdan düşer, onaylayınca geri gelir.",
+    "Öğrenci hiç soru çözmediyse 0 yazıp gönderebilir. Görev gri görünür; “Yapılmadı” düğmesiyle kapatınca beklemeden çıkar ama tamamlanmış sayılmaz.",
+    "Geç gönderilen görevler turuncu oldu (kırmızı artık reddedilen görevler için). “Tümünü Onayla” 0 soru gönderilenleri atlar.",
+    "Geri Al, sonradan verdiğiniz onay ve ret kararlarını silmez."
+   ]
+  },
   {
    "surum": "3.77",
    "tarih": "2026-12-08",
@@ -54,7 +65,7 @@
    "surum": "3.72",
    "tarih": "2026-12-06",
    "maddeler": [
-    "PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - Selen Atabey.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - Selen Atabey.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.",
+    "PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - Ayşe Yılmaz.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - Ayşe Yılmaz.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.",
     "Gelişim raporundaki ders grafiklerinde en yüksek noktanın net yazısı grafiğin üstündeki açıklama satırına binmiyor."
    ]
   },
@@ -720,8 +731,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.77/Hedef500.exe",
- "sha256": "73f72ab623cb8fb8440887fa90d788dc3f764f4aea8f0ebe2b52252e93e96bd5",
- "boyut": 39374126,
- "imza": "JtiT7Lqie96-5SCX5TAuldg917zRZTfjhCeBXLEfituYW0cSffCgr8xFXUg6CnNzHn7HLvHyOrZwPgUvY0cIAw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.78/Hedef500.exe",
+ "sha256": "2ebea309028dfdb38f5c1f781d1df2c4b7e39772728fd78c6d4e925b6b4f6187",
+ "boyut": 39377525,
+ "imza": "EAPxhIqmnXiuw_jnMHNiFtY0O3ZdwedNJ8TSzQPTY87c4nJajT90ssWtMpBs3ZnIyd-uGFOJo6FLWRk4M9f_Dw=="
 }
