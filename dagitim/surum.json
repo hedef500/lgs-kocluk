@@ -1,8 +1,16 @@
 {
- "surum": "3.80",
- "tarih": "2026-12-12",
- "notlar": "• Tek QR ile son haftalar: öğrenci hangi haftanın QR kodunu açarsa açsın, son 8 haftada QR'lı gönderdiğiniz bütün programlar sayfasının altında “Haftalarım” listesinde çıkar. Telefon değişince ya da tarayıcı verileri silinince de tek QR yeter. Henüz başlamamış hafta, günü gelene kadar listede görünmez.\n• QR bağlantısını yeniledikten sonra yalnızca bu haftanın programını göndermeniz yeterlidir; eski haftaların PDF'ini yeniden oluşturmanız gerekmez.\n• Öğrenci sayfası: aynı telefonda birden çok öğrencinin programı açılıyorsa sayfa “Bu program kimin?” diye sorar ve yazılan adı üstte gösterir. Bu ad yalnızca o telefonda kalır.",
+ "surum": "3.81",
+ "tarih": "2026-12-15",
+ "notlar": "• Sürükle-Bırak panosunun havuzunda “Ders denemeleri” bölümü: Türkçe, Matematik, Fen, İnkılap, Din Kültürü ve İngilizce denemesi. Kartı bir güne bırakınca hangi deneme olduğunu, soru sayısını ve süreyi yazabilirsiniz; soru sayısı ve süre o ders için hatırlanır. Denemenin adı PDF'te ve öğrencinin sayfasında da görünür.\n• Ders denemesi yalnızca bir görevdir: öğrenci yaptığını işaretler, siz onaylayınca denemenin soruları çözülen soru sayısına eklenir. Denemeler sekmesine kayıt eklenmez; netler ve puan değişmez.",
  "gecmis": [
+  {
+   "surum": "3.81",
+   "tarih": "2026-12-14",
+   "maddeler": [
+    "Sürükle-Bırak panosunun havuzunda “Ders denemeleri” bölümü: Türkçe, Matematik, Fen, İnkılap, Din Kültürü ve İngilizce denemesi. Kartı bir güne bırakınca hangi deneme olduğunu, soru sayısını ve süreyi yazabilirsiniz; soru sayısı ve süre o ders için hatırlanır. Denemenin adı PDF'te ve öğrencinin sayfasında da görünür.",
+    "Ders denemesi yalnızca bir görevdir: öğrenci yaptığını işaretler, siz onaylayınca denemenin soruları çözülen soru sayısına eklenir. Denemeler sekmesine kayıt eklenmez; netler ve puan değişmez."
+   ]
+  },
   {
    "surum": "3.80",
    "tarih": "2026-12-12",
@@ -750,8 +758,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.80/Hedef500.exe",
- "sha256": "cae8754ffe615b523543ec87a3a802a6e8cda75807d557dc4dda5f64cb4d1bfd",
- "boyut": 39402328,
- "imza": "5PeOTAPuGEgPX15GhpDfYEbjeU39jtOc9RCVqIqMNP8E1AbLaNC0C8g2kXfz6pqhievlV7MLg3jKtYHKhgibBg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.81/Hedef500.exe",
+ "sha256": "af07aab1a5810e25dd19df65cf903277046efdd2e5ae729225c9b8f4763f63f2",
+ "boyut": 39405866,
+ "imza": "UsZht8E6XC7Z6VyJTkU6emp8yZK2sCB99g9YxlRMSqti0SbD7nFPZsudmY1A0I_oK0IuwgC-HO1x-sDS790kBA=="
 }
