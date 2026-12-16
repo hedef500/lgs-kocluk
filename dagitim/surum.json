@@ -1,8 +1,16 @@
 {
- "surum": "3.82",
+ "surum": "3.83",
  "tarih": "2026-12-16",
- "notlar": "• ÖZDEBİR (AKBİM) sınav sonuç belgeleri artık okunuyor: öğrencinin adı, şubesi, numarası, puanı ve bütün derslerin kazanımları aktarılır. Önceki sürümler bu belgede kazanımları bulamıyor, netleri de yanlış derse yazabiliyordu. Bu denemeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın.\n• Sözel ve sayısal kâğıdı ayrı okunmuş öğrencilerde deneme puanı artık iki bölüm birlikte hesaplanır (önceden yalnızca bir bölümün puanı alınıyordu). Yayının puan hesabı belgeden kesin olarak çıkarılabiliyorsa uygulanır.\n• Şube sütunu olan puan sıralı listelerde şube harfi öğrencinin adına karışmıyor; ders sırası sütunların yerinden bulunuyor.\n• Kazanımlar konulara daha doğru bağlanıyor: “Örtülü anlam”, “Geçiş ve bağlantı ifadeleri”, “Osmanlı Devleti'nin savaştığı cepheler” gibi başlıklar eklendi.",
+ "notlar": "• Mobese sınav sonuç belgelerinde her öğrencinin kendi LGS puanı okunuyor. Önceki sürümler bütün öğrencilere sınavın genel puan ortalamasını yazıyordu. Bu belgeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın; puanlar düzelir.\n• Sözel ve sayısal kâğıdı art arda iki ayrı sayfada basılmış öğrencilerin puanı da iki bölüm birlikte hesaplanır.",
  "gecmis": [
+  {
+   "surum": "3.83",
+   "tarih": "2026-12-16",
+   "maddeler": [
+    "Mobese sınav sonuç belgelerinde her öğrencinin kendi LGS puanı okunuyor. Önceki sürümler bütün öğrencilere sınavın genel puan ortalamasını yazıyordu. Bu belgeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın; puanlar düzelir.",
+    "Sözel ve sayısal kâğıdı art arda iki ayrı sayfada basılmış öğrencilerin puanı da iki bölüm birlikte hesaplanır."
+   ]
+  },
   {
    "surum": "3.82",
    "tarih": "2026-12-16",
@@ -768,8 +776,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.82/Hedef500.exe",
- "sha256": "8cfa31cd2c946473a8aa50583050a883cea00e4d4f64227da425d23dc509cdf6",
- "boyut": 39416237,
- "imza": "y93rIJblUz2RRhGFr5W69w8KET3Tub6pGVVJYA2VA3TopTeWcDZLPiF9Rr1UM8XUSeqAtoGOVhG7Dwpx66aLBg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.83/Hedef500.exe",
+ "sha256": "47fe7e7bdc3b362cfe15bef0bbc43af357f96e3e2d002dcc4a495b396817cb00",
+ "boyut": 39416961,
+ "imza": "VzI7HvOBumE30JA-7rn6nfsMfTLL4uYd0ezPd221G7t_LxMXk34OM8vnfdjqwEnSIcgV4NlA4VTwYlCJltgcAw=="
 }
