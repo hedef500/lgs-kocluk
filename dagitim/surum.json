@@ -1,8 +1,18 @@
 {
- "surum": "3.81",
- "tarih": "2026-12-15",
- "notlar": "• Sürükle-Bırak panosunun havuzunda “Ders denemeleri” bölümü: Türkçe, Matematik, Fen, İnkılap, Din Kültürü ve İngilizce denemesi. Kartı bir güne bırakınca hangi deneme olduğunu, soru sayısını ve süreyi yazabilirsiniz; soru sayısı ve süre o ders için hatırlanır. Denemenin adı PDF'te ve öğrencinin sayfasında da görünür.\n• Ders denemesi yalnızca bir görevdir: öğrenci yaptığını işaretler, siz onaylayınca denemenin soruları çözülen soru sayısına eklenir. Denemeler sekmesine kayıt eklenmez; netler ve puan değişmez.",
+ "surum": "3.82",
+ "tarih": "2026-12-16",
+ "notlar": "• ÖZDEBİR (AKBİM) sınav sonuç belgeleri artık okunuyor: öğrencinin adı, şubesi, numarası, puanı ve bütün derslerin kazanımları aktarılır. Önceki sürümler bu belgede kazanımları bulamıyor, netleri de yanlış derse yazabiliyordu. Bu denemeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın.\n• Sözel ve sayısal kâğıdı ayrı okunmuş öğrencilerde deneme puanı artık iki bölüm birlikte hesaplanır (önceden yalnızca bir bölümün puanı alınıyordu). Yayının puan hesabı belgeden kesin olarak çıkarılabiliyorsa uygulanır.\n• Şube sütunu olan puan sıralı listelerde şube harfi öğrencinin adına karışmıyor; ders sırası sütunların yerinden bulunuyor.\n• Kazanımlar konulara daha doğru bağlanıyor: “Örtülü anlam”, “Geçiş ve bağlantı ifadeleri”, “Osmanlı Devleti'nin savaştığı cepheler” gibi başlıklar eklendi.",
  "gecmis": [
+  {
+   "surum": "3.82",
+   "tarih": "2026-12-16",
+   "maddeler": [
+    "ÖZDEBİR (AKBİM) sınav sonuç belgeleri artık okunuyor: öğrencinin adı, şubesi, numarası, puanı ve bütün derslerin kazanımları aktarılır. Önceki sürümler bu belgede kazanımları bulamıyor, netleri de yanlış derse yazabiliyordu. Bu denemeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın.",
+    "Sözel ve sayısal kâğıdı ayrı okunmuş öğrencilerde deneme puanı artık iki bölüm birlikte hesaplanır (önceden yalnızca bir bölümün puanı alınıyordu). Yayının puan hesabı belgeden kesin olarak çıkarılabiliyorsa uygulanır.",
+    "Şube sütunu olan puan sıralı listelerde şube harfi öğrencinin adına karışmıyor; ders sırası sütunların yerinden bulunuyor.",
+    "Kazanımlar konulara daha doğru bağlanıyor: “Örtülü anlam”, “Geçiş ve bağlantı ifadeleri”, “Osmanlı Devleti'nin savaştığı cepheler” gibi başlıklar eklendi."
+   ]
+  },
   {
    "surum": "3.81",
    "tarih": "2026-12-14",
@@ -758,8 +768,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.81/Hedef500.exe",
- "sha256": "af07aab1a5810e25dd19df65cf903277046efdd2e5ae729225c9b8f4763f63f2",
- "boyut": 39405866,
- "imza": "UsZht8E6XC7Z6VyJTkU6emp8yZK2sCB99g9YxlRMSqti0SbD7nFPZsudmY1A0I_oK0IuwgC-HO1x-sDS790kBA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.82/Hedef500.exe",
+ "sha256": "8cfa31cd2c946473a8aa50583050a883cea00e4d4f64227da425d23dc509cdf6",
+ "boyut": 39416237,
+ "imza": "y93rIJblUz2RRhGFr5W69w8KET3Tub6pGVVJYA2VA3TopTeWcDZLPiF9Rr1UM8XUSeqAtoGOVhG7Dwpx66aLBg=="
 }
