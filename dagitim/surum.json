@@ -1,8 +1,17 @@
 {
- "surum": "3.83",
- "tarih": "2026-12-16",
- "notlar": "• Mobese sınav sonuç belgelerinde her öğrencinin kendi LGS puanı okunuyor. Önceki sürümler bütün öğrencilere sınavın genel puan ortalamasını yazıyordu. Bu belgeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın; puanlar düzelir.\n• Sözel ve sayısal kâğıdı art arda iki ayrı sayfada basılmış öğrencilerin puanı da iki bölüm birlikte hesaplanır.",
+ "surum": "3.84",
+ "tarih": "2026-12-19",
+ "notlar": "• Öğrencinin gönderdiği notların hepsi tek pencerede: notlar gün gün sıralanır (en eski üstte, en yeni altta) ve her notun üstünde günü, tarihi ve saati yazar (ör. “Salı 15.12.2026 · saat 19:15”). Önceden her tıklamada yalnızca bir günün notları açılıyordu.\n• Tıkladığınız günün notları lacivert başlıklı, çerçeveli bir kümede pencerenin ortasında gösterilir; yeni gelen notların yanında turuncu “YENİ” yazar. Pencere açılınca öğrencinin bütün yeni notları okundu sayılır.\n• Turuncu not şeridindeki düğmenin adı “Notları Oku” oldu.",
  "gecmis": [
+  {
+   "surum": "3.84",
+   "tarih": "2026-12-19",
+   "maddeler": [
+    "Öğrencinin gönderdiği notların hepsi tek pencerede: notlar gün gün sıralanır (en eski üstte, en yeni altta) ve her notun üstünde günü, tarihi ve saati yazar (ör. “Salı 15.12.2026 · saat 19:15”). Önceden her tıklamada yalnızca bir günün notları açılıyordu.",
+    "Tıkladığınız günün notları lacivert başlıklı, çerçeveli bir kümede pencerenin ortasında gösterilir; yeni gelen notların yanında turuncu “YENİ” yazar. Pencere açılınca öğrencinin bütün yeni notları okundu sayılır.",
+    "Turuncu not şeridindeki düğmenin adı “Notları Oku” oldu."
+   ]
+  },
   {
    "surum": "3.83",
    "tarih": "2026-12-16",
@@ -776,8 +785,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.83/Hedef500.exe",
- "sha256": "47fe7e7bdc3b362cfe15bef0bbc43af357f96e3e2d002dcc4a495b396817cb00",
- "boyut": 39416961,
- "imza": "VzI7HvOBumE30JA-7rn6nfsMfTLL4uYd0ezPd221G7t_LxMXk34OM8vnfdjqwEnSIcgV4NlA4VTwYlCJltgcAw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.84/Hedef500.exe",
+ "sha256": "292b2cb0362413751efca32d6be5c82b96a168f770fe3fe975af88439e37ccc0",
+ "boyut": 39423528,
+ "imza": "bvqdyukRXOp1nmfrC6zZlaK03qZ-GtDeVSUiOyhVPC-XOfNx216jONSjlHjQ6fQTiDnS_f3cvwfIZR8fz_I5Bw=="
 }
