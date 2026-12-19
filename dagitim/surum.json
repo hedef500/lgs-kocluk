@@ -1,8 +1,18 @@
 {
- "surum": "3.86",
+ "surum": "3.87",
  "tarih": "2026-12-19",
- "notlar": "• Program her açılışta tam ekran açılır. Pencerenin sağ üstündeki “önceki boyut” düğmesiyle ekrana sığan ortalanmış boyuta dönebilirsiniz.\n• Sol öğrenci listesi: zil işaretli uzun adlar (ör. %125 ekran ölçeğinde) sağdan kesiliyordu; ad sütunu artık en uzun ada göre genişler. Sütuna sığmayacak kadar uzun bir adın tamamı, fare üzerine gelince görünür.\n• Kontrol Tablosu: ekran ölçeği %125 ya da %150 olan bilgisayarlarda görev kartlarındaki uzun konu adları ve “geç gönderdi (gün saat)” yazısı karttan taşıp kesiliyordu; düzeltildi. Tarih ve saat artık hep aynı satırdadır.\n• Lisans penceresi: “Lisans talep edin” yerine “Teklif isteyin”. Yeni lisans, yenileme ve yükseltmede fiyat teklifi ve ödeme bilgileri e-postanıza gelir; ödemeden sonra lisans dosyanız aynı adrese gönderilir. Kurum tanıtım lisansı ve bilgisayar değişikliği için ödeme gerekmez (düğme “İsteği Gönder” olur).\nYenilikler: program tam ekran açılır; öğrenci listesinde uzun adlar kesilmez; Kontrol Tablosu kartlarında taşan yazılar düzeltildi; Lisans penceresinde 'Teklif isteyin'.",
+ "notlar": "• Öğrencinin size telefondan yazdıkları artık “öğrenci mesajı” diye geçer (Mesajları Oku, Öğrenci mesajları (N)); Öğrenci Düzenle penceresindeki kendi “Notlar” alanınızla karışmaz.\n• Öğrenci mesajları penceresi her seferinde tek bir haftayı gösterir; aylar geçse de liste uzamaz. Üstteki “◀ Önceki hafta / Sonraki hafta ▶” düğmeleri yalnızca mesaj olan haftalara gider.\n• Yalnızca gösterilen haftanın yeni mesajları okundu sayılır. Başka bir haftada okunmamış mesaj kalmışsa pencerenin altında turuncu uyarı çıkar; “O haftaya git” o haftayı açar.\n• Mesaj penceresi küçültülünce uzun mesajların sağ ucu kesiliyordu; satırlar artık pencere genişliğine göre kırılır.\nÖğrenci mesajları penceresi hafta hafta; “öğrenci notu” artık “öğrenci mesajı”.",
  "gecmis": [
+  {
+   "surum": "3.87",
+   "tarih": "2026-12-19",
+   "maddeler": [
+    "Öğrencinin size telefondan yazdıkları artık “öğrenci mesajı” diye geçer (Mesajları Oku, Öğrenci mesajları (N)); Öğrenci Düzenle penceresindeki kendi “Notlar” alanınızla karışmaz.",
+    "Öğrenci mesajları penceresi her seferinde tek bir haftayı gösterir; aylar geçse de liste uzamaz. Üstteki “◀ Önceki hafta / Sonraki hafta ▶” düğmeleri yalnızca mesaj olan haftalara gider.",
+    "Yalnızca gösterilen haftanın yeni mesajları okundu sayılır. Başka bir haftada okunmamış mesaj kalmışsa pencerenin altında turuncu uyarı çıkar; “O haftaya git” o haftayı açar.",
+    "Mesaj penceresi küçültülünce uzun mesajların sağ ucu kesiliyordu; satırlar artık pencere genişliğine göre kırılır."
+   ]
+  },
   {
    "surum": "3.86",
    "tarih": "2026-12-19",
@@ -808,8 +818,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.86/Hedef500.exe",
- "sha256": "924c1175ba25fa2ddbf28d809412d35cf30f1fe23206dc598be9c8defe705fbb",
- "boyut": 39444520,
- "imza": "mGGIskKhG9D7elBQX6NbbHKMpblSsnEZT3BqkgJ_OsgMMtw37Fqr0kt5hLeFc8Dsv-tS8hNqtevXG-oYi0RMDw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.87/Hedef500.exe",
+ "sha256": "914cc3bad627d463aece4a7980ea7fd342ff1c3535dee61a094a76d4a74a5ab3",
+ "boyut": 39450578,
+ "imza": "jjo-RbC1Ws_WLl4x0xI-l_alNDWQtSj2HaIrwHBf5XN0a9co7WRZ_trLHwBPo2nsV2-zY2dleaSz0Y0DPSTGDg=="
 }
