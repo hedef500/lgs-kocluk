@@ -1,8 +1,18 @@
 {
- "surum": "3.85",
+ "surum": "3.86",
  "tarih": "2026-12-19",
- "notlar": "• Genel Bakış'a üç yeni satır: “Bu hafta” (bu haftanın programında kaç görevin bittiği, kaçının beklediği ve reddedildiği), “Öncelikli konular” (son 3 denemede en çok hata yapılan konular) ve “Son görüşme” (kaç gün önce görüşüldüğü ve alınan kararlar; 14 günden eskiyse turuncu çizgiyle işaretlenir). Satıra tıklayınca ilgili sekme açılır.\n• Hedef puanın altında kalan öğrencinin net grafiğinde yeşil kesik çizgi, hedefe ulaşmak için gereken yaklaşık neti gösterir.\n• Geniş ekranda Genel Bakış satırları iki sütuna dizilir; grafiğe daha çok yer kalır. Küçük ekranda açıklama satırları gizlenir.\n• Öğrencinin adının altındaki bilgi satırında “Öğrenci notları (N)” bağlantısı: okunmuş notlara da her zaman ulaşabilirsiniz.\n• Öğrencinin telefon sayfası: üstte haftalık ilerleme çubuğu (görev ve çözülen soru sayısı), LGS'ye kalan gün (Ayarlar'daki LGS tarihinden), sayfa açılınca bugünün kartına gitme, günün bütün görevleri bitince tebrik mesajı.\n• Öğrenci soru hedefinin altında bir sayıyla işaretlerse telefonda “5 soru eksik” uyarısı çıkar; o gün için tebrik mesajı gösterilmez. Onayı yine siz verirsiniz.\n• Hedefe birkaç puan kalan öğrencide Genel Bakış ve Gelişim Raporu'ndaki hedef cümlesi düzeltildi (önceden “0,0 net artış” yazıyordu).",
+ "notlar": "• Program her açılışta tam ekran açılır. Pencerenin sağ üstündeki “önceki boyut” düğmesiyle ekrana sığan ortalanmış boyuta dönebilirsiniz.\n• Sol öğrenci listesi: zil işaretli uzun adlar (ör. %125 ekran ölçeğinde) sağdan kesiliyordu; ad sütunu artık en uzun ada göre genişler. Sütuna sığmayacak kadar uzun bir adın tamamı, fare üzerine gelince görünür.\n• Kontrol Tablosu: ekran ölçeği %125 ya da %150 olan bilgisayarlarda görev kartlarındaki uzun konu adları ve “geç gönderdi (gün saat)” yazısı karttan taşıp kesiliyordu; düzeltildi. Tarih ve saat artık hep aynı satırdadır.\n• Lisans penceresi: “Lisans talep edin” yerine “Teklif isteyin”. Yeni lisans, yenileme ve yükseltmede fiyat teklifi ve ödeme bilgileri e-postanıza gelir; ödemeden sonra lisans dosyanız aynı adrese gönderilir. Kurum tanıtım lisansı ve bilgisayar değişikliği için ödeme gerekmez (düğme “İsteği Gönder” olur).\nYenilikler: program tam ekran açılır; öğrenci listesinde uzun adlar kesilmez; Kontrol Tablosu kartlarında taşan yazılar düzeltildi; Lisans penceresinde 'Teklif isteyin'.",
  "gecmis": [
+  {
+   "surum": "3.86",
+   "tarih": "2026-12-19",
+   "maddeler": [
+    "Program her açılışta tam ekran açılır. Pencerenin sağ üstündeki “önceki boyut” düğmesiyle ekrana sığan ortalanmış boyuta dönebilirsiniz.",
+    "Sol öğrenci listesi: zil işaretli uzun adlar (ör. %125 ekran ölçeğinde) sağdan kesiliyordu; ad sütunu artık en uzun ada göre genişler. Sütuna sığmayacak kadar uzun bir adın tamamı, fare üzerine gelince görünür.",
+    "Kontrol Tablosu: ekran ölçeği %125 ya da %150 olan bilgisayarlarda görev kartlarındaki uzun konu adları ve “geç gönderdi (gün saat)” yazısı karttan taşıp kesiliyordu; düzeltildi. Tarih ve saat artık hep aynı satırdadır.",
+    "Lisans penceresi: “Lisans talep edin” yerine “Teklif isteyin”. Yeni lisans, yenileme ve yükseltmede fiyat teklifi ve ödeme bilgileri e-postanıza gelir; ödemeden sonra lisans dosyanız aynı adrese gönderilir. Kurum tanıtım lisansı ve bilgisayar değişikliği için ödeme gerekmez (düğme “İsteği Gönder” olur)."
+   ]
+  },
   {
    "surum": "3.85",
    "tarih": "2026-12-19",
@@ -798,8 +808,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.85/Hedef500.exe",
- "sha256": "ff50159a6df3d226cd36b2be531555e7c8192e33049e84e67eda04a8a007d2c1",
- "boyut": 39437263,
- "imza": "2vT_PeEIrs0s0n5VHSJwHAl5eH7HSFNo9lFoYYbe1LCkIVwD66x4ArU3tbghPGJmlY5EuJNbyZCWlf2xDdZ6BQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.86/Hedef500.exe",
+ "sha256": "924c1175ba25fa2ddbf28d809412d35cf30f1fe23206dc598be9c8defe705fbb",
+ "boyut": 39444520,
+ "imza": "mGGIskKhG9D7elBQX6NbbHKMpblSsnEZT3BqkgJ_OsgMMtw37Fqr0kt5hLeFc8Dsv-tS8hNqtevXG-oYi0RMDw=="
 }
