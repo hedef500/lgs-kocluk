@@ -1,8 +1,21 @@
 {
- "surum": "3.84",
+ "surum": "3.85",
  "tarih": "2026-12-19",
- "notlar": "• Öğrencinin gönderdiği notların hepsi tek pencerede: notlar gün gün sıralanır (en eski üstte, en yeni altta) ve her notun üstünde günü, tarihi ve saati yazar (ör. “Salı 15.12.2026 · saat 19:15”). Önceden her tıklamada yalnızca bir günün notları açılıyordu.\n• Tıkladığınız günün notları lacivert başlıklı, çerçeveli bir kümede pencerenin ortasında gösterilir; yeni gelen notların yanında turuncu “YENİ” yazar. Pencere açılınca öğrencinin bütün yeni notları okundu sayılır.\n• Turuncu not şeridindeki düğmenin adı “Notları Oku” oldu.",
+ "notlar": "• Genel Bakış'a üç yeni satır: “Bu hafta” (bu haftanın programında kaç görevin bittiği, kaçının beklediği ve reddedildiği), “Öncelikli konular” (son 3 denemede en çok hata yapılan konular) ve “Son görüşme” (kaç gün önce görüşüldüğü ve alınan kararlar; 14 günden eskiyse turuncu çizgiyle işaretlenir). Satıra tıklayınca ilgili sekme açılır.\n• Hedef puanın altında kalan öğrencinin net grafiğinde yeşil kesik çizgi, hedefe ulaşmak için gereken yaklaşık neti gösterir.\n• Geniş ekranda Genel Bakış satırları iki sütuna dizilir; grafiğe daha çok yer kalır. Küçük ekranda açıklama satırları gizlenir.\n• Öğrencinin adının altındaki bilgi satırında “Öğrenci notları (N)” bağlantısı: okunmuş notlara da her zaman ulaşabilirsiniz.\n• Öğrencinin telefon sayfası: üstte haftalık ilerleme çubuğu (görev ve çözülen soru sayısı), LGS'ye kalan gün (Ayarlar'daki LGS tarihinden), sayfa açılınca bugünün kartına gitme, günün bütün görevleri bitince tebrik mesajı.\n• Öğrenci soru hedefinin altında bir sayıyla işaretlerse telefonda “5 soru eksik” uyarısı çıkar; o gün için tebrik mesajı gösterilmez. Onayı yine siz verirsiniz.\n• Hedefe birkaç puan kalan öğrencide Genel Bakış ve Gelişim Raporu'ndaki hedef cümlesi düzeltildi (önceden “0,0 net artış” yazıyordu).",
  "gecmis": [
+  {
+   "surum": "3.85",
+   "tarih": "2026-12-19",
+   "maddeler": [
+    "Genel Bakış'a üç yeni satır: “Bu hafta” (bu haftanın programında kaç görevin bittiği, kaçının beklediği ve reddedildiği), “Öncelikli konular” (son 3 denemede en çok hata yapılan konular) ve “Son görüşme” (kaç gün önce görüşüldüğü ve alınan kararlar; 14 günden eskiyse turuncu çizgiyle işaretlenir). Satıra tıklayınca ilgili sekme açılır.",
+    "Hedef puanın altında kalan öğrencinin net grafiğinde yeşil kesik çizgi, hedefe ulaşmak için gereken yaklaşık neti gösterir.",
+    "Geniş ekranda Genel Bakış satırları iki sütuna dizilir; grafiğe daha çok yer kalır. Küçük ekranda açıklama satırları gizlenir.",
+    "Öğrencinin adının altındaki bilgi satırında “Öğrenci notları (N)” bağlantısı: okunmuş notlara da her zaman ulaşabilirsiniz.",
+    "Öğrencinin telefon sayfası: üstte haftalık ilerleme çubuğu (görev ve çözülen soru sayısı), LGS'ye kalan gün (Ayarlar'daki LGS tarihinden), sayfa açılınca bugünün kartına gitme, günün bütün görevleri bitince tebrik mesajı.",
+    "Öğrenci soru hedefinin altında bir sayıyla işaretlerse telefonda “5 soru eksik” uyarısı çıkar; o gün için tebrik mesajı gösterilmez. Onayı yine siz verirsiniz.",
+    "Hedefe birkaç puan kalan öğrencide Genel Bakış ve Gelişim Raporu'ndaki hedef cümlesi düzeltildi (önceden “0,0 net artış” yazıyordu)."
+   ]
+  },
   {
    "surum": "3.84",
    "tarih": "2026-12-19",
@@ -785,8 +798,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.84/Hedef500.exe",
- "sha256": "292b2cb0362413751efca32d6be5c82b96a168f770fe3fe975af88439e37ccc0",
- "boyut": 39423528,
- "imza": "bvqdyukRXOp1nmfrC6zZlaK03qZ-GtDeVSUiOyhVPC-XOfNx216jONSjlHjQ6fQTiDnS_f3cvwfIZR8fz_I5Bw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.85/Hedef500.exe",
+ "sha256": "ff50159a6df3d226cd36b2be531555e7c8192e33049e84e67eda04a8a007d2c1",
+ "boyut": 39437263,
+ "imza": "2vT_PeEIrs0s0n5VHSJwHAl5eH7HSFNo9lFoYYbe1LCkIVwD66x4ArU3tbghPGJmlY5EuJNbyZCWlf2xDdZ6BQ=="
 }
