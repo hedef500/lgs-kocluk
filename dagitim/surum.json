@@ -1,8 +1,17 @@
 {
- "surum": "3.87",
- "tarih": "2026-12-19",
- "notlar": "• Öğrencinin size telefondan yazdıkları artık “öğrenci mesajı” diye geçer (Mesajları Oku, Öğrenci mesajları (N)); Öğrenci Düzenle penceresindeki kendi “Notlar” alanınızla karışmaz.\n• Öğrenci mesajları penceresi her seferinde tek bir haftayı gösterir; aylar geçse de liste uzamaz. Üstteki “◀ Önceki hafta / Sonraki hafta ▶” düğmeleri yalnızca mesaj olan haftalara gider.\n• Yalnızca gösterilen haftanın yeni mesajları okundu sayılır. Başka bir haftada okunmamış mesaj kalmışsa pencerenin altında turuncu uyarı çıkar; “O haftaya git” o haftayı açar.\n• Mesaj penceresi küçültülünce uzun mesajların sağ ucu kesiliyordu; satırlar artık pencere genişliğine göre kırılır.\nÖğrenci mesajları penceresi hafta hafta; “öğrenci notu” artık “öğrenci mesajı”.",
+ "surum": "3.88",
+ "tarih": "2026-12-21",
+ "notlar": "• Bilgisayar değişikliğinde öğrenci mesajları artık yalnızca yeni bilgisayara gelir: lisansı iptal edilen eski bilgisayardaki program mesajları ve işaretleri almaz, öğrencinin sayfasını değiştirmez. Önceden eski bilgisayar açık kalırsa mesajları o alıyor, yeni bilgisayara gelmiyordu.\n• Lisansı iptal edilen programda Ana Sayfa'nın üstünde, mesajların neden bu bilgisayara gelmediği yazar. Süresi dolan lisanslarda değişiklik yoktur; mesajlar ve işaretler gelmeye devam eder.\n• Lisans penceresi: Bilgisayar değişikliğinde “Mevcut lisans no” kutusunun altında numarayı nerede bulacağınız yazar; bilmiyorsanız boş bırakabilirsiniz.",
  "gecmis": [
+  {
+   "surum": "3.88",
+   "tarih": "2026-12-21",
+   "maddeler": [
+    "Bilgisayar değişikliğinde öğrenci mesajları artık yalnızca yeni bilgisayara gelir: lisansı iptal edilen eski bilgisayardaki program mesajları ve işaretleri almaz, öğrencinin sayfasını değiştirmez. Önceden eski bilgisayar açık kalırsa mesajları o alıyor, yeni bilgisayara gelmiyordu.",
+    "Lisansı iptal edilen programda Ana Sayfa'nın üstünde, mesajların neden bu bilgisayara gelmediği yazar. Süresi dolan lisanslarda değişiklik yoktur; mesajlar ve işaretler gelmeye devam eder.",
+    "Lisans penceresi: Bilgisayar değişikliğinde “Mevcut lisans no” kutusunun altında numarayı nerede bulacağınız yazar; bilmiyorsanız boş bırakabilirsiniz."
+   ]
+  },
   {
    "surum": "3.87",
    "tarih": "2026-12-19",
@@ -818,8 +827,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.87/Hedef500.exe",
- "sha256": "914cc3bad627d463aece4a7980ea7fd342ff1c3535dee61a094a76d4a74a5ab3",
- "boyut": 39450578,
- "imza": "jjo-RbC1Ws_WLl4x0xI-l_alNDWQtSj2HaIrwHBf5XN0a9co7WRZ_trLHwBPo2nsV2-zY2dleaSz0Y0DPSTGDg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.88/Hedef500.exe",
+ "sha256": "2de3184fcf362c601bc94f3a5e1ecd2f6a92f17a891f15e6fe91790062a7179c",
+ "boyut": 39454068,
+ "imza": "mswScruCn6IR5sUV7TeQbIcE0zmFt3DYm8R0D7PtsJ32hVDxx536--9BXHRbOsqTjcaUGlUrAJ86X3Bx3iOaBg=="
 }
