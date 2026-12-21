@@ -1,8 +1,17 @@
 {
- "surum": "3.89",
+ "surum": "3.90",
  "tarih": "2026-12-21",
- "notlar": "• Kullanım kılavuzu sadeleşti. Programın işleyişinde değişiklik yok.",
+ "notlar": "• Yeni Program Takibi penceresi: haftalık programını gönderdiğiniz öğrenciler tek listede. Her öğrencinin çubuğu onayladığınız görevleri yeşil, onayınızı bekleyenleri sarı gösterir; ince çizgi bugüne kadar bitmesi gereken yeri işaretler. En geride olan öğrenci en üsttedir.\n• Öğrenciye tıklayınca o haftanın Kontrol Tablosu açılır; onay verdikçe liste kendiliğinden güncellenir. Oklarla başka haftalara bakabilirsiniz; programı hazır olup gönderilmemiş öğrenciler altta yazar.\n• Ana Sayfa'nın “Bu hafta” bölümünde yeni satır: programın kaç öğrenciye gönderildiği, kaçının geride kaldığı ve kaç görevin onayınızı beklediği. Yanındaki düğme Program Takibi'ni açar.",
  "gecmis": [
+  {
+   "surum": "3.90",
+   "tarih": "2026-12-21",
+   "maddeler": [
+    "Yeni Program Takibi penceresi: haftalık programını gönderdiğiniz öğrenciler tek listede. Her öğrencinin çubuğu onayladığınız görevleri yeşil, onayınızı bekleyenleri sarı gösterir; ince çizgi bugüne kadar bitmesi gereken yeri işaretler. En geride olan öğrenci en üsttedir.",
+    "Öğrenciye tıklayınca o haftanın Kontrol Tablosu açılır; onay verdikçe liste kendiliğinden güncellenir. Oklarla başka haftalara bakabilirsiniz; programı hazır olup gönderilmemiş öğrenciler altta yazar.",
+    "Ana Sayfa'nın “Bu hafta” bölümünde yeni satır: programın kaç öğrenciye gönderildiği, kaçının geride kaldığı ve kaç görevin onayınızı beklediği. Yanındaki düğme Program Takibi'ni açar."
+   ]
+  },
   {
    "surum": "3.89",
    "tarih": "2026-12-21",
@@ -753,8 +762,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.89/Hedef500.exe",
- "sha256": "27eff747d1f8c646d190ae61dab04f524b8e84eb236f40ac2db6a36f57f98eee",
- "boyut": 39444987,
- "imza": "htCqiya57C5DESkO4hNKXbnrt4x7bI1RtiUPR7yq-lpiv_bsOoIkT3DVauYumbhYlOBXy8j16q4J711qxUE1DQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.90/Hedef500.exe",
+ "sha256": "41a13a40e916a55b1f876f4b4e09b5fe6c6ce87efefd67a3e8568d8cf4c39dde",
+ "boyut": 39502792,
+ "imza": "5jDq3SnuZHayS6QSVl3tOZ3LQEtutiIuEwYbiLv1Cp1bfL5xAd3Dmvu0OE27UQ5j9nAttyEXEoouyMNW4lL7Cg=="
 }
