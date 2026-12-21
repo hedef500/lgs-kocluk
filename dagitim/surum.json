@@ -1,15 +1,20 @@
 {
- "surum": "3.88",
+ "surum": "3.89",
  "tarih": "2026-12-21",
- "notlar": "• Bilgisayar değişikliğinde öğrenci mesajları artık yalnızca yeni bilgisayara gelir: lisansı iptal edilen eski bilgisayardaki program mesajları ve işaretleri almaz, öğrencinin sayfasını değiştirmez. Önceden eski bilgisayar açık kalırsa mesajları o alıyor, yeni bilgisayara gelmiyordu.\n• Lisansı iptal edilen programda Ana Sayfa'nın üstünde, mesajların neden bu bilgisayara gelmediği yazar. Süresi dolan lisanslarda değişiklik yoktur; mesajlar ve işaretler gelmeye devam eder.\n• Lisans penceresi: Bilgisayar değişikliğinde “Mevcut lisans no” kutusunun altında numarayı nerede bulacağınız yazar; bilmiyorsanız boş bırakabilirsiniz.",
+ "notlar": "• Kullanım kılavuzu sadeleşti. Programın işleyişinde değişiklik yok.",
  "gecmis": [
+  {
+   "surum": "3.89",
+   "tarih": "2026-12-21",
+   "maddeler": [
+    "Kullanım kılavuzu sadeleşti. Programın işleyişinde değişiklik yok."
+   ]
+  },
   {
    "surum": "3.88",
    "tarih": "2026-12-21",
    "maddeler": [
-    "Bilgisayar değişikliğinde öğrenci mesajları artık yalnızca yeni bilgisayara gelir: lisansı iptal edilen eski bilgisayardaki program mesajları ve işaretleri almaz, öğrencinin sayfasını değiştirmez. Önceden eski bilgisayar açık kalırsa mesajları o alıyor, yeni bilgisayara gelmiyordu.",
-    "Lisansı iptal edilen programda Ana Sayfa'nın üstünde, mesajların neden bu bilgisayara gelmediği yazar. Süresi dolan lisanslarda değişiklik yoktur; mesajlar ve işaretler gelmeye devam eder.",
-    "Lisans penceresi: Bilgisayar değişikliğinde “Mevcut lisans no” kutusunun altında numarayı nerede bulacağınız yazar; bilmiyorsanız boş bırakabilirsiniz."
+    "Bilgisayar değiştirdiğinizde öğrenci mesajları ve işaretleri artık yalnızca yeni bilgisayarınıza gelir. Önceden eski bilgisayar açık kalırsa mesajları o alıyor, yeni bilgisayara gelmiyordu."
    ]
   },
   {
@@ -28,8 +33,7 @@
    "maddeler": [
     "Program her açılışta tam ekran açılır. Pencerenin sağ üstündeki “önceki boyut” düğmesiyle ekrana sığan ortalanmış boyuta dönebilirsiniz.",
     "Sol öğrenci listesi: zil işaretli uzun adlar (ör. %125 ekran ölçeğinde) sağdan kesiliyordu; ad sütunu artık en uzun ada göre genişler. Sütuna sığmayacak kadar uzun bir adın tamamı, fare üzerine gelince görünür.",
-    "Kontrol Tablosu: ekran ölçeği %125 ya da %150 olan bilgisayarlarda görev kartlarındaki uzun konu adları ve “geç gönderdi (gün saat)” yazısı karttan taşıp kesiliyordu; düzeltildi. Tarih ve saat artık hep aynı satırdadır.",
-    "Lisans penceresi: “Lisans talep edin” yerine “Teklif isteyin”. Yeni lisans, yenileme ve yükseltmede fiyat teklifi ve ödeme bilgileri e-postanıza gelir; ödemeden sonra lisans dosyanız aynı adrese gönderilir. Kurum tanıtım lisansı ve bilgisayar değişikliği için ödeme gerekmez (düğme “İsteği Gönder” olur)."
+    "Kontrol Tablosu: ekran ölçeği %125 ya da %150 olan bilgisayarlarda görev kartlarındaki uzun konu adları ve “geç gönderdi (gün saat)” yazısı karttan taşıp kesiliyordu; düzeltildi. Tarih ve saat artık hep aynı satırdadır."
    ]
   },
   {
@@ -256,20 +260,12 @@
    ]
   },
   {
-   "surum": "3.61",
-   "tarih": "2026-12-03",
-   "maddeler": [
-    "Kişisel verilerin korunması (KVKK): Lisans talebi, Sorun Bildir ve okunamayan belge bildirimi pencerelerinde ayrı bir açık rıza kutusu var. Bu bilgiler Google Formlar aracılığıyla (yurt dışındaki sunuculara) gönderildiği için kutu işaretlenmeden “Gönder” düğmesi açılmaz. Rıza vermek istemezseniz bilgileri dosya olarak kaydedip kendiniz iletebilirsiniz.",
-    "Kutunun altındaki bağlantılarla Aydınlatma Metni ve Açık Rıza Metni tarayıcıda açılır. Yardım ▾ menüsüne de “Gizlilik ve KVKK” eklendi (hedef500.tr/gizlilik)."
-   ]
-  },
-  {
    "surum": "3.60",
    "tarih": "2026-12-03",
    "maddeler": [
     "Daha sade, göz yormayan renkler: her bölümde yalnız asıl işin düğmesi dolu renkli (logodaki nane tonu), diğer düğmeler beyaz ve çerçeveli. Lacivert yalnız başlıklarda ve üst çubukta.",
     "Silme düğmeleri (öğrenci, görev, Haftayı Temizle) artık sakin görünür; üzerine gelince kırmızılaşır, asıl uyarı silmeden önceki onay sorusunda.",
-    "Konu Takibi'ndeki durum düğmeleri, üst çubuktaki DEMO / lisans yazısı ve okunmamış öğrenci notu şeridi daha sakin: notlar açık amber zeminde, solda belirgin çizgiyle (ilk görünüşte yine yanıp söner).",
+    "Konu Takibi'ndeki durum düğmeleri ve okunmamış öğrenci notu şeridi daha sakin: notlar açık amber zeminde, solda belirgin çizgiyle (ilk görünüşte yine yanıp söner).",
     "Yazılardaki süs simgeleri kaldırıldı; renkler programın tamamında aynı anlama gelir: yeşil tamamlanan, amber dikkat isteyen, kırmızı yalnız uyarı."
    ]
   },
@@ -277,7 +273,6 @@
    "surum": "3.59",
    "tarih": "2026-12-03",
    "maddeler": [
-    "Okunamayan belge bildirimi daha işe yarar: gönderilen metnin başında programın belgeyi nasıl okuduğunun yalnızca sayılardan oluşan bir özeti yer alır (kaç sayfada ders sonucu, kazanım ve öğrenci adı bulundu; hangi sayfalar karne sayılmadı). Örnek sayfalar belgenin farklı görünen bölümlerinden seçilir; ders kısaltmaları (Tür, Mat, Fen, İng, Sos/İnk…) artık gizlenmez. Böylece yayının okunması için PDF'i göndermeniz gerekmez.",
     "Öğrenci notu artık gözden kaçmaz: öğrenciyi seçince sekmelerin üstünde, her sekmede görünen iri turuncu şerit (“💬 2 okunmamış öğrenci notu — Salı …”) çıkar; ilk görünüşte üç kez yanıp söner, “Notu Oku” en eski okunmamış notu açar. Çalışma Programı sekmesindeki not satırı da turuncu zeminli ve büyük yazılı.",
     "Genel Bakış'taki “Ders bazlı durum” tablosu yandaki yeni “Ders Durumu” sekmesine taşındı; küçük ekranlarda net grafiği artık sığıyor.",
     "Ana Sayfa'nın sağ üstünde “⟳ İşaretleri Al” düğmesi: bütün öğrencilerin işaretlerini ve notlarını hemen alır.",
@@ -296,8 +291,7 @@
    "surum": "3.57",
    "tarih": "2026-12-03",
    "maddeler": [
-    "PDF'den deneme aktarımı: kazanım tablosunun başlığında ders adı olmayan, dersi her satırın başında kısaltmayla veren karneler (ör. “Tür …”, “Sos/İnk …”, “Mat …”, “Fen …”) artık okunuyor; kazanımlar doğru derslere ayrılır.",
-    "Okunamayan belge bildiriminde harf harf aralıklı yazılmış öğrenci adları da gizlenir."
+    "PDF'den deneme aktarımı: kazanım tablosunun başlığında ders adı olmayan, dersi her satırın başında kısaltmayla veren karneler (ör. “Tür …”, “Sos/İnk …”, “Mat …”, “Fen …”) artık okunuyor; kazanımlar doğru derslere ayrılır."
    ]
   },
   {
@@ -306,7 +300,7 @@
    "maddeler": [
     "Öğrencinin koçuna günlük notu: öğrencinin QR sayfasında her günün altında “💬 Koçuma not” alanı çıkar (en çok 500 karakter; yalnızca bugüne ve geçmiş günlere yazılır, günü gelmemiş günde “Günü gelince yazabilirsin” yazar). Gönderilen not “gönderildi” görünür; siz okuyunca “Koçun okudu ✓” olur. Notlar eşitlemede ve program açıkken 10 dakikada bir gelir.",
     "Yeni not geldiğinde öğrencinin adının yanında 🔔 ve sarı şerit (“N yeni not”) çıkar, Ana Sayfa'daki “Öğrencilerden gelenler” kartı notları da sayar. Kontrol Tablosu'nda, Sürükle-Bırak panosunun gün başlıklarında ve Çalışma Programı sekmesindeki şeritte notu olan günün yanında 💬 görünür (okunmamışsa turuncu ve kalın); tıklayınca not penceresi açılır ve notlar okundu olur. Hedef500 önde değilken görev çubuğu simgesi yanıp söner ve sağ altta kısa bir uyarı balonu çıkar (tıklayınca o öğrencinin haftası açılır); önde olsun olmasın uyarı sesi çalar — Ayarlar → Program → “Yeni öğrenci notunda uyarı sesi çal” ile kapatılabilir.",
-    "Gizlilik: öğrencinin notu telefonda şifrelenir; sunucu açık metni görmez ve Hedef500'e iletilince siler. Öğrenci bağlantısı tek bir bilgisayara bağlanır: bağlantı başka bir bilgisayara kilitliyse öğrencinin şeridinde “Bu öğrencinin bağlantısı başka bir bilgisayara kilitli görünüyor — hedef500.tr üzerinden bildirin.” yazar.",
+    "Öğrencinin bağlantısı tek bir bilgisayarla çalışır; başka bir bilgisayara kilitliyse öğrencinin şeridinde bunu bildiren bir uyarı yazar.",
     "Çalışma Düzeni artık tek yerde: öğrenciye özel ayar yalnızca Seçili öğrenci kutusundaki “🗓 Çalışma Düzeni…” düğmesinden açılır (turuncu bant; “Genel ayara döndür” ile öğrencinin kendi ayarı silinir); Çalışma Programı'ndaki Diğer ▾ menüsünden kaldırıldı. Yönetim ▾ → “🌐 Genel Çalışma Düzeni…” (mavi bant) kendi ayarı olmayan bütün öğrencilere uygulanır; kendi ayarı olan öğrenciler orada listelenir, “Hepsini genel ayara döndür” ile hepsi genel ayara bağlanır. Öncelik: öğrencinin kendi ayarı, yoksa genel ayar, o da yoksa hiçbir gün kapalı değildir; kapalı çalışma günleri de bu sıraya göre belirlenir.",
     "Otomatik Program (tek öğrenci ve sınıfa toplu) artık ayar kaydetmez: penceredeki seçimler yalnız o program içindir; kalıcı ayar için 🗓 Çalışma Düzeni kullanılır. Önceden Otomatik Program'ın en son kullandığınız seçimleri genel ayar olarak duruyordu; Yönetim ▾ → Genel Çalışma Düzeni'ni bir kez kontrol edin.",
     "Program simgesi görev çubuğunda ve pencere başlıklarında artık net: ekranınızın ölçeğine göre (ör. %125) Windows'un istediği boyutta çiziliyor; 3.55'te büyük resim küçültüldüğü için silik görünüyordu."
@@ -340,7 +334,7 @@
     "Öğrenci notu program yaparken göz önünde: Öğrenci Düzenle'deki “Notlar” (ör. “Çarşamba etüde gidiyor, o gün yoğun”) Çalışma Programı sekmesinde ve Sürükle-Bırak panosunda sarı bir şeritte görünür; ✎ ile oradan düzenlenir. Not yoksa şerit görünmez.",
     "Program Ayarları: öğrenciye özel ayarlar (çalışma günleri, günlük etüt sayıları, soru etüdündeki soru sayısı, video desteği, rutinler) artık program oluşturmadan da açılır — Seçili öğrenci kutusundaki “⚙ Program Ayarları…”, Çalışma Programı'nda Diğer ▾ menüsü ve panodaki “Program Ayarları…” düğmesiyle.",
     "Toplu Hedef Puan artık üst çubuktaki Yönetim ▾ menüsünde de var; Ana Sayfa'daki Başlarken listesine “Hedef puanları belirleyin” adımı eklendi (hedef puanı olmayan öğrenci sayısını gösterir, düğmesi pencereyi açar).",
-    "Öğrenci işaretleme QR'si küçüldü ve basılı kağıttan kolayca okunur: QR artık yalnızca kısa bir kimlik ve anahtar taşır; haftanın görevleri sunucuda şifreli durur, şifreyi çözecek anahtar yalnızca QR kodunda/bağlantıdadır, sunucu okuyamaz. PDF hazırlanırken internet gerekir; bağlantı yoksa PDF QR'siz oluşur ve program uyarır. PDF basıldıktan sonra program değişirse aynı QR güncel programı gösterir. Eski QR'ler çalışmaya devam eder.",
+    "Öğrenci işaretleme QR'si küçüldü ve basılı kağıttan kolayca okunur. PDF hazırlanırken internet gerekir; bağlantı yoksa PDF QR'siz oluşur ve program uyarır. PDF basıldıktan sonra program değişirse aynı QR güncel programı gösterir. Eski QR'ler çalışmaya devam eder.",
     "Tek öğrencinin Gelişim Raporu ve Çalışma Programı PDF'i hazırlanırken artık “PDF hazırlanıyor, lütfen bekleyin…” penceresi görünür (eskiden yalnızca fare imleci değişiyordu)."
    ]
   },
@@ -350,8 +344,8 @@
    "maddeler": [
     "Öğrencinin görevleri telefonundan işaretlemesi: program PDF'lerinin köşesinde ve WhatsApp program mesajında her öğrenciye özel bir QR / bağlantı bulunur. Öğrenci bağlantıyı açıp o gün yaptığı görevleri işaretler; günü gelmemiş görevler kilitlidir, koç onaylayana kadar işaretini değiştirebilir. Soru hedefli görevde öğrenci çözdüğü soru sayısını da yazar; Kontrol Tablosu'nda “30/50 soru” görünür (hedefin altındaysa turuncu), Çalışma Programı'nda durum “Öğrenci: yaptım (30/50)” olur ve programın PDF'indeki “Geçen Haftanın Sonucu” tablosuna “Çözülen soru” satırı eklenir.",
     "Gelen işaretler başlangıçta, Kontrol Tablosu açılınca ve “İşaretleri Al” düğmesiyle alınır. Onay bekleyen görevler sarı kartlarla görünür; tıklayınca ya da “Tümünü Onayla” ile onaylarsınız. Öğrenci listesinde adın önünde 🔔 çıkar (son 14 günün görevleri için); “Haftaya Git” en eski bekleyen haftayı açar. Ana Sayfa'da “Öğrencilerden gelenler” kartı var.",
-    "Ayarlar → Program'daki “Öğrenci işaretleme bağlantısı (QR)” kutusuyla özellik kapatılabilir; kapalıyken PDF ve mesajlara bağlantı eklenmez. Bağlantı öğrencinin adını, okulunu, telefonunu içermez; görevler yalnızca öğrencinin telefonunda görünür. Sunucuya yalnızca rastgele kod, görevin numarası ve günü, yapıldı / onaylandı durumu, çözülen soru sayısı ve işaret zamanı gider; kayıtlar son değişiklikten 60 gün sonra silinir. Hiçbir öğrenci bilgisi gönderilmez.",
-    "Çözülen soru sayısı: koç, Düzenle penceresinden ya da Kontrol Tablosu'nda sağ tıklayarak görevin çözülen sorusunu kendisi girebilir (koçun sayısı öğrencinin sayısından önce gelir; sunucuya gitmez). Sayılar Genel Bakış'ta “Çözülen soru (son 4 hafta)” olarak hafta hafta ve toplam, Konu Takibi'nde yeni “Çözülen soru” sütununda, velinin kısa aylık özetinde (“Son 30 günde … soru çözüldü”) ve gelişim raporunun Değerlendirme bölümünde (“Son 4 haftada … soru çözüldü”) görünür. Soru hedefli görev yoksa bunlar görünmez."
+    "Ayarlar → Program'daki “Öğrenci işaretleme bağlantısı (QR)” kutusuyla özellik kapatılabilir; kapalıyken PDF ve mesajlara bağlantı eklenmez. Öğrencinin adı, okulu ve telefonu gönderilmez.",
+    "Çözülen soru sayısı: koç, Düzenle penceresinden ya da Kontrol Tablosu'nda sağ tıklayarak görevin çözülen sorusunu kendisi girebilir (koçun sayısı öğrencinin sayısından önce gelir). Sayılar Genel Bakış'ta “Çözülen soru (son 4 hafta)” olarak hafta hafta ve toplam, Konu Takibi'nde yeni “Çözülen soru” sütununda, velinin kısa aylık özetinde (“Son 30 günde … soru çözüldü”) ve gelişim raporunun Değerlendirme bölümünde (“Son 4 haftada … soru çözüldü”) görünür. Soru hedefli görev yoksa bunlar görünmez."
    ]
   },
   {
@@ -359,7 +353,7 @@
    "tarih": "2026-11-30",
    "maddeler": [
     "Çalışma Programı sekmesindeki ↶ Geri Al artık Sürükle-Bırak panosundaki gibi çalışır: gösterilen haftadaki son işlemi (görev ekleme, düzenleme, silme, Haftayı Temizle, rutin, sıra, geçen haftayı kopyalama, otomatik program) tek adımda geri alır; ikinci basış bir şey yapmaz. Sonradan konan Tamamlandı işaretleri korunur. Düzeltme: üzerine yazılan ya da temizlenip yeniden doldurulan bir haftada Geri Al eski görevleri yeni programın üstüne ekleyebiliyordu; artık hafta işlemden önceki hâline döner.",
-    "Geri Al yalnızca program açıkken yapılan işlemler içindir; eski sürümlerin 30 gün sakladığı silinen görev kayıtları temizlendi (eski bir haftada düğmede “(42)” gibi sayılar görünmez).",
+    "Geri Al yalnızca program açıkken yapılan işlemler içindir.",
     "Yatay çizelgede “Geçen Haftanın Sonucu” tablosu sayfa genişliğinden darsa sayfada ortalanır."
    ]
   },
@@ -615,25 +609,20 @@
    "tarih": "2026-11-22",
    "maddeler": [
     "Programın dosya adı artık Hedef500.exe; simgesi ve üst çubuktaki işareti Hedef500 logosu.",
-    "Yeni indirilen program ilk açılışta soru sormadan kendini bilgisayara yerleştirir; Masaüstüne ve Başlat menüsüne “Hedef500” kısayolu eklenir. Eski adlı kısayollar (“LGS Koçluk”, “Hedef500 - LGS Koçluk”) kaldırılır. Programı Masaüstünde “LGS Koçluk.exe” olarak kullananlar Ayarlar → Programı Yerleştir… ile program ve verilerini birlikte taşıyabilir.",
-    "Program güncellemelerini artık Hedef500 adresinden alır.",
-    "Demo süresi denetimi güçlendirildi.",
-    "Şablon Excel’in “Nasıl doldurulur” sayfasında, Excel açıklama penceresinde ve kullanım kılavuzunda örnekler artık kişi adı ve gerçek olabilecek telefon numarası içermiyor (“LGS Öğrencisi”, “Öğrenci Velisi”, 05xx xxx xx xx)."
+    "Yeni indirilen program ilk açılışta soru sormadan kendini bilgisayara yerleştirir; Masaüstüne ve Başlat menüsüne “Hedef500” kısayolu eklenir. Eski adlı kısayollar (“LGS Koçluk”, “Hedef500 - LGS Koçluk”) kaldırılır. Programı Masaüstünde “LGS Koçluk.exe” olarak kullananlar Ayarlar → Programı Yerleştir… ile program ve verilerini birlikte taşıyabilir."
    ]
   },
   {
    "surum": "3.23",
    "tarih": "2026-11-22",
    "maddeler": [
-    "Programın yeni adı: Hedef500 – LGS Öğrenci Koçluk Programı. Verileriniz, lisansınız, ayarlarınız ve yedekleriniz aynen korunur; güncellemeler eskisi gibi kendiliğinden gelir.",
-    "Program günlerce açık kalsa da üst çubuktaki lisans ve kalan gün yazısı gün değişince kendiliğinden yenilenir (yarım saatte bir ve pencere öne geldiğinde denetlenir). Açıksa Ana Sayfa da o günün bilgileriyle güncellenir.",
+    "Programın yeni adı: Hedef500 – LGS Öğrenci Koçluk Programı. Verileriniz, ayarlarınız ve yedekleriniz aynen korunur; güncellemeler eskisi gibi kendiliğinden gelir.",
     "Öğrenci listesi sütun başlıklarına tıklanarak sıralanabilir: Ad Soyad, Sınıf, No ya da Son net (en yüksekten başlar). Aynı başlığa yeniden tıklanınca sıra tersine döner; seçtiğiniz sıralama program kapanınca da hatırlanır.",
     "Yeni: Raporlar ▾ → Sınıf Net Listesi. Öğrenci listesindeki görünüm (son net, önceki deneme, ▲▼ net değişimi, puan ve puan değişimi; 5+ net düşenler kırmızı) soldaki sınıf filtresi ve listedeki sıralamayla PDF olur. Tüm sınıflar seçiliyse her sınıf yeni sayfada, kendi başlığıyla başlar.",
     "Oluşturulan PDF'lerin klasörüne program içinden ulaşılır: Raporlar ▾ → Rapor Klasörünü Aç (seçili öğrencinin ya da sınıfın klasörü) ve Ana Sayfa'daki “Rapor Klasörü” düğmesi. Rapor oluşunca çıkan pencerede “Dosyayı Aç” ve “Klasörü Aç” seçenekleri var.",
     "Yeni: Program ilk açılışta bilgisayara yerleştirilmeyi önerir. İndirilen dosya İndirilenler'de ya da Masaüstünde dağınıklık yaratmaz: program kendi klasörüne kopyalanır, Masaüstüne ve Başlat menüsüne “Hedef500 - LGS Koçluk” kısayolu eklenir, öğrenci verileri bulut klasörlerine (OneDrive) yüklenmez. Şu an bulunduğu yerde kullananlar Ayarlar → Programı Yerleştir… ile programı ve verilerini taşıyabilir.",
     "Yeni: Yardım ▾ menüsü (sağ üstte). Kullanım kılavuzu artık programın içinde: Yardım ▾ → Kullanım Kılavuzu, F1 tuşu ya da Ana Sayfa'daki “Kullanım kılavuzu” bağlantısı (internet gerekmez).",
-    "Ana Sayfa'da açılan bir pencere İptal ile kapatılınca ekranın yanıp sönmesi giderildi.",
-    "Lisans ve demo süresi denetimi güçlendirildi."
+    "Ana Sayfa'da açılan bir pencere İptal ile kapatılınca ekranın yanıp sönmesi giderildi."
    ]
   },
   {
@@ -651,42 +640,10 @@
    "surum": "3.21",
    "tarih": "2026-11-21",
    "maddeler": [
-    "GitHub'a ulaşılamayan ağlarda (ör. bazı okul ağları) program güncelleme ve lisans bilgisini yedek bir adresten alır. Yeni sürümün kendisi indirilemezse program, evde ya da telefon internetiyle güncellemenizi söyler.",
-    "İnternete uzun süre bağlanılamadığında çıkan lisans doğrulama uyarısı artık haftada bir gösteriliyor.",
+    "Bazı okul ağlarında güncelleme indirilemezse program, evde ya da telefon internetiyle güncellemenizi söyler.",
     "Yeni: Şablon Excel dosyası. Toplu İşlemler → Excel'den Bilgi Aktar… penceresindeki “Şablon Excel Dosyası Oluştur…” ile kayıtlı öğrencilerinizin okul numarası, adı ve sınıfı hazır gelen bir Excel dosyası oluşturulur; eksik sütunları doldurup aynı pencereden yüklersiniz. Boş şablon program indirme sayfasında da var.",
-    "Excel'den aktarırken sistemde olmayan öğrenciler artık yeni öğrenci olarak eklenebilir: ilk kurulumda öğrencilerinizi şablon dosyayla toplu ekleyebilirsiniz (demo / lisans öğrenci sınırı geçerlidir).",
+    "Excel'den aktarırken sistemde olmayan öğrenciler artık yeni öğrenci olarak eklenebilir: ilk kurulumda öğrencilerinizi şablon dosyayla toplu ekleyebilirsiniz.",
     "Yeni: Hata bildirimi. Beklenmeyen bir hata olduğunda program hatayı geliştiriciye bildirmek isteyip istemediğinizi sorar; hata çıkmadan yaşadığınız sorunları Ayarlar → Sorun Bildir… ile iletebilirsiniz. Raporda öğrenci adları ve kişisel bilgiler gizlenir, göndermeden önce raporun tamamını görürsünüz."
-   ]
-  },
-  {
-   "surum": "3.20",
-   "tarih": "2026-11-21",
-   "maddeler": [
-    "Lisans penceresi: lisansınız varken “Yeni lisans” seçerseniz uyarı çıkar. Süreyi uzatmak için “Lisans yenileme”yi seçin; kalan süreniz korunur, “Yeni lisans” bugünden başlar.",
-    "Lisans penceresi: bu bilgisayarda lisans varsa “Mevcut lisans no” lisansınızdan gelir ve değiştirilemez."
-   ]
-  },
-  {
-   "surum": "3.19",
-   "tarih": "2026-11-21",
-   "maddeler": [
-    "Demo değişti: 15 gün boyunca 30 öğrenciye kadar (2-3 sınıfı karşılaştırmaya yeter) tüm özellikler kullanılabilir. Demo süresinin bitmesine 5 gün kala program her gün bir kez hatırlatır.",
-    "Yeni: Kurum tanıtım lisansı. Okullar programı bütün sınıflarıyla, öğrenci sınırı olmadan 30 gün inceleyebilir: Lisans penceresinde talep türü olarak “Kurum tanıtım lisansı”nı seçip talep gönderin; bu bilgisayara özel anahtar e-postayla gelir. Süre bitince program salt okuma moduna geçer, veriler korunur.",
-    "Lisans yazılarında “deneme süresi” yerine “demo süresi” deniyor (deneme sınavlarıyla karışmasın).",
-    "Lisans penceresinde önerilen paket artık yalnızca kayıtlı öğrenci sayısına göre seçiliyor.",
-    "Lisans tek bilgisayar içindir: bilgisayar değişikliğinde eski bilgisayardaki lisans iptal edilir. Program açılışta, internet varsa iptal edilen lisansların imzalı listesini kontrol eder (hiçbir bilgi göndermez); lisansı iptal edilen bilgisayar salt okuma moduna geçer, veriler silinmez.",
-    "İnternet olmadan program normal çalışır; 30 gün boyunca hiç internete bağlanamazsa yalnızca uyarır.",
-    "Lisans talebinde telefon numarası zorunlu (size hızlıca ulaşılabilmesi için)."
-   ]
-  },
-  {
-   "surum": "3.18",
-   "tarih": "2026-11-20",
-   "maddeler": [
-    "Lisanssız kullanım değişti: program ilk kullanımdan itibaren 30 gün boyunca en fazla 10 öğrenciyle tüm özellikleriyle denenebilir (demo). Deneme süresi bitince program salt okuma moduna geçer: veriler silinmez, görülebilir, rapor alınabilir ve yedeklenebilir; kullanmaya devam etmek için lisans gerekir.",
-    "Önceki sürümleri lisanssız kullananlar için 30 günlük deneme süresi bu sürümle başlar.",
-    "Yeni lisans paketi: 10 öğrenci (Bireysel Koç) — az sayıda öğrenciyle çalışan koçlar için.",
-    "Üst çubukta deneme süresinin kalan günü görünür; sürenin bitmesine 7 gün kala program her gün bir kez hatırlatır."
    ]
   },
   {
@@ -710,7 +667,7 @@
     "Yeni: Sınıfları Karşılaştır raporu. Seçilen sınıflar aynı deneme üzerinden ya da hepsinin girdiği son 3 denemenin ortalamasıyla karşılaştırılır: ortalama net ve puan sırası, ders ders netler, konulara göre hata oranları (hangi sınıfta hangi konu daha zayıf) ve ortak denemelerde gidişat.",
     "Bir denemeyi tüm öğrencilerden silmek çok hızlandı (ör. 291 öğrencilik deneme 13 saniyeden 1 saniyenin altına indi); öğrenci ve tek deneme silme de hızlandı.",
     "Toplu silme sırasında ilerleme penceresi (hangi öğrenciden silindiği). Silme yarıda bir hatayla kesilirse hiçbir kayıt silinmez.",
-    "Uzun sürebilen diğer işlemlerde de program çalıştığını bir pencereyle gösteriyor: yedekleme, yedekten geri yükleme, kazanım eşleştirmesinden sonra yeniden hesaplama, güncellemeden sonraki ilk açılış, sınıf raporu, kayıt birleştirme, Excel'den bilgi aktarma, lisans talebi ve belge bildirimi gönderme, kapanırken yedek alma.",
+    "Uzun sürebilen diğer işlemlerde de program çalıştığını bir pencereyle gösteriyor: yedekleme, yedekten geri yükleme, kazanım eşleştirmesinden sonra yeniden hesaplama, güncellemeden sonraki ilk açılış, sınıf raporu, kayıt birleştirme, Excel'den bilgi aktarma, belge bildirimi gönderme, kapanırken yedek alma.",
     "Yeni kurulmuş bir bilgisayarda yedekten geri yükleme “okunamadı” hatası veriyordu (yedekler klasörü henüz yoktu); düzeltildi.",
     "Veri dosyası bozulursa (ör. bilgisayar kapanırken elektrik kesilirse) program açılışta bunu söyler ve bozuk dosyayı silmeden en son yedeği geri yüklemeyi önerir.",
     "Program aynı verilerle ikinci kez açılmaz; zaten açık olan pencere öne gelir (iki pencerenin değişiklikleri birbirini görmüyordu).",
@@ -729,40 +686,12 @@
    ]
   },
   {
-   "surum": "3.14",
-   "tarih": "2026-11-17",
-   "maddeler": [
-    "Bakım sürümü: güncellemeden sonra programın kendiliğinden yeniden açılmasının sınanması için yayımlandı; programın işleyişinde değişiklik yok."
-   ]
-  },
-  {
-   "surum": "3.13",
-   "tarih": "2026-11-17",
-   "maddeler": [
-    "Güncellemeden sonra program kendiliğinden yeniden açılırken çıkan “python314.dll … LoadLibrary: belirtilen modül bulunamadı” hatası giderildi (bu düzeltme bir sonraki güncellemeden itibaren etkili olur)."
-   ]
-  },
-  {
    "surum": "3.12",
    "tarih": "2026-11-17",
    "maddeler": [
     "Yeni sürüm bildirimi artık üst çubuğun altında mor bir şeritte: yazı dar ekranlarda kesilmiyor (önceden “Yeni sürü…” görünüyordu).",
     "Güncellemeyle ilgili düğmeler (Şimdi Güncelle) diğer düğmelerden ayrılsın diye mor renkte.",
     "Üst çubuk pencereye sığmadığında başlık gizleniyor ve düğme adları kısalıyor (PDF Aktar, Toplu Rapor, Denemeler, Konular); pencere genişleyince eski hâline dönüyor."
-   ]
-  },
-  {
-   "surum": "3.11",
-   "tarih": "2026-11-17",
-   "maddeler": [
-    "Bakım sürümü: otomatik güncellemenin sınanması için yayımlandı; programın işleyişinde değişiklik yok."
-   ]
-  },
-  {
-   "surum": "3.10",
-   "tarih": "2026-11-17",
-   "maddeler": [
-    "Bazı bilgisayarlarda (özellikle okul / kurum ağlarında) güncelleme denetiminde, lisans talebinde ve belge bildiriminde çıkan “sertifika doğrulanamadı (CERTIFICATE_VERIFY_FAILED)” hatası giderildi: bağlantı artık Windows'un kendi sertifika sistemiyle doğrulanıyor."
    ]
   },
   {
@@ -795,7 +724,6 @@
    "surum": "3.6",
    "tarih": "2026-11-17",
    "maddeler": [
-    "Deneme aktarırken öğrenci sınırı (demo ya da lisans paketi) baştan gösteriliyor: uyarı şeridi, “Lisans Al…” düğmesi, eklenemeyecek yeni öğrenciler gri.",
     "WhatsApp ile program gönderiminde hafta seçilebiliyor; mesaja haftanın tarihi yazılıyor."
    ]
   },
@@ -811,7 +739,6 @@
    "surum": "3.4",
    "tarih": "2026-11-17",
    "maddeler": [
-    "Kolay lisans talebi: “Talebi Gönder” ve size gelen lisans dosyasını seçerek etkinleştirme.",
     "Çalışma programında görev düzenleme (gün, etkinlik, süre, soru) ve görevin tam açıklamasını gösteren ayrıntı şeridi.",
     "Tablolarda kesilen sütunlar düzeltildi; uzun pencerelerde alttaki düğmeler her zaman görünür.",
     "WhatsApp penceresinde büyük seçim düğmeleri; Excel listesi için başlık rehberi; mükerrer kayıtlarda ayrıntı kutusu."
@@ -821,14 +748,13 @@
    "surum": "3.3",
    "tarih": "2026-11-17",
    "maddeler": [
-    "Demo (10 öğrenci) ve yıllık lisans.",
     "Otomatik güncelleme.",
     "Sıkıştırılmış (ZIP) yedekler; gereksiz dosyalar kendiliğinden temizlenir."
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.88/Hedef500.exe",
- "sha256": "2de3184fcf362c601bc94f3a5e1ecd2f6a92f17a891f15e6fe91790062a7179c",
- "boyut": 39454068,
- "imza": "mswScruCn6IR5sUV7TeQbIcE0zmFt3DYm8R0D7PtsJ32hVDxx536--9BXHRbOsqTjcaUGlUrAJ86X3Bx3iOaBg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.89/Hedef500.exe",
+ "sha256": "27eff747d1f8c646d190ae61dab04f524b8e84eb236f40ac2db6a36f57f98eee",
+ "boyut": 39444987,
+ "imza": "htCqiya57C5DESkO4hNKXbnrt4x7bI1RtiUPR7yq-lpiv_bsOoIkT3DVauYumbhYlOBXy8j16q4J711qxUE1DQ=="
 }
