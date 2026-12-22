@@ -1,8 +1,18 @@
 {
- "surum": "3.90",
- "tarih": "2026-12-21",
- "notlar": "• Yeni Program Takibi penceresi: haftalık programını gönderdiğiniz öğrenciler tek listede. Her öğrencinin çubuğu onayladığınız görevleri yeşil, onayınızı bekleyenleri sarı gösterir; ince çizgi bugüne kadar bitmesi gereken yeri işaretler. En geride olan öğrenci en üsttedir.\n• Öğrenciye tıklayınca o haftanın Kontrol Tablosu açılır; onay verdikçe liste kendiliğinden güncellenir. Oklarla başka haftalara bakabilirsiniz; programı hazır olup gönderilmemiş öğrenciler altta yazar.\n• Ana Sayfa'nın “Bu hafta” bölümünde yeni satır: programın kaç öğrenciye gönderildiği, kaçının geride kaldığı ve kaç görevin onayınızı beklediği. Yanındaki düğme Program Takibi'ni açar.",
+ "surum": "3.91",
+ "tarih": "2026-12-22",
+ "notlar": "• Program Takibi: listeyi artık “En çok tamamlayan üstte” diye de sıralayabilirsiniz. Onayladığınız görevlerin oranı en yüksek olan öğrenci en üstte görünür; seçiminiz hatırlanır.\n• Öğrenci arama: “irem”, “isik”, “cagri” gibi küçük harfle ya da Türkçe harf kullanmadan yazsanız da öğrenci bulunur.\n• Küçük ekranda ve daraltılmış pencerede sekme adları, öğrenci adı ve düğmeler artık kesilmez: yazılar kısalır, sığmayan düğmeler alt satıra iner.\n• Yedekten geri yükledikten sonra öğrencinin eski bir işareti yeni bir görevde görünebiliyordu; düzeltildi.",
  "gecmis": [
+  {
+   "surum": "3.91",
+   "tarih": "2026-12-22",
+   "maddeler": [
+    "Program Takibi: listeyi artık “En çok tamamlayan üstte” diye de sıralayabilirsiniz. Onayladığınız görevlerin oranı en yüksek olan öğrenci en üstte görünür; seçiminiz hatırlanır.",
+    "Öğrenci arama: “irem”, “isik”, “cagri” gibi küçük harfle ya da Türkçe harf kullanmadan yazsanız da öğrenci bulunur.",
+    "Küçük ekranda ve daraltılmış pencerede sekme adları, öğrenci adı ve düğmeler artık kesilmez: yazılar kısalır, sığmayan düğmeler alt satıra iner.",
+    "Yedekten geri yükledikten sonra öğrencinin eski bir işareti yeni bir görevde görünebiliyordu; düzeltildi."
+   ]
+  },
   {
    "surum": "3.90",
    "tarih": "2026-12-21",
@@ -762,8 +772,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.90/Hedef500.exe",
- "sha256": "41a13a40e916a55b1f876f4b4e09b5fe6c6ce87efefd67a3e8568d8cf4c39dde",
- "boyut": 39502792,
- "imza": "5jDq3SnuZHayS6QSVl3tOZ3LQEtutiIuEwYbiLv1Cp1bfL5xAd3Dmvu0OE27UQ5j9nAttyEXEoouyMNW4lL7Cg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.91/Hedef500.exe",
+ "sha256": "8a1c7e6541b04340137c457318ca2820b936b736d53068c970e3ae6a128a6149",
+ "boyut": 39511695,
+ "imza": "2-N807rYtsyK2o93MezKKr-n9Jr_Kxj5qIF3lunMLYEaxJ0AfuARo3HtFjeSxxn8fM7CkNOYOjX9mrGx_vM7CA=="
 }
