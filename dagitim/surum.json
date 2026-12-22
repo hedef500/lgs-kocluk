@@ -1,8 +1,16 @@
 {
- "surum": "3.93",
+ "surum": "3.94",
  "tarih": "2026-12-22",
- "notlar": "• Program Takibi artık PDF olarak alınabilir ve doğrudan yazdırılabilir: pencerenin sağ altındaki “PDF” ve “Yazdır…” düğmeleri ekrandaki listeyi seçtiğiniz hafta, sınıf ve sıralamayla hazırlar. Programı hazır olup gönderilmemiş öğrencilerin tam listesi en altta yazar.\n• Öğrenci listesinde gösterilecek bilgiyi ve sıralamayı artık siz seçiyorsunuz: yanında ▾ olan sütun başlığına tıklayın. Seçiminiz hatırlanır.\n• Küçük ekranda ya da listede çok uzun adlı bir öğrenci varken Ana Sayfa'daki yazılar ve düğmeler artık kesilmez.",
+ "notlar": "• Genel Bakış'taki gelişim grafiği yenilendi: kesik yeşil çizgi artık doğrudan öğrencinin hedefini gösterir, hedefi değiştirince çizgi de kayar. Grafikte ne görmek istediğinizi başlığındaki ▾ işaretinden seçebilirsiniz; seçiminiz hatırlanır.\n• Gelişim Raporu'ndaki grafik de aynı düzende: hedef çizgisi raporda da görünür, küçük değişimler daha belirgindir.",
  "gecmis": [
+  {
+   "surum": "3.94",
+   "tarih": "2026-12-22",
+   "maddeler": [
+    "Genel Bakış'taki gelişim grafiği yenilendi: kesik yeşil çizgi artık doğrudan öğrencinin hedefini gösterir, hedefi değiştirince çizgi de kayar. Grafikte ne görmek istediğinizi başlığındaki ▾ işaretinden seçebilirsiniz; seçiminiz hatırlanır.",
+    "Gelişim Raporu'ndaki grafik de aynı düzende: hedef çizgisi raporda da görünür, küçük değişimler daha belirgindir."
+   ]
+  },
   {
    "surum": "3.93",
    "tarih": "2026-12-22",
@@ -792,8 +800,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.93/Hedef500.exe",
- "sha256": "8613e7001d92b9d6e734f3bd4990cae390b9ccae24da8d6c686f2d15cd74316b",
- "boyut": 39459536,
- "imza": "kEZWYqNJB4PfK317l3FnO5Dhke4ahWibzntvNmVOvIPFOUTWCT7CqX6vegR-l1svno86f7ncwnSD1hCyxT8TBw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.94/Hedef500.exe",
+ "sha256": "5e33c562f3b56bdd98158e74abbbea7b40d54ae1858c68ddd0ed125e97d339d9",
+ "boyut": 39467858,
+ "imza": "dDiPNyUuDvijwaUT2gyVu_-gvbjgARKZJxW1xZ49Fps6sKqjpbnjTJSnZFfw3PHWHfi95XUMc8FerHIG_cOCCA=="
 }
