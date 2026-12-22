@@ -1,8 +1,19 @@
 {
- "surum": "3.91",
+ "surum": "3.92",
  "tarih": "2026-12-22",
- "notlar": "• Program Takibi: listeyi artık “En çok tamamlayan üstte” diye de sıralayabilirsiniz. Onayladığınız görevlerin oranı en yüksek olan öğrenci en üstte görünür; seçiminiz hatırlanır.\n• Öğrenci arama: “irem”, “isik”, “cagri” gibi küçük harfle ya da Türkçe harf kullanmadan yazsanız da öğrenci bulunur.\n• Küçük ekranda ve daraltılmış pencerede sekme adları, öğrenci adı ve düğmeler artık kesilmez: yazılar kısalır, sığmayan düğmeler alt satıra iner.\n• Yedekten geri yükledikten sonra öğrencinin eski bir işareti yeni bir görevde görünebiliyordu; düzeltildi.",
+ "notlar": "• Otomatik programda öncelikler artık bir koçun baktığı gibi belirleniyor. Önceden iki hata yetiyordu ve çok fazla konu 1. öncelik oluyordu. Şimdi konudan kaç soru çıktığına ve öğrencinin o dersteki kendi durumuna da bakılır; tek bir hata konuyu 1. öncelik yapmaz.\n• Aynı anda Türkçe, Matematik ve Fen'de en çok 3, öteki derslerde en çok 2 konu 1. öncelik olur: en çok soru kaybettiren konular. Biri tamamlanınca sıradaki yükselir.\n• Sizin elle “Tekrar Gerekli” dediğiniz konu eskisi gibi her zaman 1. önceliktir. Hazırladığınız programlar değişmez; yeni kural bundan sonra oluşturacağınız otomatik programlarda geçerlidir.\n• Görevin gerekçesinde artık soru sayısı da yazar (ör. “son 3 denemede 12 soruda 5 hata”).\n• Sürükle-Bırak panosu: pencere daraltılınca üstteki düğmeler ve görev kartlarının yazıları artık kesilmez.",
  "gecmis": [
+  {
+   "surum": "3.92",
+   "tarih": "2026-12-22",
+   "maddeler": [
+    "Otomatik programda öncelikler artık bir koçun baktığı gibi belirleniyor. Önceden iki hata yetiyordu ve çok fazla konu 1. öncelik oluyordu. Şimdi konudan kaç soru çıktığına ve öğrencinin o dersteki kendi durumuna da bakılır; tek bir hata konuyu 1. öncelik yapmaz.",
+    "Aynı anda Türkçe, Matematik ve Fen'de en çok 3, öteki derslerde en çok 2 konu 1. öncelik olur: en çok soru kaybettiren konular. Biri tamamlanınca sıradaki yükselir.",
+    "Sizin elle “Tekrar Gerekli” dediğiniz konu eskisi gibi her zaman 1. önceliktir. Hazırladığınız programlar değişmez; yeni kural bundan sonra oluşturacağınız otomatik programlarda geçerlidir.",
+    "Görevin gerekçesinde artık soru sayısı da yazar (ör. “son 3 denemede 12 soruda 5 hata”).",
+    "Sürükle-Bırak panosu: pencere daraltılınca üstteki düğmeler ve görev kartlarının yazıları artık kesilmez."
+   ]
+  },
   {
    "surum": "3.91",
    "tarih": "2026-12-22",
@@ -772,8 +783,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.91/Hedef500.exe",
- "sha256": "8a1c7e6541b04340137c457318ca2820b936b736d53068c970e3ae6a128a6149",
- "boyut": 39511695,
- "imza": "2-N807rYtsyK2o93MezKKr-n9Jr_Kxj5qIF3lunMLYEaxJ0AfuARo3HtFjeSxxn8fM7CkNOYOjX9mrGx_vM7CA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.92/Hedef500.exe",
+ "sha256": "a98eb642246ae7157afd42cef2ea8fa5ad8f2a1f1a2e26d076dffe5de1cafe7c",
+ "boyut": 39512338,
+ "imza": "DTP3g-vdLWQ6tTw-eonEAl6VHvhmI1EEeSIeAtPLVOb-kJVOLrI7Pw3BdDZ258OJVSizIqeQMMrlWOrfleYkAQ=="
 }
