@@ -1,8 +1,17 @@
 {
- "surum": "3.92",
+ "surum": "3.93",
  "tarih": "2026-12-22",
- "notlar": "• Otomatik programda öncelikler artık bir koçun baktığı gibi belirleniyor. Önceden iki hata yetiyordu ve çok fazla konu 1. öncelik oluyordu. Şimdi konudan kaç soru çıktığına ve öğrencinin o dersteki kendi durumuna da bakılır; tek bir hata konuyu 1. öncelik yapmaz.\n• Aynı anda Türkçe, Matematik ve Fen'de en çok 3, öteki derslerde en çok 2 konu 1. öncelik olur: en çok soru kaybettiren konular. Biri tamamlanınca sıradaki yükselir.\n• Sizin elle “Tekrar Gerekli” dediğiniz konu eskisi gibi her zaman 1. önceliktir. Hazırladığınız programlar değişmez; yeni kural bundan sonra oluşturacağınız otomatik programlarda geçerlidir.\n• Görevin gerekçesinde artık soru sayısı da yazar (ör. “son 3 denemede 12 soruda 5 hata”).\n• Sürükle-Bırak panosu: pencere daraltılınca üstteki düğmeler ve görev kartlarının yazıları artık kesilmez.",
+ "notlar": "• Program Takibi artık PDF olarak alınabilir ve doğrudan yazdırılabilir: pencerenin sağ altındaki “PDF” ve “Yazdır…” düğmeleri ekrandaki listeyi seçtiğiniz hafta, sınıf ve sıralamayla hazırlar. Programı hazır olup gönderilmemiş öğrencilerin tam listesi en altta yazar.\n• Öğrenci listesinde gösterilecek bilgiyi ve sıralamayı artık siz seçiyorsunuz: yanında ▾ olan sütun başlığına tıklayın. Seçiminiz hatırlanır.\n• Küçük ekranda ya da listede çok uzun adlı bir öğrenci varken Ana Sayfa'daki yazılar ve düğmeler artık kesilmez.",
  "gecmis": [
+  {
+   "surum": "3.93",
+   "tarih": "2026-12-22",
+   "maddeler": [
+    "Program Takibi artık PDF olarak alınabilir ve doğrudan yazdırılabilir: pencerenin sağ altındaki “PDF” ve “Yazdır…” düğmeleri ekrandaki listeyi seçtiğiniz hafta, sınıf ve sıralamayla hazırlar. Programı hazır olup gönderilmemiş öğrencilerin tam listesi en altta yazar.",
+    "Öğrenci listesinde gösterilecek bilgiyi ve sıralamayı artık siz seçiyorsunuz: yanında ▾ olan sütun başlığına tıklayın. Seçiminiz hatırlanır.",
+    "Küçük ekranda ya da listede çok uzun adlı bir öğrenci varken Ana Sayfa'daki yazılar ve düğmeler artık kesilmez."
+   ]
+  },
   {
    "surum": "3.92",
    "tarih": "2026-12-22",
@@ -783,8 +792,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.92/Hedef500.exe",
- "sha256": "a98eb642246ae7157afd42cef2ea8fa5ad8f2a1f1a2e26d076dffe5de1cafe7c",
- "boyut": 39512338,
- "imza": "DTP3g-vdLWQ6tTw-eonEAl6VHvhmI1EEeSIeAtPLVOb-kJVOLrI7Pw3BdDZ258OJVSizIqeQMMrlWOrfleYkAQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.93/Hedef500.exe",
+ "sha256": "8613e7001d92b9d6e734f3bd4990cae390b9ccae24da8d6c686f2d15cd74316b",
+ "boyut": 39459536,
+ "imza": "kEZWYqNJB4PfK317l3FnO5Dhke4ahWibzntvNmVOvIPFOUTWCT7CqX6vegR-l1svno86f7ncwnSD1hCyxT8TBw=="
 }
