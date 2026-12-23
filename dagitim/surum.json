@@ -1,8 +1,17 @@
 {
- "surum": "3.94",
- "tarih": "2026-12-22",
- "notlar": "• Genel Bakış'taki gelişim grafiği yenilendi: kesik yeşil çizgi artık doğrudan öğrencinin hedefini gösterir, hedefi değiştirince çizgi de kayar. Grafikte ne görmek istediğinizi başlığındaki ▾ işaretinden seçebilirsiniz; seçiminiz hatırlanır.\n• Gelişim Raporu'ndaki grafik de aynı düzende: hedef çizgisi raporda da görünür, küçük değişimler daha belirgindir.",
+ "surum": "3.95",
+ "tarih": "2026-12-23",
+ "notlar": "• WhatsApp ile gönderim: dosyanın bazen eklenmemesi giderildi. Program artık velinin sohbetinin açıldığını ve mesajın yazıldığını görünce dosyayı ekler, eklendiğini de denetler. Gönder'e yine siz basarsınız.\n• WhatsApp “bu numara WhatsApp kullanmıyor” uyarısı verirse program birkaç saniye arayla en çok 3 kez kendiliğinden yeniden dener; numara yine bulunamazsa veli telefonunu kontrol etmenizi söyler.\n• Sohbette gönderilmemiş eski bir yazı kalmışsa program sizi uyarır; Hazırla'ya yeniden basınca mesaj iki kez yazılmaz.",
  "gecmis": [
+  {
+   "surum": "3.95",
+   "tarih": "2026-12-23",
+   "maddeler": [
+    "WhatsApp ile gönderim: dosyanın bazen eklenmemesi giderildi. Program artık velinin sohbetinin açıldığını ve mesajın yazıldığını görünce dosyayı ekler, eklendiğini de denetler. Gönder'e yine siz basarsınız.",
+    "WhatsApp “bu numara WhatsApp kullanmıyor” uyarısı verirse program birkaç saniye arayla en çok 3 kez kendiliğinden yeniden dener; numara yine bulunamazsa veli telefonunu kontrol etmenizi söyler.",
+    "Sohbette gönderilmemiş eski bir yazı kalmışsa program sizi uyarır; Hazırla'ya yeniden basınca mesaj iki kez yazılmaz."
+   ]
+  },
   {
    "surum": "3.94",
    "tarih": "2026-12-22",
@@ -800,8 +809,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.94/Hedef500.exe",
- "sha256": "5e33c562f3b56bdd98158e74abbbea7b40d54ae1858c68ddd0ed125e97d339d9",
- "boyut": 39467858,
- "imza": "dDiPNyUuDvijwaUT2gyVu_-gvbjgARKZJxW1xZ49Fps6sKqjpbnjTJSnZFfw3PHWHfi95XUMc8FerHIG_cOCCA=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.95/Hedef500.exe",
+ "sha256": "6143865ac92bc74ef2d034c62e081d45503f1cac98c9de912cef2c64605df73d",
+ "boyut": 39489143,
+ "imza": "v8lKUZPEt9QHUwboFXrvaZ1_Bb3lYaPrdmmsM_uO7wTPhshNGu-4JA3Vlum_jgi-8M4KUANSme8Oquh8QtaEDQ=="
 }
