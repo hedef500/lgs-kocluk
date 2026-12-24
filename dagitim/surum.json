@@ -1,8 +1,30 @@
 {
- "surum": "3.95",
- "tarih": "2026-12-23",
- "notlar": "• WhatsApp ile gönderim: dosyanın bazen eklenmemesi giderildi. Program artık velinin sohbetinin açıldığını ve mesajın yazıldığını görünce dosyayı ekler, eklendiğini de denetler. Gönder'e yine siz basarsınız.\n• WhatsApp “bu numara WhatsApp kullanmıyor” uyarısı verirse program birkaç saniye arayla en çok 3 kez kendiliğinden yeniden dener; numara yine bulunamazsa veli telefonunu kontrol etmenizi söyler.\n• Sohbette gönderilmemiş eski bir yazı kalmışsa program sizi uyarır; Hazırla'ya yeniden basınca mesaj iki kez yazılmaz.",
+ "surum": "3.96",
+ "tarih": "2026-12-24",
+ "notlar": "• Haftanın mesajı: Çalışma Programı'ndaki “Hafta Mesajı…” düğmesiyle öğrenciye o hafta için kısa bir mesaj yazabilirsiniz. Öğrenci mesajı telefonunda, programının üstünde görür. Aynı mesajı isterseniz soldaki sınıfın hepsine birden yazabilirsiniz.\n• Öğrenci telefonda çözdüğü sorunun yanına yanlış sayısını da yazabilir ve anlamadığı görevde “Anlamadım” düğmesine basabilir. İkisini de Kontrol Tablosu'nda ve Çalışma Programı'nda görürsünüz.\n• Öğrenci “anlamadım” dediyse ya da soruların en az yarısını yanlış yaptıysa görevi onaylasanız da konu bitmiş sayılmaz; Otomatik Program konuyu öne alır ve konu çalışmasıyla yeniden verir. Onaylayınca ekranda kısa bir not çıkar.\n• Dönem ortasında başlayan öğrenci bütün konulara baştan başlamaz: okulda daha önce işlenmiş konular soru çözümüyle yoklanır. Art arda iki denemede hatasız yapılan konu kendiliğinden “Tamamlandı” olur.\n• Denemeler sekmesinde “Hata Nedenleri…” düğmesi: her konudaki hatanın nedenini (bilgi eksiği, dikkat, süre) işaretleyebilirsiniz. Otomatik Program bilgi eksiğinde konu çalışmasıyla, ötekilerde soru çözümüyle başlar.\n• Çalışma Düzeni ve Otomatik Program'da “Her güne ayrı sayı vereceğim” kutusu: kursu olan güne az, boş güne çok etüt verebilirsiniz.\n• Otomatik Program bir haftayı yenilerken yapılmış görevler ve geçmiş günler yerinde kalır. Sınıfa toplu program, başka öğrenciye kopyalama ve toplu etüt ekleme, Toplu İşlemler menüsünden geri alınabilir.\n• Otomatik Program, sorularının yarısı hatalı olan konuda önce konu çalışması verir; LGS tekrar döneminde de okulda sınava az kala işlenecek konuları öne alır.\n• Haftalık İşaretleme, daha önce karar verdiğiniz bir günü değiştirmeden önce sorar. Sağ tıklayınca görevleri tek tek işaretleyebilir, “↶ Geri Al” ile son değişikliği geri alabilirsiniz.\n• Konu Takibi: bir konunun denemelere bakılarak “Tamamlandı” olması için artık en az 3 sorusunun hatasız yapılması gerekir. Denemelerde çıkıp hiç hata yapılmayan konuda “hatasız” yazar. Haftalar önce biten konu, tekrar görevi onaylanınca yeniden “Çalışılıyor” olmaz.\n• Gelişim Raporu'nun ilk sayfası artık özettir: değerlendirme ve koç görüşünüz başta, grafikler ve tablolar arkadadır.\n• PDF ya da Excel aktarırken adı sistemdeki bir öğrenciye çok benzeyen kişi sarı görünür; aynı öğrenci olup olmadığına siz karar verirsiniz.\n• Okunamayan ya da yanlış okunan belgeyi bildirirken örnek bir öğrencinin bilgilerini de yazabilirsiniz; sorun daha kolay bulunur. Öğrencinin adı gönderilmez, yalnızca belgedeki yeri işaretlenir.\n• Genel Çalışma Düzeni'nde kendi ayarı olan öğrencilerin listesine kaydırma çubuğu eklendi; aşağıda kaç öğrenci daha olduğu yazar.\n• Son yedeğin zamanı Ana Sayfa'da ve Ayarlar'da yazar.\n• Kullanım kılavuzu kısaldı: programı kullanmaya başlamak için iki sayfalık Hızlı Başlangıç bölümü yeter.",
  "gecmis": [
+  {
+   "surum": "3.96",
+   "tarih": "2026-12-24",
+   "maddeler": [
+    "Haftanın mesajı: Çalışma Programı'ndaki “Hafta Mesajı…” düğmesiyle öğrenciye o hafta için kısa bir mesaj yazabilirsiniz. Öğrenci mesajı telefonunda, programının üstünde görür. Aynı mesajı isterseniz soldaki sınıfın hepsine birden yazabilirsiniz.",
+    "Öğrenci telefonda çözdüğü sorunun yanına yanlış sayısını da yazabilir ve anlamadığı görevde “Anlamadım” düğmesine basabilir. İkisini de Kontrol Tablosu'nda ve Çalışma Programı'nda görürsünüz.",
+    "Öğrenci “anlamadım” dediyse ya da soruların en az yarısını yanlış yaptıysa görevi onaylasanız da konu bitmiş sayılmaz; Otomatik Program konuyu öne alır ve konu çalışmasıyla yeniden verir. Onaylayınca ekranda kısa bir not çıkar.",
+    "Dönem ortasında başlayan öğrenci bütün konulara baştan başlamaz: okulda daha önce işlenmiş konular soru çözümüyle yoklanır. Art arda iki denemede hatasız yapılan konu kendiliğinden “Tamamlandı” olur.",
+    "Denemeler sekmesinde “Hata Nedenleri…” düğmesi: her konudaki hatanın nedenini (bilgi eksiği, dikkat, süre) işaretleyebilirsiniz. Otomatik Program bilgi eksiğinde konu çalışmasıyla, ötekilerde soru çözümüyle başlar.",
+    "Çalışma Düzeni ve Otomatik Program'da “Her güne ayrı sayı vereceğim” kutusu: kursu olan güne az, boş güne çok etüt verebilirsiniz.",
+    "Otomatik Program bir haftayı yenilerken yapılmış görevler ve geçmiş günler yerinde kalır. Sınıfa toplu program, başka öğrenciye kopyalama ve toplu etüt ekleme, Toplu İşlemler menüsünden geri alınabilir.",
+    "Otomatik Program, sorularının yarısı hatalı olan konuda önce konu çalışması verir; LGS tekrar döneminde de okulda sınava az kala işlenecek konuları öne alır.",
+    "Haftalık İşaretleme, daha önce karar verdiğiniz bir günü değiştirmeden önce sorar. Sağ tıklayınca görevleri tek tek işaretleyebilir, “↶ Geri Al” ile son değişikliği geri alabilirsiniz.",
+    "Konu Takibi: bir konunun denemelere bakılarak “Tamamlandı” olması için artık en az 3 sorusunun hatasız yapılması gerekir. Denemelerde çıkıp hiç hata yapılmayan konuda “hatasız” yazar. Haftalar önce biten konu, tekrar görevi onaylanınca yeniden “Çalışılıyor” olmaz.",
+    "Gelişim Raporu'nun ilk sayfası artık özettir: değerlendirme ve koç görüşünüz başta, grafikler ve tablolar arkadadır.",
+    "PDF ya da Excel aktarırken adı sistemdeki bir öğrenciye çok benzeyen kişi sarı görünür; aynı öğrenci olup olmadığına siz karar verirsiniz.",
+    "Okunamayan ya da yanlış okunan belgeyi bildirirken örnek bir öğrencinin bilgilerini de yazabilirsiniz; sorun daha kolay bulunur. Öğrencinin adı gönderilmez, yalnızca belgedeki yeri işaretlenir.",
+    "Genel Çalışma Düzeni'nde kendi ayarı olan öğrencilerin listesine kaydırma çubuğu eklendi; aşağıda kaç öğrenci daha olduğu yazar.",
+    "Son yedeğin zamanı Ana Sayfa'da ve Ayarlar'da yazar.",
+    "Kullanım kılavuzu kısaldı: programı kullanmaya başlamak için iki sayfalık Hızlı Başlangıç bölümü yeter."
+   ]
+  },
   {
    "surum": "3.95",
    "tarih": "2026-12-23",
@@ -809,8 +831,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.95/Hedef500.exe",
- "sha256": "6143865ac92bc74ef2d034c62e081d45503f1cac98c9de912cef2c64605df73d",
- "boyut": 39489143,
- "imza": "v8lKUZPEt9QHUwboFXrvaZ1_Bb3lYaPrdmmsM_uO7wTPhshNGu-4JA3Vlum_jgi-8M4KUANSme8Oquh8QtaEDQ=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.96/Hedef500.exe",
+ "sha256": "addc93f6b3f3c46606030677d37fc1d962c973dafc23c6a46e201255e9024ed3",
+ "boyut": 38716820,
+ "imza": "wphIf3tnGq2R62fHfUnj6MEWJ_PWADzVrLls5AAYQWZ76my7XY3ETSWpHhOHLaI9uJMDCtYt-p_2vryXF9O3Bg=="
 }
