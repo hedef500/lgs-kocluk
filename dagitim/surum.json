@@ -1,8 +1,18 @@
 {
- "surum": "3.97",
+ "surum": "3.98",
  "tarih": "2026-12-25",
- "notlar": "• Belgeyi Tanıt: programın okuyamadığı deneme belgesini artık siz tanıtabilirsiniz. Örnek bir öğrencinin adına, sınıfına ve ders netlerine sayfanın üzerinde tıklarsınız; bütün öğrenciler ona göre okunur. O yayının sonraki belgeleri kendiliğinden tanınır.\n• Kazanımlar da tanıtılabilir: tablodaki bir kazanıma ve sonucuna tıklarsınız; her öğrencinin hangi konudan doğru, hangi konudan yanlış yaptığı okunur.\n• Yanlış okunan belgede aktarma penceresindeki “Yanlış mı okundu?” düğmesine basın: belgeyi tanıtabilir ya da geliştiriciye bildirebilirsiniz.\n• Haftanın mesajı, siz kaydeder kaydetmez öğrencinin sayfasına gider. Gönderdiğiniz haftanın programında yaptığınız değişiklikler de yaklaşık yarım dakika sonra kendiliğinden gider.\n• Öğrencinin telefonunda açık duran sayfa kendiliğinden yenilenir; yeni mesajı ve onaylarınızı görmek için sayfayı kapatıp açması gerekmez.\n• Haftanın mesajı öğrencinin sayfasında daha belirgin: koyu renkli ayrı bir kartta durur, yeni gelen mesajda “Yeni” yazar.\n• Onayladığınız görevde öğrenci “Anlamadım” işaretini artık değiştiremez.\n• Küçük pencerede Çalışma Programı tablosunun Durum sütunu artık kesilmiyor.\n• PDF okuma: şubesi yazılmamış (8-XX gibi) öğrenciler artık atlanmıyor. Ad yerinde sayı bulunan sayfada başlık yazısı öğrenci adı sanılmıyor.",
+ "notlar": "• Belgeyi Tanıt: kazanım tablosunu artık program kendisi arar. Bulamazsa kazanımların üstü sayfada sarı görünür; herhangi birine bir kez tıklamanız yeter, karşısındaki sonuca ayrıca tıklamanız gerekmez.\n• Aynı pencerede doğru, yanlış ve kazanımların ayrı yeri var. Program bunları bulduysa orada yazar ve sayfada yeşil çerçeveyle görünür; isterseniz ikisini de kendiniz gösterebilirsiniz.\n• Sınıf listesiyle başlayan belgede doğrudan ilk öğrenci sayfası açılır; kazanımlar o sayfalarda yazar.\n• Belgeyi tanıtırken önceki bir sınavın netlerini gösterirseniz ya da kazanımlar eksik kalacaksa program sizi uyarır.",
  "gecmis": [
+  {
+   "surum": "3.98",
+   "tarih": "2026-12-25",
+   "maddeler": [
+    "Belgeyi Tanıt: kazanım tablosunu artık program kendisi arar. Bulamazsa kazanımların üstü sayfada sarı görünür; herhangi birine bir kez tıklamanız yeter, karşısındaki sonuca ayrıca tıklamanız gerekmez.",
+    "Aynı pencerede doğru, yanlış ve kazanımların ayrı yeri var. Program bunları bulduysa orada yazar ve sayfada yeşil çerçeveyle görünür; isterseniz ikisini de kendiniz gösterebilirsiniz.",
+    "Sınıf listesiyle başlayan belgede doğrudan ilk öğrenci sayfası açılır; kazanımlar o sayfalarda yazar.",
+    "Belgeyi tanıtırken önceki bir sınavın netlerini gösterirseniz ya da kazanımlar eksik kalacaksa program sizi uyarır."
+   ]
+  },
   {
    "surum": "3.97",
    "tarih": "2026-12-25",
@@ -846,8 +856,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.97/Hedef500.exe",
- "sha256": "eefa95e96482612eb80631a06f9531759b1e62cb5b8d504fbac9272221883a6a",
- "boyut": 38919449,
- "imza": "uvbelZTPNyJFOAwY_q4qZ02JMczp0RmQRLW46yS4w2DgeqRAcNSJ5UMl7SDEXtgvRiohP0D5sMP_hZRgRuoQAw=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.98/Hedef500.exe",
+ "sha256": "be06687f89193b04b366b64c81af3524bb690e61b44bfbc19edff4565879ea19",
+ "boyut": 38966569,
+ "imza": "sJxy5eXrYhF6h6GD5jDyQfOME6NuFK3r10fgNBWPgvOxPZ_O7Y-kRI2WKYsoDoiCZXOEcC2-AQBIoKaa9WKdDQ=="
 }
