@@ -1,8 +1,23 @@
 {
- "surum": "3.96",
- "tarih": "2026-12-24",
- "notlar": "• Haftanın mesajı: Çalışma Programı'ndaki “Hafta Mesajı…” düğmesiyle öğrenciye o hafta için kısa bir mesaj yazabilirsiniz. Öğrenci mesajı telefonunda, programının üstünde görür. Aynı mesajı isterseniz soldaki sınıfın hepsine birden yazabilirsiniz.\n• Öğrenci telefonda çözdüğü sorunun yanına yanlış sayısını da yazabilir ve anlamadığı görevde “Anlamadım” düğmesine basabilir. İkisini de Kontrol Tablosu'nda ve Çalışma Programı'nda görürsünüz.\n• Öğrenci “anlamadım” dediyse ya da soruların en az yarısını yanlış yaptıysa görevi onaylasanız da konu bitmiş sayılmaz; Otomatik Program konuyu öne alır ve konu çalışmasıyla yeniden verir. Onaylayınca ekranda kısa bir not çıkar.\n• Dönem ortasında başlayan öğrenci bütün konulara baştan başlamaz: okulda daha önce işlenmiş konular soru çözümüyle yoklanır. Art arda iki denemede hatasız yapılan konu kendiliğinden “Tamamlandı” olur.\n• Denemeler sekmesinde “Hata Nedenleri…” düğmesi: her konudaki hatanın nedenini (bilgi eksiği, dikkat, süre) işaretleyebilirsiniz. Otomatik Program bilgi eksiğinde konu çalışmasıyla, ötekilerde soru çözümüyle başlar.\n• Çalışma Düzeni ve Otomatik Program'da “Her güne ayrı sayı vereceğim” kutusu: kursu olan güne az, boş güne çok etüt verebilirsiniz.\n• Otomatik Program bir haftayı yenilerken yapılmış görevler ve geçmiş günler yerinde kalır. Sınıfa toplu program, başka öğrenciye kopyalama ve toplu etüt ekleme, Toplu İşlemler menüsünden geri alınabilir.\n• Otomatik Program, sorularının yarısı hatalı olan konuda önce konu çalışması verir; LGS tekrar döneminde de okulda sınava az kala işlenecek konuları öne alır.\n• Haftalık İşaretleme, daha önce karar verdiğiniz bir günü değiştirmeden önce sorar. Sağ tıklayınca görevleri tek tek işaretleyebilir, “↶ Geri Al” ile son değişikliği geri alabilirsiniz.\n• Konu Takibi: bir konunun denemelere bakılarak “Tamamlandı” olması için artık en az 3 sorusunun hatasız yapılması gerekir. Denemelerde çıkıp hiç hata yapılmayan konuda “hatasız” yazar. Haftalar önce biten konu, tekrar görevi onaylanınca yeniden “Çalışılıyor” olmaz.\n• Gelişim Raporu'nun ilk sayfası artık özettir: değerlendirme ve koç görüşünüz başta, grafikler ve tablolar arkadadır.\n• PDF ya da Excel aktarırken adı sistemdeki bir öğrenciye çok benzeyen kişi sarı görünür; aynı öğrenci olup olmadığına siz karar verirsiniz.\n• Okunamayan ya da yanlış okunan belgeyi bildirirken örnek bir öğrencinin bilgilerini de yazabilirsiniz; sorun daha kolay bulunur. Öğrencinin adı gönderilmez, yalnızca belgedeki yeri işaretlenir.\n• Genel Çalışma Düzeni'nde kendi ayarı olan öğrencilerin listesine kaydırma çubuğu eklendi; aşağıda kaç öğrenci daha olduğu yazar.\n• Son yedeğin zamanı Ana Sayfa'da ve Ayarlar'da yazar.\n• Kullanım kılavuzu kısaldı: programı kullanmaya başlamak için iki sayfalık Hızlı Başlangıç bölümü yeter.",
+ "surum": "3.97",
+ "tarih": "2026-12-25",
+ "notlar": "• Belgeyi Tanıt: programın okuyamadığı deneme belgesini artık siz tanıtabilirsiniz. Örnek bir öğrencinin adına, sınıfına ve ders netlerine sayfanın üzerinde tıklarsınız; bütün öğrenciler ona göre okunur. O yayının sonraki belgeleri kendiliğinden tanınır.\n• Kazanımlar da tanıtılabilir: tablodaki bir kazanıma ve sonucuna tıklarsınız; her öğrencinin hangi konudan doğru, hangi konudan yanlış yaptığı okunur.\n• Yanlış okunan belgede aktarma penceresindeki “Yanlış mı okundu?” düğmesine basın: belgeyi tanıtabilir ya da geliştiriciye bildirebilirsiniz.\n• Haftanın mesajı, siz kaydeder kaydetmez öğrencinin sayfasına gider. Gönderdiğiniz haftanın programında yaptığınız değişiklikler de yaklaşık yarım dakika sonra kendiliğinden gider.\n• Öğrencinin telefonunda açık duran sayfa kendiliğinden yenilenir; yeni mesajı ve onaylarınızı görmek için sayfayı kapatıp açması gerekmez.\n• Haftanın mesajı öğrencinin sayfasında daha belirgin: koyu renkli ayrı bir kartta durur, yeni gelen mesajda “Yeni” yazar.\n• Onayladığınız görevde öğrenci “Anlamadım” işaretini artık değiştiremez.\n• Küçük pencerede Çalışma Programı tablosunun Durum sütunu artık kesilmiyor.\n• PDF okuma: şubesi yazılmamış (8-XX gibi) öğrenciler artık atlanmıyor. Ad yerinde sayı bulunan sayfada başlık yazısı öğrenci adı sanılmıyor.",
  "gecmis": [
+  {
+   "surum": "3.97",
+   "tarih": "2026-12-25",
+   "maddeler": [
+    "Belgeyi Tanıt: programın okuyamadığı deneme belgesini artık siz tanıtabilirsiniz. Örnek bir öğrencinin adına, sınıfına ve ders netlerine sayfanın üzerinde tıklarsınız; bütün öğrenciler ona göre okunur. O yayının sonraki belgeleri kendiliğinden tanınır.",
+    "Kazanımlar da tanıtılabilir: tablodaki bir kazanıma ve sonucuna tıklarsınız; her öğrencinin hangi konudan doğru, hangi konudan yanlış yaptığı okunur.",
+    "Yanlış okunan belgede aktarma penceresindeki “Yanlış mı okundu?” düğmesine basın: belgeyi tanıtabilir ya da geliştiriciye bildirebilirsiniz.",
+    "Haftanın mesajı, siz kaydeder kaydetmez öğrencinin sayfasına gider. Gönderdiğiniz haftanın programında yaptığınız değişiklikler de yaklaşık yarım dakika sonra kendiliğinden gider.",
+    "Öğrencinin telefonunda açık duran sayfa kendiliğinden yenilenir; yeni mesajı ve onaylarınızı görmek için sayfayı kapatıp açması gerekmez.",
+    "Haftanın mesajı öğrencinin sayfasında daha belirgin: koyu renkli ayrı bir kartta durur, yeni gelen mesajda “Yeni” yazar.",
+    "Onayladığınız görevde öğrenci “Anlamadım” işaretini artık değiştiremez.",
+    "Küçük pencerede Çalışma Programı tablosunun Durum sütunu artık kesilmiyor.",
+    "PDF okuma: şubesi yazılmamış (8-XX gibi) öğrenciler artık atlanmıyor. Ad yerinde sayı bulunan sayfada başlık yazısı öğrenci adı sanılmıyor."
+   ]
+  },
   {
    "surum": "3.96",
    "tarih": "2026-12-24",
@@ -831,8 +846,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.96/Hedef500.exe",
- "sha256": "addc93f6b3f3c46606030677d37fc1d962c973dafc23c6a46e201255e9024ed3",
- "boyut": 38716820,
- "imza": "wphIf3tnGq2R62fHfUnj6MEWJ_PWADzVrLls5AAYQWZ76my7XY3ETSWpHhOHLaI9uJMDCtYt-p_2vryXF9O3Bg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.97/Hedef500.exe",
+ "sha256": "eefa95e96482612eb80631a06f9531759b1e62cb5b8d504fbac9272221883a6a",
+ "boyut": 38919449,
+ "imza": "uvbelZTPNyJFOAwY_q4qZ02JMczp0RmQRLW46yS4w2DgeqRAcNSJ5UMl7SDEXtgvRiohP0D5sMP_hZRgRuoQAw=="
 }
