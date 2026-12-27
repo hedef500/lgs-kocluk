@@ -1,14 +1,26 @@
 {
- "surum": "3.99",
- "tarih": "2026-12-26",
- "notlar": "• PDF okuma: kazanım tablosu yan yana iki sütunda yazılmış karnelerde kazanımlar artık doğru derse işlenir (Fen'de EBOB - EKOK görünmez). Böyle bir karneyi daha önce aktardıysanız aynı PDF'i yeniden aktarın: eski kaydın yerine geçer, deneme iki kez sayılmaz.\n• Belgede iki adından biri yazılmamış öğrenci (“Zeynep Su Örnek” yerine “Su Örnek”) artık yeni öğrenci sanılmaz, size sorulur. Daha önce ikinci kez kaydedilmiş öğrencileri Toplu İşlemler → Mükerrer Kayıtları Bul… gösterir.\n• Belgeyi Tanıt: kazanım kodunun ayrı bir sütunda yazdığı tablolar da tanınır.\n• Belgede yazıyla yazılmış sınav tarihi (“17 Aralık 2026”) kendiliğinden gelir.\n• Tanıttığınız yayını aktarma penceresindeki “Geliştiriciye Bildir…” düğmesiyle bildirebilirsiniz; sonraki sürümlere eklenebilir. Öğrenci ve okul adları gizlenir.\n• Öğrencinin telefonunda “Anlamadım” düğmesinin yerine, görev işaretlenince “Bu konuyu anladın mı?” diye sorulur.",
+ "surum": "4.00",
+ "tarih": "2026-12-27",
+ "notlar": "• Uzun süren işlerde (PDF aktarma, raporlar, toplu program, yedekten dönme) o an ne yapıldığını ve geçen süreyi gösteren bir pencere açılır.\n• Konu durumları görevin yapıldığı güne göre belirlenir; onayı denemeden önce de sonra da verebilirsiniz. Güncellemeden sonraki ilk açılışta son haftaların konuları buna göre bir kez yenilenir, değişenler size gösterilir.\n• Bir denemeyi sildiğinizde, düzelttiğinizde ya da iki öğrenci kaydını birleştirdiğinizde konu durumları kendiliğinden güncellenir.\n• Yedekten döndüğünüzde, o yedekten sonra verdiğiniz onay ve retler öğrencinin sayfasından yeniden alınır; önce size sorulur.\n• Konu Takibi'nde sizin verdiğiniz “Tekrar Gerekli” korunur; konu, bundan sonraki görev ve denemelerle ilerler.\n• Çok öğrencili listelerde ekranlar daha hızlı açılır.",
  "gecmis": [
+  {
+   "surum": "4.00",
+   "tarih": "2026-12-27",
+   "maddeler": [
+    "Uzun süren işlerde (PDF aktarma, raporlar, toplu program, yedekten dönme) o an ne yapıldığını ve geçen süreyi gösteren bir pencere açılır.",
+    "Konu durumları görevin yapıldığı güne göre belirlenir; onayı denemeden önce de sonra da verebilirsiniz. Güncellemeden sonraki ilk açılışta son haftaların konuları buna göre bir kez yenilenir, değişenler size gösterilir.",
+    "Bir denemeyi sildiğinizde, düzelttiğinizde ya da iki öğrenci kaydını birleştirdiğinizde konu durumları kendiliğinden güncellenir.",
+    "Yedekten döndüğünüzde, o yedekten sonra verdiğiniz onay ve retler öğrencinin sayfasından yeniden alınır; önce size sorulur.",
+    "Konu Takibi'nde sizin verdiğiniz “Tekrar Gerekli” korunur; konu, bundan sonraki görev ve denemelerle ilerler.",
+    "Çok öğrencili listelerde ekranlar daha hızlı açılır."
+   ]
+  },
   {
    "surum": "3.99",
    "tarih": "2026-12-26",
    "maddeler": [
-    "PDF okuma: kazanım tablosu yan yana iki sütunda yazılmış karnelerde kazanımlar artık doğru derse işlenir (Fen'de EBOB - EKOK görünmez). Böyle bir karneyi daha önce aktardıysanız aynı PDF'i yeniden aktarın: eski kaydın yerine geçer, deneme iki kez sayılmaz.",
-    "Belgede iki adından biri yazılmamış öğrenci (“Zeynep Su Örnek” yerine “Su Örnek”) artık yeni öğrenci sanılmaz, size sorulur. Daha önce ikinci kez kaydedilmiş öğrencileri Toplu İşlemler → Mükerrer Kayıtları Bul… gösterir.",
+    "Kazanım tablosu yan yana iki sütunda yazılmış karneler de okunur. Böyle bir karneyi daha önce aktardıysanız aynı PDF'i yeniden aktarın: eski kaydın yerine geçer, deneme iki kez sayılmaz.",
+    "Belgede iki adından biri yazılmamış öğrenciyi (“Zeynep Su Örnek” yerine “Su Örnek”) program size sorar. Listede iki kaydı olan öğrencileri Toplu İşlemler → Mükerrer Kayıtları Bul… gösterir.",
     "Belgeyi Tanıt: kazanım kodunun ayrı bir sütunda yazdığı tablolar da tanınır.",
     "Belgede yazıyla yazılmış sınav tarihi (“17 Aralık 2026”) kendiliğinden gelir.",
     "Tanıttığınız yayını aktarma penceresindeki “Geliştiriciye Bildir…” düğmesiyle bildirebilirsiniz; sonraki sürümlere eklenebilir. Öğrenci ve okul adları gizlenir.",
@@ -29,15 +41,15 @@
    "surum": "3.97",
    "tarih": "2026-12-25",
    "maddeler": [
-    "Belgeyi Tanıt: programın okuyamadığı deneme belgesini artık siz tanıtabilirsiniz. Örnek bir öğrencinin adına, sınıfına ve ders netlerine sayfanın üzerinde tıklarsınız; bütün öğrenciler ona göre okunur. O yayının sonraki belgeleri kendiliğinden tanınır.",
+    "Belgeyi Tanıt: programın henüz tanımadığı bir yayının deneme belgesini siz tanıtabilirsiniz. Örnek bir öğrencinin adına, sınıfına ve ders netlerine sayfanın üzerinde tıklarsınız; bütün öğrenciler ona göre okunur. O yayının sonraki belgeleri kendiliğinden tanınır.",
     "Kazanımlar da tanıtılabilir: tablodaki bir kazanıma ve sonucuna tıklarsınız; her öğrencinin hangi konudan doğru, hangi konudan yanlış yaptığı okunur.",
-    "Yanlış okunan belgede aktarma penceresindeki “Yanlış mı okundu?” düğmesine basın: belgeyi tanıtabilir ya da geliştiriciye bildirebilirsiniz.",
+    "Aktarma penceresindeki “Yanlış mı okundu?” düğmesiyle belgeyi tanıtabilir ya da geliştiriciye bildirebilirsiniz.",
     "Haftanın mesajı, siz kaydeder kaydetmez öğrencinin sayfasına gider. Gönderdiğiniz haftanın programında yaptığınız değişiklikler de yaklaşık yarım dakika sonra kendiliğinden gider.",
     "Öğrencinin telefonunda açık duran sayfa kendiliğinden yenilenir; yeni mesajı ve onaylarınızı görmek için sayfayı kapatıp açması gerekmez.",
     "Haftanın mesajı öğrencinin sayfasında daha belirgin: koyu renkli ayrı bir kartta durur, yeni gelen mesajda “Yeni” yazar.",
     "Onayladığınız görevde öğrenci “Anlamadım” işaretini artık değiştiremez.",
-    "Küçük pencerede Çalışma Programı tablosunun Durum sütunu artık kesilmiyor.",
-    "PDF okuma: şubesi yazılmamış (8-XX gibi) öğrenciler artık atlanmıyor. Ad yerinde sayı bulunan sayfada başlık yazısı öğrenci adı sanılmıyor."
+    "Küçük pencerede Çalışma Programı tablosunun Durum sütunu tam görünür.",
+    "PDF okuma: şubesi yazılmamış (8-XX gibi) öğrenciler de okunur."
    ]
   },
   {
@@ -53,10 +65,10 @@
     "Otomatik Program bir haftayı yenilerken yapılmış görevler ve geçmiş günler yerinde kalır. Sınıfa toplu program, başka öğrenciye kopyalama ve toplu etüt ekleme, Toplu İşlemler menüsünden geri alınabilir.",
     "Otomatik Program, sorularının yarısı hatalı olan konuda önce konu çalışması verir; LGS tekrar döneminde de okulda sınava az kala işlenecek konuları öne alır.",
     "Haftalık İşaretleme, daha önce karar verdiğiniz bir günü değiştirmeden önce sorar. Sağ tıklayınca görevleri tek tek işaretleyebilir, “↶ Geri Al” ile son değişikliği geri alabilirsiniz.",
-    "Konu Takibi: bir konunun denemelere bakılarak “Tamamlandı” olması için artık en az 3 sorusunun hatasız yapılması gerekir. Denemelerde çıkıp hiç hata yapılmayan konuda “hatasız” yazar. Haftalar önce biten konu, tekrar görevi onaylanınca yeniden “Çalışılıyor” olmaz.",
+    "Konu Takibi: bir konunun denemelere bakılarak “Tamamlandı” olması için en az 3 sorusunun hatasız yapılması gerekir. Denemelerde çıkıp hiç hata yapılmayan konuda “hatasız” yazar. Haftalar önce biten konu, tekrar görevi onaylanınca da “Tamamlandı” kalır.",
     "Gelişim Raporu'nun ilk sayfası artık özettir: değerlendirme ve koç görüşünüz başta, grafikler ve tablolar arkadadır.",
     "PDF ya da Excel aktarırken adı sistemdeki bir öğrenciye çok benzeyen kişi sarı görünür; aynı öğrenci olup olmadığına siz karar verirsiniz.",
-    "Okunamayan ya da yanlış okunan belgeyi bildirirken örnek bir öğrencinin bilgilerini de yazabilirsiniz; sorun daha kolay bulunur. Öğrencinin adı gönderilmez, yalnızca belgedeki yeri işaretlenir.",
+    "Belgeyi geliştiriciye bildirirken örnek bir öğrencinin bilgilerini de yazabilirsiniz; belge daha kolay incelenir. Öğrencinin adı gönderilmez, yalnızca belgedeki yeri işaretlenir.",
     "Genel Çalışma Düzeni'nde kendi ayarı olan öğrencilerin listesine kaydırma çubuğu eklendi; aşağıda kaç öğrenci daha olduğu yazar.",
     "Son yedeğin zamanı Ana Sayfa'da ve Ayarlar'da yazar.",
     "Kullanım kılavuzu kısaldı: programı kullanmaya başlamak için iki sayfalık Hızlı Başlangıç bölümü yeter."
@@ -66,7 +78,7 @@
    "surum": "3.95",
    "tarih": "2026-12-23",
    "maddeler": [
-    "WhatsApp ile gönderim: dosyanın bazen eklenmemesi giderildi. Program artık velinin sohbetinin açıldığını ve mesajın yazıldığını görünce dosyayı ekler, eklendiğini de denetler. Gönder'e yine siz basarsınız.",
+    "WhatsApp ile gönderim: program, velinin sohbetinin açıldığını ve mesajın yazıldığını görünce dosyayı ekler, eklendiğini de denetler. Gönder'e yine siz basarsınız.",
     "WhatsApp “bu numara WhatsApp kullanmıyor” uyarısı verirse program birkaç saniye arayla en çok 3 kez kendiliğinden yeniden dener; numara yine bulunamazsa veli telefonunu kontrol etmenizi söyler.",
     "Sohbette gönderilmemiş eski bir yazı kalmışsa program sizi uyarır; Hazırla'ya yeniden basınca mesaj iki kez yazılmaz."
    ]
@@ -85,18 +97,18 @@
    "maddeler": [
     "Program Takibi artık PDF olarak alınabilir ve doğrudan yazdırılabilir: pencerenin sağ altındaki “PDF” ve “Yazdır…” düğmeleri ekrandaki listeyi seçtiğiniz hafta, sınıf ve sıralamayla hazırlar. Programı hazır olup gönderilmemiş öğrencilerin tam listesi en altta yazar.",
     "Öğrenci listesinde gösterilecek bilgiyi ve sıralamayı artık siz seçiyorsunuz: yanında ▾ olan sütun başlığına tıklayın. Seçiminiz hatırlanır.",
-    "Küçük ekranda ya da listede çok uzun adlı bir öğrenci varken Ana Sayfa'daki yazılar ve düğmeler artık kesilmez."
+    "Küçük ekranda ve uzun adlı öğrencilerde Ana Sayfa'daki yazılar ve düğmeler tam görünür."
    ]
   },
   {
    "surum": "3.92",
    "tarih": "2026-12-22",
    "maddeler": [
-    "Otomatik programda öncelikler artık bir koçun baktığı gibi belirleniyor. Önceden iki hata yetiyordu ve çok fazla konu 1. öncelik oluyordu. Şimdi konudan kaç soru çıktığına ve öğrencinin o dersteki kendi durumuna da bakılır; tek bir hata konuyu 1. öncelik yapmaz.",
+    "Otomatik programda öncelikler bir koçun baktığı gibi belirlenir: konudan kaç soru çıktığına ve öğrencinin o dersteki kendi durumuna da bakılır; tek bir hata konuyu 1. öncelik yapmaz.",
     "Aynı anda Türkçe, Matematik ve Fen'de en çok 3, öteki derslerde en çok 2 konu 1. öncelik olur: en çok soru kaybettiren konular. Biri tamamlanınca sıradaki yükselir.",
     "Sizin elle “Tekrar Gerekli” dediğiniz konu eskisi gibi her zaman 1. önceliktir. Hazırladığınız programlar değişmez; yeni kural bundan sonra oluşturacağınız otomatik programlarda geçerlidir.",
     "Görevin gerekçesinde artık soru sayısı da yazar (ör. “son 3 denemede 12 soruda 5 hata”).",
-    "Sürükle-Bırak panosu: pencere daraltılınca üstteki düğmeler ve görev kartlarının yazıları artık kesilmez."
+    "Sürükle-Bırak panosu: pencere daraltılınca da üstteki düğmeler ve görev kartlarının yazıları tam görünür."
    ]
   },
   {
@@ -105,8 +117,7 @@
    "maddeler": [
     "Program Takibi: listeyi artık “En çok tamamlayan üstte” diye de sıralayabilirsiniz. Onayladığınız görevlerin oranı en yüksek olan öğrenci en üstte görünür; seçiminiz hatırlanır.",
     "Öğrenci arama: “irem”, “isik”, “cagri” gibi küçük harfle ya da Türkçe harf kullanmadan yazsanız da öğrenci bulunur.",
-    "Küçük ekranda ve daraltılmış pencerede sekme adları, öğrenci adı ve düğmeler artık kesilmez: yazılar kısalır, sığmayan düğmeler alt satıra iner.",
-    "Yedekten geri yükledikten sonra öğrencinin eski bir işareti yeni bir görevde görünebiliyordu; düzeltildi."
+    "Küçük ekranda ve daraltılmış pencerede sekme adları, öğrenci adı ve düğmeler pencereye uyar: yazılar kısalır, sığmayan düğmeler alt satıra iner."
    ]
   },
   {
@@ -129,7 +140,7 @@
    "surum": "3.88",
    "tarih": "2026-12-21",
    "maddeler": [
-    "Bilgisayar değiştirdiğinizde öğrenci mesajları ve işaretleri artık yalnızca yeni bilgisayarınıza gelir. Önceden eski bilgisayar açık kalırsa mesajları o alıyor, yeni bilgisayara gelmiyordu."
+    "Bilgisayar değiştirdiğinizde öğrenci mesajları ve işaretleri yalnızca yeni bilgisayarınıza gelir."
    ]
   },
   {
@@ -139,7 +150,7 @@
     "Öğrencinin size telefondan yazdıkları artık “öğrenci mesajı” diye geçer (Mesajları Oku, Öğrenci mesajları (N)); Öğrenci Düzenle penceresindeki kendi “Notlar” alanınızla karışmaz.",
     "Öğrenci mesajları penceresi her seferinde tek bir haftayı gösterir; aylar geçse de liste uzamaz. Üstteki “◀ Önceki hafta / Sonraki hafta ▶” düğmeleri yalnızca mesaj olan haftalara gider.",
     "Yalnızca gösterilen haftanın yeni mesajları okundu sayılır. Başka bir haftada okunmamış mesaj kalmışsa pencerenin altında turuncu uyarı çıkar; “O haftaya git” o haftayı açar.",
-    "Mesaj penceresi küçültülünce uzun mesajların sağ ucu kesiliyordu; satırlar artık pencere genişliğine göre kırılır."
+    "Mesaj penceresinde uzun mesajlar pencerenin genişliğine göre satırlara bölünür."
    ]
   },
   {
@@ -147,8 +158,8 @@
    "tarih": "2026-12-19",
    "maddeler": [
     "Program her açılışta tam ekran açılır. Pencerenin sağ üstündeki “önceki boyut” düğmesiyle ekrana sığan ortalanmış boyuta dönebilirsiniz.",
-    "Sol öğrenci listesi: zil işaretli uzun adlar (ör. %125 ekran ölçeğinde) sağdan kesiliyordu; ad sütunu artık en uzun ada göre genişler. Sütuna sığmayacak kadar uzun bir adın tamamı, fare üzerine gelince görünür.",
-    "Kontrol Tablosu: ekran ölçeği %125 ya da %150 olan bilgisayarlarda görev kartlarındaki uzun konu adları ve “geç gönderdi (gün saat)” yazısı karttan taşıp kesiliyordu; düzeltildi. Tarih ve saat artık hep aynı satırdadır."
+    "Sol öğrenci listesinde ad sütunu en uzun ada göre genişler. Sütuna sığmayacak kadar uzun bir adın tamamı, fare üzerine gelince görünür.",
+    "Kontrol Tablosu: görev kartları büyük ekran ölçeklerine (%125, %150) uyar; tarih ve saat hep aynı satırdadır."
    ]
   },
   {
@@ -160,15 +171,14 @@
     "Geniş ekranda Genel Bakış satırları iki sütuna dizilir; grafiğe daha çok yer kalır. Küçük ekranda açıklama satırları gizlenir.",
     "Öğrencinin adının altındaki bilgi satırında “Öğrenci notları (N)” bağlantısı: okunmuş notlara da her zaman ulaşabilirsiniz.",
     "Öğrencinin telefon sayfası: üstte haftalık ilerleme çubuğu (görev ve çözülen soru sayısı), LGS'ye kalan gün (Ayarlar'daki LGS tarihinden), sayfa açılınca bugünün kartına gitme, günün bütün görevleri bitince tebrik mesajı.",
-    "Öğrenci soru hedefinin altında bir sayıyla işaretlerse telefonda “5 soru eksik” uyarısı çıkar; o gün için tebrik mesajı gösterilmez. Onayı yine siz verirsiniz.",
-    "Hedefe birkaç puan kalan öğrencide Genel Bakış ve Gelişim Raporu'ndaki hedef cümlesi düzeltildi (önceden “0,0 net artış” yazıyordu)."
+    "Öğrenci soru hedefinin altında bir sayıyla işaretlerse telefonda “5 soru eksik” uyarısı çıkar; o gün için tebrik mesajı gösterilmez. Onayı yine siz verirsiniz."
    ]
   },
   {
    "surum": "3.84",
    "tarih": "2026-12-19",
    "maddeler": [
-    "Öğrencinin gönderdiği notların hepsi tek pencerede: notlar gün gün sıralanır (en eski üstte, en yeni altta) ve her notun üstünde günü, tarihi ve saati yazar (ör. “Salı 15.12.2026 · saat 19:15”). Önceden her tıklamada yalnızca bir günün notları açılıyordu.",
+    "Öğrencinin gönderdiği notların hepsi tek pencerede: notlar gün gün sıralanır (en eski üstte, en yeni altta) ve her notun üstünde günü, tarihi ve saati yazar (ör. “Salı 15.12.2026 · saat 19:15”).",
     "Tıkladığınız günün notları lacivert başlıklı, çerçeveli bir kümede pencerenin ortasında gösterilir; yeni gelen notların yanında turuncu “YENİ” yazar. Pencere açılınca öğrencinin bütün yeni notları okundu sayılır.",
     "Turuncu not şeridindeki düğmenin adı “Notları Oku” oldu."
    ]
@@ -177,7 +187,7 @@
    "surum": "3.83",
    "tarih": "2026-12-16",
    "maddeler": [
-    "Mobese sınav sonuç belgelerinde her öğrencinin kendi LGS puanı okunuyor. Önceki sürümler bütün öğrencilere sınavın genel puan ortalamasını yazıyordu. Bu belgeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın; puanlar düzelir.",
+    "Mobese sınav sonuç belgelerinde her öğrencinin kendi LGS puanı okunur. Bu belgeyi daha önce aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın; puanlar yenilenir.",
     "Sözel ve sayısal kâğıdı art arda iki ayrı sayfada basılmış öğrencilerin puanı da iki bölüm birlikte hesaplanır."
    ]
   },
@@ -185,10 +195,10 @@
    "surum": "3.82",
    "tarih": "2026-12-16",
    "maddeler": [
-    "ÖZDEBİR (AKBİM) sınav sonuç belgeleri artık okunuyor: öğrencinin adı, şubesi, numarası, puanı ve bütün derslerin kazanımları aktarılır. Önceki sürümler bu belgede kazanımları bulamıyor, netleri de yanlış derse yazabiliyordu. Bu denemeyi önceki sürümle aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın.",
-    "Sözel ve sayısal kâğıdı ayrı okunmuş öğrencilerde deneme puanı artık iki bölüm birlikte hesaplanır (önceden yalnızca bir bölümün puanı alınıyordu). Yayının puan hesabı belgeden kesin olarak çıkarılabiliyorsa uygulanır.",
-    "Şube sütunu olan puan sıralı listelerde şube harfi öğrencinin adına karışmıyor; ders sırası sütunların yerinden bulunuyor.",
-    "Kazanımlar konulara daha doğru bağlanıyor: “Örtülü anlam”, “Geçiş ve bağlantı ifadeleri”, “Osmanlı Devleti'nin savaştığı cepheler” gibi başlıklar eklendi."
+    "ÖZDEBİR (AKBİM) sınav sonuç belgeleri okunur: öğrencinin adı, şubesi, numarası, puanı ve bütün derslerin kazanımları aktarılır. Bu belgeyi daha önce aktardıysanız aynı deneme adı ve tarihiyle yeniden aktarın; sonuçlar yenilenir.",
+    "Sözel ve sayısal kâğıdı ayrı okunmuş öğrencilerde deneme puanı iki bölüm birlikte hesaplanır. Yayının puan hesabı belgeden kesin olarak çıkarılabiliyorsa uygulanır.",
+    "Şube sütunu olan puan sıralı listeler de okunur; ders sırası sütunların yerinden bulunur.",
+    "Kazanım eşleştirmesine “Örtülü anlam”, “Geçiş ve bağlantı ifadeleri”, “Osmanlı Devleti'nin savaştığı cepheler” gibi başlıklar eklendi."
    ]
   },
   {
@@ -214,7 +224,7 @@
    "maddeler": [
     "QR bağlantısını yenileme: öğrencinin QR kodu ya da bağlantısı başkasının eline geçtiyse Çalışma Programı → Diğer ▾ → “QR Bağlantısı…” penceresinden eskisini kapatabilirsiniz. Eski QR'ı açan kişi programı göremez, görev ya da not gönderemez. Öğrenciye programı yeniden göndermeniz gerekir.",
     "Cihaz sayısı uyarısı: bir öğrencinin görevleri son 7 günde 3 ya da daha çok ayrı telefon ve bilgisayardan gönderildiyse öğrenciyi seçince sarı şeritte yazar. Olağansa “Sorun Yok, Uyarma” ile kapatabilirsiniz.",
-    "Küçük ekranlarda öğrencinin adının altındaki bilgiler ve turuncu şeritlerin yazısı artık düğmelerin altında kalmıyor.",
+    "Küçük ekranlarda öğrencinin adının altındaki bilgiler ve turuncu şeritlerin yazısı tam görünür.",
     "Öğrenci sayfası: daha önce açılmış program internet yokken de açılır."
    ]
   },
@@ -226,7 +236,7 @@
     "Öğrencinin yazdığı soru sayısı, siz onaylamadan hiçbir toplama ve rapora girmez. Bu kural geçmiş haftalar için de geçerlidir: onaylamadığınız eski görevlerin soruları toplamdan düşer, onaylayınca geri gelir.",
     "Öğrenci hiç soru çözmediyse 0 yazıp gönderebilir. Görev gri görünür; “Yapılmadı” düğmesiyle kapatınca beklemeden çıkar ama tamamlanmış sayılmaz.",
     "Geç gönderilen görevler turuncu oldu (kırmızı artık reddedilen görevler için). “Tümünü Onayla” 0 soru gönderilenleri atlar.",
-    "Geri Al, sonradan verdiğiniz onay ve ret kararlarını silmez."
+    "Geri Al kullandığınızda sonradan verdiğiniz onay ve ret kararları korunur."
    ]
   },
   {
@@ -248,7 +258,7 @@
     "Denemeleri Yönet'te denemenin yayın / kurum yazısı da değiştirilebilir (Adı / Tarihi / Yayını Değiştir…); değişiklik o denemeye giren bütün öğrencilerde birden yapılır.",
     "Sınıf Net Listesi'nde her satırda öğrencinin son denemesinin tarihi yazar (öğrenciler farklı denemelere girebilir). İsterseniz pencerede “Seçtiğim deneme” ile bir denemeyi seçip sınıfı aynı sınav üzerinden karşılaştırabilirsiniz: girmeyenler sonda gri “girmedi” yazar ve ortalamaya katılmaz.",
     "Sınıf Raporu'nda son netin yanında o denemenin tarihi yazar.",
-    "PDF aktarmada şube ortalamaları, şube / kurum karnesi, ilçe sıralı liste ve birleştirilmiş karne gibi öğrenci sonucu içermeyen belgeler artık nedeni yazılarak reddedilir (okul adları öğrenci sanılmaz)."
+    "PDF aktarmada şube ortalamaları, şube / kurum karnesi, ilçe sıralı liste ve birleştirilmiş karne gibi öğrenci sonucu içermeyen bir belge seçilirse program bunu nedeniyle yazar."
    ]
   },
   {
@@ -258,21 +268,21 @@
     "Öğrenci kendi sayfasında çözdüğü soru sayısını 0 yazarsa görevi işaretleyemez; 0 soru ile gelen işaretler de “yaptım” sayılmaz.",
     "Öğrencinin geç gönderdiği işaretler ayrı renkte: Kontrol Tablosu'nda kart açık kırmızı ve gönderme zamanı yazar, Çalışma Programı'nda satır kırmızı ve “• geç”. Görev gününden sonraki günün sonuna kadar yapılan işaret zamanında sayılır (gece geç saate kadar çalışan öğrenci geç görünmez).",
     "Sonradan eklenen öğrenci için eski deneme PDF'ini yeniden aktarırken program belgenin hangi kayıtlı deneme olduğunu tanır: ad, tarih ve yayın o denemeden dolar; listede kimde kayıtlı olduğu yazar ve “Eksik Öğrencileri Seç” yalnız eksikleri seçer. Böylece öğrenci aynı denemeye girer, ayrı bir deneme açılmaz.",
-    "Aynı belgenin farklı adla ikinci kez aktarılması uyarısı artık 1–2 öğrencili koçlarda da çalışır."
+    "Aynı belge farklı adla ikinci kez aktarılırken çıkan uyarı 1–2 öğrencili koçlarda da görünür."
    ]
   },
   {
    "surum": "3.74",
    "tarih": "2026-12-06",
    "maddeler": [
-    "Fareyle üzerine gelince çıkan açıklamalar (ders grafikleri, ders gelişim penceresi, öğrenci listesi, program panosu) artık ekranın dışına taşmaz: sağa sığmazsa farenin soluna, alta sığmazsa üstüne açılır."
+    "Fareyle üzerine gelince çıkan açıklamalar (ders grafikleri, ders gelişim penceresi, öğrenci listesi, program panosu) ekrana sığacak yerde açılır: sağa sığmazsa farenin soluna, alta sığmazsa üstüne."
    ]
   },
   {
    "surum": "3.73",
    "tarih": "2026-12-06",
    "maddeler": [
-    "Gelişim raporunda “Ders Ders Deneme Değerlendirmesi” başlığı ilk dersle (Türkçe) aynı sayfada başlar; deneme sayısı artınca başlığın bir sayfanın altında tek başına kalması giderildi.",
+    "Gelişim raporunda “Ders Ders Deneme Değerlendirmesi” başlığı ilk dersle (Türkçe) aynı sayfada başlar.",
     "Gelişim raporunda Kazanım Analizi her zaman yeni bir sayfadan başlar."
    ]
   },
@@ -280,8 +290,7 @@
    "surum": "3.72",
    "tarih": "2026-12-06",
    "maddeler": [
-    "PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - LGS Öğrencisi.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - LGS Öğrencisi.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır.",
-    "Gelişim raporundaki ders grafiklerinde en yüksek noktanın net yazısı grafiğin üstündeki açıklama satırına binmiyor."
+    "PDF dosya adları oluşturma tarihiyle başlar, sonra raporun adı, sonra öğrencinin (ya da sınıfın) adı gelir: ör. “2026-12-06 - Gelişim Raporu - LGS Öğrencisi.pdf”, “2026-12-06 - Çalışma Programı (30.11 haftası) - LGS Öğrencisi.pdf”. Klasörde adla sıralayınca dosyalar tarih sırasına dizilir; en yenisi en alttadır. Eski adlı dosyalar da Son PDF'ler'de görünür ve temizlikte tanınır."
    ]
   },
   {
@@ -331,7 +340,7 @@
     "Yeni logo: optik formdaki dört cevap yuvarlağından biri kodlanmış. Üst çubukta, görev çubuğunda ve PDF raporlarda görünür.",
     "Ana Sayfa yenilendi: “Bu hafta” bölümünde her satırın solunda konusu, ortasında sayısı kalın yazılmış tek cümle (ör. “14 / 24 öğrencinin bu haftaki programı hazır”) ve altında açıklama var; dikkat isteyen satırların solunda turuncu çizgi bulunur. Başlarken adımları yuvarlaklarla gösterilir (dolu: tamamlandı). İlk kurulum bitince Başlarken alta iner, Bu hafta en üstte durur.",
     "Öğrenci listesi: arama kutusu ile sınıf seçimi aynı satırda; listede daha çok öğrenci görünür. Seçili öğrenci kutusu (Düzenle, Sınıf Değiştir, Sil, Çalışma Düzeni) yalnız bir öğrenci seçiliyken açılır. Plan sütununda programı hazır olan öğrenci ⬤, olmayan ◯ ile gösterilir; Rapor sütunu ✓ / — olarak kalır.",
-    "Genel Bakış: yedi kutu yerine okunaklı satırlar (Net, Puan, Programa uyum, Çözülen soru, LGS); küçük ekranda yazılar artık kesilmez.",
+    "Genel Bakış: yedi kutu yerine okunaklı satırlar (Net, Puan, Programa uyum, Çözülen soru, LGS); küçük ekranda da yazılar tam görünür.",
     "Kontrol Tablosu: öğrencinin “yaptım” dediği görevler “Ö” yerine ● ile gösterilir.",
     "Sınıf Net Listesi: son deneme neti ve puanının yanında, seçtiğiniz son 2–6 denemenin ortalama neti ve puanı da yazar (seçim hatırlanır). O kadar denemeye girmemiş öğrencide girdiği denemelerin ortalaması alınır ve * ile işaretlenir. Yer açmak için ayrı “Önceki net” sütunu kaldırıldı; net değişimi yerinde duruyor."
    ]
@@ -340,16 +349,15 @@
    "surum": "3.66",
    "tarih": "2026-12-04",
    "maddeler": [
-    "Düzeltme: Soru soru konu analizi veren karnelerde iptal edilen bir soru (“9 İPTAL”) tabloyu yarıda kesiyordu; o dersin sonraki sorularının kazanımları okunmuyordu. İptal satırı artık tanınır, hiçbir kazanıma yazılmaz ve sonraki sorular okunur."
+    "Soru soru konu analizi veren karnelerde iptal edilen bir soru (“9 İPTAL”) tanınır; hiçbir kazanıma yazılmaz."
    ]
   },
   {
    "surum": "3.65",
    "tarih": "2026-12-04",
    "maddeler": [
-    "Düzeltme: Bir güne çok sayıda görev eklenince (telefon biçiminde 16'dan, A4 listede yaklaşık 40'tan fazla) çalışma programı PDF'i “PDF oluşturulamadı” hatası veriyordu. Kalabalık gün artık sayfalara bölünür; devam eden sayfada gün adının altında “(devam)” yazar.",
-    "Düzeltme: Telefon biçimindeki programda Cumartesi de “Cum” yazıyordu; artık “Cmt”.",
-    "PDF üretilirken beklenmeyen bir hata olursa ayrıntısı kaydedilir ve hatayı bildirmeniz önerilir."
+    "Çalışma programı PDF'inde çok görevli gün sayfalara bölünür; devam eden sayfada gün adının altında “(devam)” yazar.",
+    "Telefon biçimindeki programda Cumartesi “Cmt” diye yazar."
    ]
   },
   {
@@ -389,7 +397,7 @@
    "tarih": "2026-12-03",
    "maddeler": [
     "Öğrenci notu artık gözden kaçmaz: öğrenciyi seçince sekmelerin üstünde, her sekmede görünen iri turuncu şerit (“💬 2 okunmamış öğrenci notu — Salı …”) çıkar; ilk görünüşte üç kez yanıp söner, “Notu Oku” en eski okunmamış notu açar. Çalışma Programı sekmesindeki not satırı da turuncu zeminli ve büyük yazılı.",
-    "Genel Bakış'taki “Ders bazlı durum” tablosu yandaki yeni “Ders Durumu” sekmesine taşındı; küçük ekranlarda net grafiği artık sığıyor.",
+    "Genel Bakış'taki “Ders bazlı durum” tablosu yandaki yeni “Ders Durumu” sekmesine taşındı; net grafiğine daha çok yer kalır.",
     "Ana Sayfa'nın sağ üstünde “⟳ İşaretleri Al” düğmesi: bütün öğrencilerin işaretlerini ve notlarını hemen alır.",
     "Çalışma Programı küçük ekranda daha ferah: not ve onay şeritleri tek satırda yan yana; görev ekleme satırı “+ Görev Ekle ▾” ile açılıp kapanır (son durumu hatırlanır); seçili görevin açıklaması yalnız görev seçiliyken görünür. Görev tablosunda haftanın bütün günleri görünür.",
     "Sürükle-Bırak panosu tam ekran açılır; pencerenin büyütme / küçültme düğmeleri de kullanılabilir."
@@ -406,7 +414,7 @@
    "surum": "3.57",
    "tarih": "2026-12-03",
    "maddeler": [
-    "PDF'den deneme aktarımı: kazanım tablosunun başlığında ders adı olmayan, dersi her satırın başında kısaltmayla veren karneler (ör. “Tür …”, “Sos/İnk …”, “Mat …”, “Fen …”) artık okunuyor; kazanımlar doğru derslere ayrılır."
+    "PDF'den deneme aktarımı: kazanım tablosunun başlığında ders adı olmayan, dersi her satırın başında kısaltmayla veren karneler (ör. “Tür …”, “Sos/İnk …”, “Mat …”, “Fen …”) okunur; kazanımlar derslerine ayrılır."
    ]
   },
   {
@@ -417,8 +425,8 @@
     "Yeni not geldiğinde öğrencinin adının yanında 🔔 ve sarı şerit (“N yeni not”) çıkar, Ana Sayfa'daki “Öğrencilerden gelenler” kartı notları da sayar. Kontrol Tablosu'nda, Sürükle-Bırak panosunun gün başlıklarında ve Çalışma Programı sekmesindeki şeritte notu olan günün yanında 💬 görünür (okunmamışsa turuncu ve kalın); tıklayınca not penceresi açılır ve notlar okundu olur. Hedef500 önde değilken görev çubuğu simgesi yanıp söner ve sağ altta kısa bir uyarı balonu çıkar (tıklayınca o öğrencinin haftası açılır); önde olsun olmasın uyarı sesi çalar — Ayarlar → Program → “Yeni öğrenci notunda uyarı sesi çal” ile kapatılabilir.",
     "Öğrencinin bağlantısı tek bir bilgisayarla çalışır; başka bir bilgisayara kilitliyse öğrencinin şeridinde bunu bildiren bir uyarı yazar.",
     "Çalışma Düzeni artık tek yerde: öğrenciye özel ayar yalnızca Seçili öğrenci kutusundaki “🗓 Çalışma Düzeni…” düğmesinden açılır (turuncu bant; “Genel ayara döndür” ile öğrencinin kendi ayarı silinir); Çalışma Programı'ndaki Diğer ▾ menüsünden kaldırıldı. Yönetim ▾ → “🌐 Genel Çalışma Düzeni…” (mavi bant) kendi ayarı olmayan bütün öğrencilere uygulanır; kendi ayarı olan öğrenciler orada listelenir, “Hepsini genel ayara döndür” ile hepsi genel ayara bağlanır. Öncelik: öğrencinin kendi ayarı, yoksa genel ayar, o da yoksa hiçbir gün kapalı değildir; kapalı çalışma günleri de bu sıraya göre belirlenir.",
-    "Otomatik Program (tek öğrenci ve sınıfa toplu) artık ayar kaydetmez: penceredeki seçimler yalnız o program içindir; kalıcı ayar için 🗓 Çalışma Düzeni kullanılır. Önceden Otomatik Program'ın en son kullandığınız seçimleri genel ayar olarak duruyordu; Yönetim ▾ → Genel Çalışma Düzeni'ni bir kez kontrol edin.",
-    "Program simgesi görev çubuğunda ve pencere başlıklarında artık net: ekranınızın ölçeğine göre (ör. %125) Windows'un istediği boyutta çiziliyor; 3.55'te büyük resim küçültüldüğü için silik görünüyordu."
+    "Otomatik Program'daki (tek öğrenci ve sınıfa toplu) seçimler yalnız o program içindir; kalıcı ayar için 🗓 Çalışma Düzeni kullanılır. Genel ayarınızı görmek için Yönetim ▾ → Genel Çalışma Düzeni'ne bir kez bakın.",
+    "Program simgesi görev çubuğunda ve pencere başlıklarında ekranınızın ölçeğine göre net görünür."
    ]
   },
   {
@@ -428,15 +436,15 @@
     "↶ Geri Al artık adım adım: her basışta gösterilen haftadaki bir önceki işlem geri gelir; art arda basarak haftayı pencereyi (panoyu) açtığınız ya da öğrenciyi seçtiğiniz andaki hâline döndürebilirsiniz. Yalnızca gösterilen haftanın işlemleri geri alınır; pencere kapanınca / başka öğrenci seçilince kayıt silinir.",
     "Çalışma Düzeni'nde işareti kaldırılan güne (ör. etüt günü) elle de görev eklenemez: panoda o gün gri ve “Çalışma günü değil” yazılı, Çalışma Programı'ndaki ekleme satırında o gün listede yok, rutin eklenmez. Geçen Haftayı Kopyala ve Başka Öğrenciye Kopyala da o güne görev koymaz; atlanan görevler uyarıyla bildirilir.",
     "Dikey liste program PDF'inde QR artık başlık bandının sağında (ayrı satırda boşluk bırakmaz).",
-    "Program simgesi her boyutta keskin (Windows küçük simgeyi büyütüp bulanıklaştırmaz); panodaki “Çalışma Düzeni…” düğmesi kaldırıldı (Seçili öğrenci kutusundan ve Diğer ▾ menüsünden açılır)."
+    "Program simgesi her boyutta keskin; panodaki “Çalışma Düzeni…” düğmesi kaldırıldı (Seçili öğrenci kutusundan ve Diğer ▾ menüsünden açılır)."
    ]
   },
   {
    "surum": "3.54",
    "tarih": "2026-12-02",
    "maddeler": [
-    "“Program Ayarları” adı programın kendi Ayarlar'ıyla karışıyordu; öğrenciye özel ayarların adı artık “🗓 Çalışma Düzeni…” (Seçili öğrenci kutusu, Çalışma Programı'nda Diğer ▾ menüsü ve pano).",
-    "Genel Bakış'taki “Çözülen soru (son 4 hafta)” bilgisi artık tek satırda (haftalar yan yana); alttaki net grafiği sıkışmaz.",
+    "Öğrenciye özel ayarların yeni adı “🗓 Çalışma Düzeni…” (Seçili öğrenci kutusu, Çalışma Programı'nda Diğer ▾ menüsü ve pano).",
+    "Genel Bakış'taki “Çözülen soru (son 4 hafta)” bilgisi tek satırda (haftalar yan yana); alttaki net grafiğine daha çok yer kalır.",
     "Öğrenci sayfası: koçun onayladığı görev yeşil rozet (“✓ Koçun onayladı”), yeşil şerit ve açık yeşil zeminle, öğrencinin işaretleyip onay beklediği görev “⏳ Koç onayı bekleniyor” yazısıyla ayrı görünür. Çözülen soru kutusu yalnızca rakam kabul eder (en çok 3 hane; yapıştırılan metindeki harfler atılır).",
     "Sürükle-Bırak panosu: süre ve soru sayısı gösterimi artık “Kartlarda göster:” başlıklı, açık / kapalı olduğu belli düğmeler (Süre, Soru sayısı); üzerinde durunca açıklama çıkar.",
     "Görev çubuğunda ve bütün pencerelerde programın kendi simgesi (Hedef500 logosu) görünür."
@@ -450,7 +458,7 @@
     "Program Ayarları: öğrenciye özel ayarlar (çalışma günleri, günlük etüt sayıları, soru etüdündeki soru sayısı, video desteği, rutinler) artık program oluşturmadan da açılır — Seçili öğrenci kutusundaki “⚙ Program Ayarları…”, Çalışma Programı'nda Diğer ▾ menüsü ve panodaki “Program Ayarları…” düğmesiyle.",
     "Toplu Hedef Puan artık üst çubuktaki Yönetim ▾ menüsünde de var; Ana Sayfa'daki Başlarken listesine “Hedef puanları belirleyin” adımı eklendi (hedef puanı olmayan öğrenci sayısını gösterir, düğmesi pencereyi açar).",
     "Öğrenci işaretleme QR'si küçüldü ve basılı kağıttan kolayca okunur. PDF hazırlanırken internet gerekir; bağlantı yoksa PDF QR'siz oluşur ve program uyarır. PDF basıldıktan sonra program değişirse aynı QR güncel programı gösterir. Eski QR'ler çalışmaya devam eder.",
-    "Tek öğrencinin Gelişim Raporu ve Çalışma Programı PDF'i hazırlanırken artık “PDF hazırlanıyor, lütfen bekleyin…” penceresi görünür (eskiden yalnızca fare imleci değişiyordu)."
+    "Tek öğrencinin Gelişim Raporu ve Çalışma Programı PDF'i hazırlanırken artık “PDF hazırlanıyor, lütfen bekleyin…” penceresi görünür."
    ]
   },
   {
@@ -467,7 +475,7 @@
    "surum": "3.51",
    "tarih": "2026-11-30",
    "maddeler": [
-    "Çalışma Programı sekmesindeki ↶ Geri Al artık Sürükle-Bırak panosundaki gibi çalışır: gösterilen haftadaki son işlemi (görev ekleme, düzenleme, silme, Haftayı Temizle, rutin, sıra, geçen haftayı kopyalama, otomatik program) tek adımda geri alır; ikinci basış bir şey yapmaz. Sonradan konan Tamamlandı işaretleri korunur. Düzeltme: üzerine yazılan ya da temizlenip yeniden doldurulan bir haftada Geri Al eski görevleri yeni programın üstüne ekleyebiliyordu; artık hafta işlemden önceki hâline döner.",
+    "Çalışma Programı sekmesindeki ↶ Geri Al, Sürükle-Bırak panosundaki gibi çalışır: gösterilen haftadaki son işlemi (görev ekleme, düzenleme, silme, Haftayı Temizle, rutin, sıra, geçen haftayı kopyalama, otomatik program) tek adımda geri alır; hafta işlemden önceki hâline döner. Sonradan konan Tamamlandı işaretleri korunur.",
     "Geri Al yalnızca program açıkken yapılan işlemler içindir.",
     "Yatay çizelgede “Geçen Haftanın Sonucu” tablosu sayfa genişliğinden darsa sayfada ortalanır."
    ]
@@ -476,7 +484,7 @@
    "surum": "3.50",
    "tarih": "2026-11-30",
    "maddeler": [
-    "Düzeltme: yatay haftalık çizelgede alttaki “Geçen Haftanın Sonucu” tablosu sayfanın alt çizgisine yapışıyor, tam sığmamış gibi görünüyordu; artık altında boşluk kalır."
+    "Yatay haftalık çizelgede “Geçen Haftanın Sonucu” tablosunun altında boşluk bırakılır."
    ]
   },
   {
@@ -490,14 +498,14 @@
    "surum": "3.48",
    "tarih": "2026-11-30",
    "maddeler": [
-    "Düzeltme: Çalışma Programı'nda ◀ ▶ ile hafta değiştirince, öğrenci listesinde Plan tiki ✓ olduğu hâlde program boş görünebiliyordu (öğrenciye yeniden tıklayınca geliyordu). Hafta başı birkaç kez değiştiyse ya da Şimdi Uygula kullanıldıysa oluşabilen çakışan haftalar artık oluşmaz; oklarla gelinen hafta her zaman Plan tikinin baktığı haftadır."
+    "Çalışma Programı'nda ◀ ▶ ile gelinen hafta, öğrenci listesindeki Plan tikinin baktığı haftadır."
    ]
   },
   {
    "surum": "3.47",
    "tarih": "2026-11-30",
    "maddeler": [
-    "Düzeltme: hafta başı değiştirildiğinde programlı eski haftayla çakışan, boş görünen bir hafta açılıyordu (ör. 24–30 Kasım Salı haftasından sonra Çarşamba seçilince 25 Kasım – 1 Aralık). Artık haftalar çakışmaz: yeni hafta eski hafta bittikten sonraki ilk seçili günde başlar (bu örnekte 2–8 Aralık) ve ◀ ▶ bu iki hafta arasında geçer. Aradaki gün(ler) hiçbir haftaya girmez; Bu Hafta Bitince seçeneği bu günleri pencerede gösterir."
+    "Hafta başı değiştirildiğinde yeni hafta, eski hafta bittikten sonraki ilk seçili günde başlar (ör. 24–30 Kasım Salı haftasından sonra Çarşamba seçilince 2–8 Aralık); ◀ ▶ bu iki hafta arasında geçer. Aradaki gün(ler) hiçbir haftaya girmez; Bu Hafta Bitince seçeneği bu günleri pencerede gösterir."
    ]
   },
   {
@@ -512,7 +520,7 @@
    "surum": "3.45",
    "tarih": "2026-11-30",
    "maddeler": [
-    "Sürükle-bırak panosunda kart eklerken / taşırken ve Kontrol Tablosu'nda görev işaretlerken pencere artık yanıp sönmez: tablo arka planda kurulup tek seferde gösterilir.",
+    "Sürükle-bırak panosunda kart eklerken / taşırken ve Kontrol Tablosu'nda görev işaretlerken tablo tek seferde yenilenir.",
     "Çalışma Programı'ndaki ▲ ▼ düğmeleri kaldırıldı (çizelgede dersler artık sabit sırada). Gün içindeki sırayı gerekirse Alt+↑ / Alt+↓ ile ya da panoda kartı sürükleyerek değiştirebilirsiniz.",
     "Hiç çalışma programı hazırlanmamış öğrencinin gelişim raporunda artık Konu İlerlemesi tablosu, çalışma programı ve programa uyum bölümleri yer almaz; rapor deneme sonuçları, kazanım analizi ve öncelikli konulardan oluşur. Program hazırlanan öğrencilerde rapor eskisi gibidir."
    ]
@@ -522,7 +530,7 @@
    "tarih": "2026-11-30",
    "maddeler": [
     "Sürükle-bırak panosunda ↶ Geri Al (Ctrl+Z) yalnızca açık haftadaki son işlemi geri alır: kart ekleme, taşıma, silme, etkinlik değişikliği, düzenleme ya da Haftayı Temizle. Yanlışlıkla birkaç kez basmak daha eski işlemleri ya da geçen haftayı geri getirmez. Haftayı Temizle geri alınırken onay sorulur.",
-    "Panoda alttaki satırlara kart bırakınca pano ve havuz artık en üste kaymaz; kaydırdığınız yerde kalır.",
+    "Panoda alttaki satırlara kart bırakınca pano ve havuz kaydırdığınız yerde kalır.",
     "Çalışma Programı sekmesindeki Geri Al da yalnızca gösterilen haftanın silinenlerini geri getirir (başka haftaya atlamaz).",
     "Yeni: Çalışma Programı → ✓ Kontrol Tablosu…: haftanın görevleri dersler × günler tablosunda; tamamlananlar yeşil ✓, bekleyenler beyaz. Göreve tıklayarak tamamlandı işaretini koyup kaldırabilirsiniz; Konu Takibi hemen güncellenir.",
     "Haftalık çizelgede (PDF ve WhatsApp) dersler artık Pazartesi'nin sırasına göre değil, LGS katsayısına göre her gün aynı sırada: Türkçe, Matematik, Fen, İnkılap, Din, İngilizce; Genel en altta."
@@ -532,8 +540,7 @@
    "surum": "3.43",
    "tarih": "2026-11-29",
    "maddeler": [
-    "Öğrenci listesindeki sütun başlıkları (Sınıf, No, Son net, Plan, Rapor) her bilgisayarda tam görünür: genişlik o bilgisayarın yazı tipine ve ekran ölçeğine göre hesaplanır (sıralama oku da sığar).",
-    "Yeni kurulumda ilk açılışta gereksiz “Veriler güncelleniyor” penceresi açılmaz."
+    "Öğrenci listesindeki sütun başlıkları (Sınıf, No, Son net, Plan, Rapor) her bilgisayarda tam görünür: genişlik o bilgisayarın yazı tipine ve ekran ölçeğine göre hesaplanır (sıralama oku da sığar)."
    ]
   },
   {
@@ -604,7 +611,7 @@
    "surum": "3.35",
    "tarih": "2026-11-26",
    "maddeler": [
-    "Düzeltme: Haftaları farklı günlerde başlayan öğrencilerde hafta başında gönderim yaparken (ör. Salı günü), haftası Çarşamba başlayan öğrenciye o gün biten eski haftanın programı gidiyordu. Artık seçili takvim haftasına (Pazartesi–Pazar) denk gelen program gider; hangi gün gönderirseniz gönderin sonuç aynıdır.",
+    "Haftaları farklı günlerde başlayan öğrencilere, seçili takvim haftasına (Pazartesi–Pazar) denk gelen program gider; hangi gün gönderirseniz gönderin sonuç aynıdır.",
     "WhatsApp ile Veliye Gönder listesinde yeni “Program haftası” sütunu: her öğrenciye gidecek programın tarihleri.",
     "Aynı kural öğrenci listesindeki Plan / Rapor sütunlarında, Sınıfa Toplu Program'da ve öğrenciden öğrenciye geçerken de kullanılır."
    ]
@@ -645,7 +652,7 @@
     "Rapor sütununda gönderilen çalışma programı kendi haftasına sayılıyor: Pazar akşamı gönderdiğiniz yeni haftanın programı yeni haftada ✓ olur.",
     "Sınıfa Toplu Program düğmesi sol alttaki Toplu İşlemler ▾ menüsüne taşındı (Çalışma Programı → Diğer ▾ menüsünde de var).",
     "Haftanın ilk günü artık Çalışma Programı sekmesinde görünür bir yerde (“Hafta başı”); Otomatik Program ve Sürükle-Bırak panosu aynı ayarı kullanır. Değiştirince “Şimdi Uygula” (görevler tarihlerinde kalır, hafta hemen yeni günden başlar) ya da “Bu Hafta Bitince” seçilebilir.",
-    "Düzeltme: Otomatik Program'da “mevcut programı silip yeniden oluştur” seçiliyken haftanın ilk günü değiştirilince program eski haftanın başlangıcından devam ediyordu; artık hafta yeni günden başlar ve üzerine yazılan program ↶ Geri Al ile geri gelir.",
+    "Otomatik Program'da “mevcut programı silip yeniden oluştur” seçiliyken haftanın ilk gününü değiştirirseniz hafta yeni günden başlar; üzerine yazılan program ↶ Geri Al ile geri gelir.",
     "Çalışma Programı'nda görev seçili değilken Tamamlandı, Düzenle, ▲ ▼ ve Sil düğmeleri soluk görünür.",
     "Sürükle-Bırak panosunda önerilen görev kartlarının zemini yeşil."
    ]
@@ -658,7 +665,7 @@
     "Öğrenci listesinde iki yeni sütun: Plan (bu haftanın programı hazır mı) ve Rapor (bu hafta veliye WhatsApp'tan gönderildi mi). Başlığa tıklayınca eksikler üste gelir; üzerine gelince ayrıntı görünür.",
     "Gelişim raporunda “Ders Ders Deneme Değerlendirmesi”: her ders için denemelerin doğru, yanlış, boş ve net sayıları ile o derse özel kısa değerlendirme.",
     "Yatay haftalık çizelgede gün adının yanında tarih, altında o günün toplam süresi ve soru sayısı (Ayarlar'daki gösterim seçeneğine göre). Dikey listede de tarih ve günlük soru yazar.",
-    "Çalışma Programı sekmesi yeniden düzenlendi: hafta işlemleri üstte, “Programı hazırla” düğmeleri ayrı satırda, haftanın özeti kendi satırında, seçili göreve ait işlemler altta. Görev ekleyip silince liste artık başa kaymıyor.",
+    "Çalışma Programı sekmesi yeniden düzenlendi: hafta işlemleri üstte, “Programı hazırla” düğmeleri ayrı satırda, haftanın özeti kendi satırında, seçili göreve ait işlemler altta. Görev ekleyip silince liste yerinde kalır.",
     "Sağ üstteki PDF düğmesi açık sekmeye göre adlandırılıyor: Çalışma Programı sekmesinde “Çalışma Programı (PDF)”, diğer sekmelerde “Gelişim Raporu (PDF)”.",
     "Sürükle-Bırak panosunda gün başlıkları sabit: pano aşağı kaydırılsa da hep üstte kalıyor.",
     "WhatsApp ile gönderimde varsayılan içerik haftalık çalışma programı; “Atla” denen öğrenci sıra dönerken yeniden açılmıyor; sırayla gönderimi kesmek için “■ Durdur”; Hazırla / Gönderildi düğmeleri pencerenin altında sabit."
@@ -688,7 +695,7 @@
    "surum": "3.27",
    "tarih": "2026-11-24",
    "maddeler": [
-    "Günlük soru hedefi kaldırıldı: her soru çözümü etüdü öğrencinin o dersteki seviyesine göre sabit sayıda soru alır (Otomatik Program → “Bir soru etüdünde soru”: zayıf 15, orta 20, iyi 25; değiştirilebilir). Bir güne az etüt düştüğünde soru sayısı artık şişmez, hedefe ulaşmak için ek soru konmaz. Sürükle-bırakta da aynı kural geçerli; kart taşımak ya da silmek diğer görevlerin soru sayısını değiştirmez.",
+    "Günlük soru hedefi kaldırıldı: her soru çözümü etüdü öğrencinin o dersteki seviyesine göre sabit sayıda soru alır (Otomatik Program → “Bir soru etüdünde soru”: zayıf 15, orta 20, iyi 25; değiştirilebilir). Bir güne az etüt düşse de soru sayısı aynı kalır, hedefe ulaşmak için ek soru konmaz. Sürükle-bırakta da aynı kural geçerli; kart taşımak ya da silmek diğer görevlerin soru sayısını değiştirmez.",
     "Sürükle-Bırak'ta sürüklenen konu havuzdan kalkmaz; aynı konu birden fazla eklenebilir. Basamakları bu haftaya konmuş konu ek soru çözümü olarak gelir.",
     "Sürükle-Bırak panosunun üstünde “Haftanın ilk günü” seçimi: öğrencinin haftasının başlangıç günü buradan da değiştirilir (programı olan hafta bitene kadar eski başlangıcıyla kalır).",
     "Programın yazdığı gerekçeler (ör. “1. öncelik • son 3 denemede 2 hata”, deneme analizi ve rutin açıklamaları) artık sizin yazdığınız açıklamalardan ayrı tutulur. Gerekçeleri programın ekranında görmeye devam edersiniz; öğrenciye ve veliye giden program PDF'lerine varsayılan olarak yalnızca sizin açıklamalarınız yazılır. Gerekçelerin PDF'te de görünmesini isterseniz: Ayarlar → “Program PDF'lerinde programın yazdığı gerekçeleri de göster”. Mevcut programlardaki gerekçeler bir kez ayrılır; sizin notlarınız açıklamada kalır.",
@@ -707,7 +714,7 @@
     "Yeni: Sürükle-bırak ile program (Çalışma Programı → Sürükle-Bırak…). Solda havuz (otomatik programın önerdiği konular sıradaki basamaklarıyla, tüm konular, rutinler, deneme analizi, serbest görev), sağda haftanın yedi günü: kartı bir güne bırakınca görev eklenir; panodaki kart başka güne ya da sıraya taşınır, çöpe bırakılınca silinir (↶ Geri Al ile geri gelir). Çift tık düzenler, sağ tık etkinliği değiştirir; günün soru sayıları günlük hedefe göre kendiliğinden bölünür.",
     "Program haftası artık her öğrenci için seçilen günden başlayabilir (Otomatik Program → Program haftasının ilk günü; ör. Cumartesi–Cuma). Gün adları, PDF'ler, çizelge, toplu program, WhatsApp ve Ana Sayfa öğrencinin kendi haftasını kullanır. Programı olan hafta bitene kadar eski başlangıcıyla kalır.",
     "Yeni: Çalışma Programı → Diğer ▾ → Rutin Ekle… Seçili haftanın işaretli günlerine hazır bir rutin ya da kendi yazdığınız bir rutin (ör. Matematik işlem pratiği) tek seferde eklenir; haftalık çizelgede Rutin satırında görünür.",
-    "Türkçe konu sırası MEB 2026-2027 çerçeve yıllık planlarına göre düzenlendi: yıl boyu işlenen Yazım Kuralları ve Noktalama İşaretleri dil bilgisi konularından önceye alındı (derse hazırlık konusu artık doğru bulunur). Konu sırasını kendiniz değiştirdiyseniz dokunulmaz. Diğer derslerin sırası resmî planlarla zaten aynı."
+    "Türkçe konu sırası MEB 2026-2027 çerçeve yıllık planlarına göre düzenlendi: yıl boyu işlenen Yazım Kuralları ve Noktalama İşaretleri dil bilgisi konularından önceye alındı. Konu sırasını kendiniz değiştirdiyseniz dokunulmaz. Diğer derslerin sırası resmî planlarla zaten aynı."
    ]
   },
   {
@@ -736,8 +743,7 @@
     "Yeni: Raporlar ▾ → Sınıf Net Listesi. Öğrenci listesindeki görünüm (son net, önceki deneme, ▲▼ net değişimi, puan ve puan değişimi; 5+ net düşenler kırmızı) soldaki sınıf filtresi ve listedeki sıralamayla PDF olur. Tüm sınıflar seçiliyse her sınıf yeni sayfada, kendi başlığıyla başlar.",
     "Oluşturulan PDF'lerin klasörüne program içinden ulaşılır: Raporlar ▾ → Rapor Klasörünü Aç (seçili öğrencinin ya da sınıfın klasörü) ve Ana Sayfa'daki “Rapor Klasörü” düğmesi. Rapor oluşunca çıkan pencerede “Dosyayı Aç” ve “Klasörü Aç” seçenekleri var.",
     "Yeni: Program ilk açılışta bilgisayara yerleştirilmeyi önerir. İndirilen dosya İndirilenler'de ya da Masaüstünde dağınıklık yaratmaz: program kendi klasörüne kopyalanır, Masaüstüne ve Başlat menüsüne “Hedef500 - LGS Koçluk” kısayolu eklenir, öğrenci verileri bulut klasörlerine (OneDrive) yüklenmez. Şu an bulunduğu yerde kullananlar Ayarlar → Programı Yerleştir… ile programı ve verilerini taşıyabilir.",
-    "Yeni: Yardım ▾ menüsü (sağ üstte). Kullanım kılavuzu artık programın içinde: Yardım ▾ → Kullanım Kılavuzu, F1 tuşu ya da Ana Sayfa'daki “Kullanım kılavuzu” bağlantısı (internet gerekmez).",
-    "Ana Sayfa'da açılan bir pencere İptal ile kapatılınca ekranın yanıp sönmesi giderildi."
+    "Yeni: Yardım ▾ menüsü (sağ üstte). Kullanım kılavuzu artık programın içinde: Yardım ▾ → Kullanım Kılavuzu, F1 tuşu ya da Ana Sayfa'daki “Kullanım kılavuzu” bağlantısı (internet gerekmez)."
    ]
   },
   {
@@ -758,7 +764,7 @@
     "Bazı okul ağlarında güncelleme indirilemezse program, evde ya da telefon internetiyle güncellemenizi söyler.",
     "Yeni: Şablon Excel dosyası. Toplu İşlemler → Excel'den Bilgi Aktar… penceresindeki “Şablon Excel Dosyası Oluştur…” ile kayıtlı öğrencilerinizin okul numarası, adı ve sınıfı hazır gelen bir Excel dosyası oluşturulur; eksik sütunları doldurup aynı pencereden yüklersiniz. Boş şablon program indirme sayfasında da var.",
     "Excel'den aktarırken sistemde olmayan öğrenciler artık yeni öğrenci olarak eklenebilir: ilk kurulumda öğrencilerinizi şablon dosyayla toplu ekleyebilirsiniz.",
-    "Yeni: Hata bildirimi. Beklenmeyen bir hata olduğunda program hatayı geliştiriciye bildirmek isteyip istemediğinizi sorar; hata çıkmadan yaşadığınız sorunları Ayarlar → Sorun Bildir… ile iletebilirsiniz. Raporda öğrenci adları ve kişisel bilgiler gizlenir, göndermeden önce raporun tamamını görürsünüz."
+    "Yeni: Sorun Bildir. Sorularınızı ve yaşadığınız sorunları Ayarlar → Sorun Bildir… ile geliştiriciye iletebilirsiniz. Öğrenci adları ve kişisel bilgiler gizlenir, göndermeden önce metnin tamamını görürsünüz."
    ]
   },
   {
@@ -774,19 +780,17 @@
    "maddeler": [
     "Yeni: Toplu İşlemler menüsü (öğrenci listesinin altında): Eksik Bilgiler (sınıfı, okul numarası, veli telefonu ya da hedef puanı olmayan öğrenciler ve şüpheli sınıf adları; buradan düzeltme), Toplu Hedef Puan (son puanların üstüne ya da herkese aynı hedef), Yıl Sonu Arşivi ve Arşivi Görüntüle.",
     "Yeni: Sınıf Raporları menüsünde Konu Etüt Grupları (son denemelerde aynı konuda hata yapan öğrenciler; programlarına tek seferde etüt ekleme) ve Deneme Katılım Raporu (sınıfın girdiği denemelere hangi öğrencinin girmediği).",
-    "Deneme aktarma artık “ya hepsi ya hiçbiri”: yarıda bir hata olursa hiçbir öğrenciye eklenmez.",
-    "Öğrenci resmi kaldırıldı (öğrenci penceresinde, ana ekranda ve veliye giden raporda): kullanılmıyordu ve gereksiz kişisel veri riskiydi.",
-    "Denemeleri Yönet: aynı tarihte çok sayıda farklı deneme varsa tarihlerin doğruluğu hatırlatılır (belgesinde tarih yazmayan denemeler aktarma gününün tarihiyle kalmış olabilir).",
+    "Deneme aktarma bütün öğrencilere tek seferde işlenir.",
+    "Öğrenci resmi alanı kaldırıldı (öğrenci penceresi, ana ekran ve veliye giden rapor); program yalnız gereken bilgileri tutar.",
+    "Denemeleri Yönet: aynı tarihte çok sayıda farklı deneme varsa program tarihleri gözden geçirmenizi hatırlatır.",
     "Aynı deneme belgesinin yanlışlıkla ikinci kez (farklı ad ya da tarihle) aktarılmasına karşı önlem: sonuçlar daha önce aktarılmış bir denemeyle birebir aynıysa program uyarır ve eski kaydı güncellemeyi önerir. Aynı ad ve tarihle yeniden aktarırken kaç öğrencinin sonucunun değişeceği onay penceresinde yazar.",
-    "Denemeleri Yönet: başka bir denemenin kopyası görünen denemeler turuncu işaretlenir (sınav iki kez sayılıyor olabilir).",
+    "Denemeleri Yönet: başka bir denemenin kopyası görünen denemeler turuncu işaretlenir.",
     "Yeni: Sınıfları Karşılaştır raporu. Seçilen sınıflar aynı deneme üzerinden ya da hepsinin girdiği son 3 denemenin ortalamasıyla karşılaştırılır: ortalama net ve puan sırası, ders ders netler, konulara göre hata oranları (hangi sınıfta hangi konu daha zayıf) ve ortak denemelerde gidişat.",
-    "Bir denemeyi tüm öğrencilerden silmek çok hızlandı (ör. 291 öğrencilik deneme 13 saniyeden 1 saniyenin altına indi); öğrenci ve tek deneme silme de hızlandı.",
-    "Toplu silme sırasında ilerleme penceresi (hangi öğrenciden silindiği). Silme yarıda bir hatayla kesilirse hiçbir kayıt silinmez.",
+    "Bir denemeyi tüm öğrencilerden silme, öğrenci silme ve tek deneme silme hızlandı.",
+    "Toplu silme sırasında ilerleme penceresi (hangi öğrenciden silindiği).",
     "Uzun sürebilen diğer işlemlerde de program çalıştığını bir pencereyle gösteriyor: yedekleme, yedekten geri yükleme, kazanım eşleştirmesinden sonra yeniden hesaplama, güncellemeden sonraki ilk açılış, sınıf raporu, kayıt birleştirme, Excel'den bilgi aktarma, belge bildirimi gönderme, kapanırken yedek alma.",
-    "Yeni kurulmuş bir bilgisayarda yedekten geri yükleme “okunamadı” hatası veriyordu (yedekler klasörü henüz yoktu); düzeltildi.",
-    "Veri dosyası bozulursa (ör. bilgisayar kapanırken elektrik kesilirse) program açılışta bunu söyler ve bozuk dosyayı silmeden en son yedeği geri yüklemeyi önerir.",
-    "Program aynı verilerle ikinci kez açılmaz; zaten açık olan pencere öne gelir (iki pencerenin değişiklikleri birbirini görmüyordu).",
-    "Beklenmeyen bir hata olursa kullanıcıya bildirilir ve ayrıntısı veri klasöründeki “tanilama” klasörüne kaydedilir (önceden hiçbir şey görünmüyordu).",
+    "Elektrik kesintisi gibi durumlara karşı program açılışta verilerinizi denetler, gerekirse en son yedeği yüklemeyi önerir.",
+    "Program aynı verilerle ikinci kez açılmaz; zaten açık olan pencere öne gelir.",
     "Uzun bir işlem sürerken “Neler yeni?” ya da güncelleme bildirimi gibi pencereler işlemin ortasına girmez; işlem bitince açılır."
    ]
   },
@@ -794,8 +798,8 @@
    "surum": "3.15",
    "tarih": "2026-11-20",
    "maddeler": [
-    "Programa MEB'in resmî 8. sınıf kazanım listesi eklendi (Matematik, Fen, Türkçe, İngilizce, Din Kültürü, İnkılap; 293 kazanım, kodlarıyla). Yayınların kazanımları önce resmî kod ve resmî cümleye benzerlikle konulara bağlanıyor; İngilizce kazanımlar artık doğru üniteye gidiyor.",
-    "Kazanım kurallarındaki hatalar düzeltildi: “Verilen …” ile başlayan kazanımlar Veri Analizi'ne, elektrik ve basit makine kazanımları Madde ve Endüstri'ye, “mizahi ögeler” Cümlenin Ögeleri'ne yanlış gidiyordu. Geçmiş denemelerin konu hataları ilk açılışta kendiliğinden yeniden hesaplanır.",
+    "Programa MEB'in resmî 8. sınıf kazanım listesi eklendi (Matematik, Fen, Türkçe, İngilizce, Din Kültürü, İnkılap; 293 kazanım, kodlarıyla). Yayınların kazanımları önce resmî kod ve resmî cümleye benzerlikle konulara bağlanır.",
+    "Kazanım kuralları genişletildi; geçmiş denemelerin konu bilgileri ilk açılışta kendiliğinden yenilenir.",
     "Kazanım Eşleştirme penceresinde öneriler: seçilen kazanım için en olası 3 konu, güven derecesi ve gerekçesi (en benzer resmî MEB kazanımı); “Listeyi Kopyala” ile branş öğretmenine sorma.",
     "Deneme aktarılırken ilerleme penceresi (hangi öğrencinin işlendiği)."
    ]
@@ -804,7 +808,7 @@
    "surum": "3.12",
    "tarih": "2026-11-17",
    "maddeler": [
-    "Yeni sürüm bildirimi artık üst çubuğun altında mor bir şeritte: yazı dar ekranlarda kesilmiyor (önceden “Yeni sürü…” görünüyordu).",
+    "Yeni sürüm bildirimi üst çubuğun altında mor bir şeritte görünür.",
     "Güncellemeyle ilgili düğmeler (Şimdi Güncelle) diğer düğmelerden ayrılsın diye mor renkte.",
     "Üst çubuk pencereye sığmadığında başlık gizleniyor ve düğme adları kısalıyor (PDF Aktar, Toplu Rapor, Denemeler, Konular); pencere genişleyince eski hâline dönüyor."
    ]
@@ -813,7 +817,7 @@
    "surum": "3.9",
    "tarih": "2026-11-17",
    "maddeler": [
-    "Güncellemeler artık her açılışta denetleniyor (önceden günde bir kez).",
+    "Güncellemeler her açılışta denetlenir.",
     "Güncelleme penceresinde, kullandığınız sürümden yenisine kadar her sürümün yenilikleri madde madde gösteriliyor.",
     "Güncellemeden sonraki ilk açılışta “Neler yeni?” penceresi bir kez açılıyor.",
     "Ayarlar → Güncelleme bölümünde “Yenilikler…” düğmesiyle bütün sürüm geçmişine bakılabiliyor."
@@ -846,7 +850,7 @@
    "surum": "3.5",
    "tarih": "2026-11-17",
    "maddeler": [
-    "Okunamayan ya da yanlış okunan deneme belgesi programın içinden anonim olarak bildirilebiliyor (öğrenci adları, okul ve ilçe adı gizlenir; PDF'in kendisi gönderilmez).",
+    "Deneme belgesi programın içinden anonim olarak geliştiriciye bildirilebilir (öğrenci adları, okul ve ilçe adı gizlenir; PDF'in kendisi gönderilmez).",
     "Aktarma penceresinde “Yanlış mı okundu? Bildir…” düğmesi."
    ]
   },
@@ -855,7 +859,7 @@
    "tarih": "2026-11-17",
    "maddeler": [
     "Çalışma programında görev düzenleme (gün, etkinlik, süre, soru) ve görevin tam açıklamasını gösteren ayrıntı şeridi.",
-    "Tablolarda kesilen sütunlar düzeltildi; uzun pencerelerde alttaki düğmeler her zaman görünür.",
+    "Tablolarda sütunlar tam görünür; uzun pencerelerde alttaki düğmeler her zaman yerindedir.",
     "WhatsApp penceresinde büyük seçim düğmeleri; Excel listesi için başlık rehberi; mükerrer kayıtlarda ayrıntı kutusu."
    ]
   },
@@ -868,8 +872,8 @@
    ]
   }
  ],
- "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v3.99/Hedef500.exe",
- "sha256": "5d9cbe3386d5530c9f0ae90b6bdc27ebca2ff3f293fc44f11cf17da16f4711dd",
- "boyut": 38988965,
- "imza": "zuu-cDTSW8iiuMy5prGaiTb49QMZOWPoiQX-33Kjvh0r7MgBMJG5BxUgSmPEt8_2wwrv5UYsHj60pZ5TpkuVDg=="
+ "dosya": "https://github.com/hedef500/lgs-kocluk/releases/download/v4.00/Hedef500.exe",
+ "sha256": "1729ca1a99247cb0212493a25a8c9260ac5f602c3b35ce03a54c15d80c83022c",
+ "boyut": 39055660,
+ "imza": "GxhSIPoAAGWb_KReF1mI780l6uw5gDNwuuNl9rBeWqydUFYO7U61aIVsixwqKLly2RYzImTMVpciJ8I8tF_dAw=="
 }
